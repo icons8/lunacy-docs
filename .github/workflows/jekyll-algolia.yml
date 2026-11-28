@@ -9,7 +9,7 @@ jobs:
   build:
     name: Algolia push records
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v1
