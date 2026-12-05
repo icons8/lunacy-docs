@@ -4,6 +4,18 @@
 
 
 
+# Version 16 Beta
+
+To get beta updates in Lunacy, go to **Help** > **About** and select **Check for Beta Updates**.
+
+[Windows Installer (x64)](https://lcdn.icons8.com/setup/beta/LunacySetup_x64.exe) \| [macOS Installer](https://lcdn.icons8.com/setup/beta/Lunacy.dmg) \| [Linux Installer (x64)](https://lcdn.icons8.com/setup/beta/Lunacy.deb) \| [Linux Installer (ARM64)](https://lcdn.icons8.com/setup/beta/Lunacy.ARM.deb)
+
+- **Local Libraries**. Click the book icon in a local document to connect a .free file and reuse its components, styles, and variables offline.
+- **Progressive Blur**. Vary blur strength across a layer. Move control points on the canvas and set a blur radius for each one.
+- **Updated packages**. New versions of the libraries behind Lunacy’s interface, rendering, and text bring a range of small improvements.
+- **More precise alignment**. Layers now center and snap to guides at exact positions, even between pixels.
+- **Older .free files**. Fixed an issue that prevented some Lunacy 14.1 files with color variables from opening.
+
 # Version 15
 
 *Release date: November 28, 2026*
