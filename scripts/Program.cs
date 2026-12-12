@@ -1,7 +1,7 @@
 ﻿using System.Text.RegularExpressions;
 
 var rootPath = new DirectoryInfo(AppContext.BaseDirectory).Parent!.Parent!.Parent!.Parent!.FullName;
-string[] optionalPages = ["contact.md", "localization.md", "troubleshooting.md", "subscriptions.md", "rn_before_v10.md", "free-format.md", "release-notes.md"];
+string[] optionalPages = ["contact.md", "troubleshooting.md", "subscriptions.md", "rn_before_v10.md", "free-format.md", "release-notes.md"];
 //clear raw folder
 var rawPath = Path.Combine(rootPath, "docs", "raw");
 var llmsPath = Path.Combine(rootPath, "docs", "llms.txt");

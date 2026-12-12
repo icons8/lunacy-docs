@@ -18,8 +18,8 @@ page_nav:
         content: FAQs
         url: '/faq'
     prev:
-        content: Localization
-        url: '/localization'
+        content: Shortcuts
+        url: '/shortcuts'
 ---
 
 Lunacy is completely free, both for personal and commercial use. We also have paid subscription plans you can choose from to get additional features and expand your design toolset.

@@ -113,10 +113,6 @@ grid_navigation:
       excerpt: Make your workflow faster by learning Lunacy's shortcuts
       url: '/shortcuts'
       icon: 'keyboard'
-    - title: 'Localization'
-      excerpt: Help us localize Lunacy to your language 
-      url: '/localization'
-      icon: 'translation'
     - title: 'Plans and pricing'
       excerpt: Find out about our subscription options 
       url: '/subscriptions'

@@ -54,8 +54,6 @@ doks:
       url: '/tips'
     - title: 'Shortcuts'
       url: '/shortcuts'
-    - title: 'Localization'
-      url: '/localization'
     - title: 'Plans and pricing'
       url: '/subscriptions'
     - title: 'FAQ'

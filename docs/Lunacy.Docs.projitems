@@ -75,7 +75,6 @@
     <None Include="$(MSBuildThisFileDirectory)export.md" />
     <None Include="$(MSBuildThisFileDirectory)index.md" />
     <None Include="$(MSBuildThisFileDirectory)interface.md" />
-    <None Include="$(MSBuildThisFileDirectory)localization.md" />
     <None Include="$(MSBuildThisFileDirectory)lunacy license.md" />
     <None Include="$(MSBuildThisFileDirectory)man\help.md" />
     <None Include="$(MSBuildThisFileDirectory)man\hot-keys.md" />
@@ -136,9 +135,6 @@
     <Content Include="$(MSBuildThisFileDirectory)public\editing_rotating.gif" />
     <Content Include="$(MSBuildThisFileDirectory)public\editing_select_multiple_objects.gif" />
     <Content Include="$(MSBuildThisFileDirectory)public\editing_select_single_object.gif" />
-    <Content Include="$(MSBuildThisFileDirectory)public\localization_crowdin_screenshot_link.png" />
-    <Content Include="$(MSBuildThisFileDirectory)public\localization_crowdin_search.png" />
-    <Content Include="$(MSBuildThisFileDirectory)public\localization_find_crowdin_project.png" />
     <Content Include="$(MSBuildThisFileDirectory)public\lunacy_screenshot_main.png" />
     <Content Include="$(MSBuildThisFileDirectory)public\mAz4bmww76HilrhUizdqvw_img_0.png" />
     <Content Include="$(MSBuildThisFileDirectory)public\mAz4bmww76HilrhUizdqvw_img_1.png" />

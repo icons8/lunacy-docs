@@ -359,8 +359,6 @@ This version brings a new render engine, which means higher FPS and lower input 
 
 Big thanks to *Smessaert* for helping us out with the Dutch localization.
 
-If you also want to take part in Lunacy localization, click <a href="https://lunacy.docs.icons8.com/localization/" target="_blank">here</a>.
-
 ### Improvements
 
 * We reduced the number of points used to build smooth corners. Thanks to that, squircles now appear even smoother than before.
@@ -525,8 +523,6 @@ Upon start, Lunacy automatically picks the server with the best latency.
 
 * Big thanks to *ELEKTRONEK* and *PETR.ZACHRDLA* for helping us out with the Czech localization.
 * Kudos to *ĐINH HUY HOÀNG* for the Vietnamese localization.
-
-If you also want to take part in Lunacy localization, click <a href="https://lunacy.docs.icons8.com/localization/" target="_blank">here</a>.
 
 ### Improvements
 
@@ -1136,8 +1132,6 @@ Big thanks to Sargis_k for helping us out with the Armenian localization.
 
 ![Lunacy cloud](/public/rn70-armen.png)
 
-
-If you also want to take part in Lunacy localization, click <a href="https://lunacy.docs.icons8.com/localization/" target="_blank">here</a>.
 
 
 ### Improvements
@@ -2455,7 +2449,6 @@ Languages:
 — French  
 — Russian  
 — Ukrainian    
-**[Help us improve the translation of Lunacy for other languages](http://docs.icons8.com/localization/)**  
 ### Improvements
 - Added **Return to Instance** symbol button 
 - Added functionality to change and delete symbols from symbols panel
