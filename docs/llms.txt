@@ -21,7 +21,7 @@
 - [Styles](https://lunacy.docs.icons8.com/raw/layerstyles.md): Learn how to speed up your work with styles.
 - [Built-in graphics](https://lunacy.docs.icons8.com/raw/libraries.md): How to make use of our built-in icons, photos, images and UI kits.
 - [Linked design](https://lunacy.docs.icons8.com/raw/linked_design.md): How to update live webpages directly from Lunacy.
-- [MCP](https://lunacy.docs.icons8.com/raw/mcp.md): Connect an AI client to Lunacy through Model Context Protocol.
+- [MCP](https://lunacy.docs.icons8.com/raw/mcp.md): Connect a local AI client to Lunacy over Streamable HTTP or stdio.
 - [Plugin API v2 reference](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md): All typed document, component, style, variable and library methods and schemas.
 - [Plugin API reference](https://lunacy.docs.icons8.com/raw/plugin-api.md): Complete legacy HTTP, WebSocket event and plugin UI contracts.
 - [Plugin UI guide](https://lunacy.docs.icons8.com/raw/plugin-ui.md): Build plugin dialogs with native fields, values and lifecycle events.

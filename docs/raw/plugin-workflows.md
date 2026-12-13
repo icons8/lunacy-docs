@@ -3,11 +3,17 @@
 > Complete examples for discovery, revision checks, validation, mutations and recovery
 
 
-This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md) at commit `7b82b781`, checked on November 5, 2026. See [Plugins](https://lunacy.docs.icons8.com/raw/plugins.md) for installation and manifests.
+This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) at commit `e700e987`, updated on December 14, 2026. See [Plugins](https://lunacy.docs.icons8.com/raw/plugins.md) for installation and manifests.
 
-These examples use the preview [Automation API v2](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md). They need a matching Lunacy build; probe `/v2/get_session` instead of assuming an installed release includes them. HTTP requests contain the documented body directly. The grouped MCP/AI Chat `request.operation` wrapper is not part of HTTP.
+These examples use the preview [Automation API v2](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md). Check `/v2/get_session` for available
+operations. Send each HTTP body directly to its route. Only MCP and AI Chat use the grouped
+`request.operation` wrapper.
 
 The sequence is discovery → explicit target → revision → validation → commit → readback. Run examples on a document you intend to edit. Placeholders in JSON, such as `<document-handle>`, must be replaced with actual discovered values.
+
+Before running the scripts in Lunacy 16, install a plugin, restart Lunacy and open a test document.
+Use the [plugin HTTP base URL](https://lunacy.docs.icons8.com/raw/plugin-api.md#connection-and-response-formats) for `LUNACY_API`.
+Leave off the `/mcp` suffix and keep MCP credentials out of plugin code.
 
 ## A complete variable workflow
 
