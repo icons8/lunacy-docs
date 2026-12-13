@@ -12,8 +12,8 @@ icon: 'activity-history'
 # Micro navigation
 left_menu_off: false
 release_note:
-    - title: Version 16 Beta
-      url: 'version-16-beta'
+    - title: Version 16
+      url: 'version-16'
     - title: Version 15
       url: 'version-15'
     - title: Version 14
@@ -40,11 +40,11 @@ page_nav:
 ---
 
 
-# Version 16 Beta
+# Version 16
 
-To get beta updates in Lunacy, go to **Help** > **About** and select **Check for Beta Updates**.
+*Release date: December 14, 2026*
 
-[Windows Installer (x64)](https://lcdn.icons8.com/setup/beta/LunacySetup_x64.exe) \| [macOS Installer](https://lcdn.icons8.com/setup/beta/Lunacy.dmg) \| [Linux Installer (x64)](https://lcdn.icons8.com/setup/beta/Lunacy.deb) \| [Linux Installer (ARM64)](https://lcdn.icons8.com/setup/beta/Lunacy.ARM.deb)
+<a href="https://www.microsoft.com/store/apps/9pnlmkkpcljj?ocid=badge" target="_blank">Microsoft Store</a> \| [Windows Installer (x64)](https://lcdn.icons8.com/setup/LunacySetup_16.0.exe) \| <a href="https://apps.apple.com/app/id1582493835" target="_blank">App Store</a> \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_16.0.dmg) \| <a href="https://snapcraft.io/lunacy" target="_blank">Snapcraft</a> \| [Linux Installer (x64)](https://lcdn.icons8.com/setup/Lunacy_16.0.deb) \| [Linux Installer (ARM64)](https://lcdn.icons8.com/setup/lunacy_16.0_arm64.deb) \| [Flatpak](https://flathub.org/en/apps/com.icons8.Lunacy)
 
 - **Local Libraries**. Click the book icon in a local document to connect a .free file and reuse its components, styles, and variables offline.
 - **[MCP](https://lunacy.docs.icons8.com/mcp/)**. Connect to Lunacy over Streamable HTTP. The server starts automatically when you open the app.
@@ -111,7 +111,7 @@ To get beta updates in Lunacy, go to **Help** > **About** and select **Check for
 
 *Release date: November 28, 2026*
 
-<a href="https://www.microsoft.com/store/apps/9pnlmkkpcljj?ocid=badge" target="_blank">Microsoft Store</a> \| [Windows Installer](https://lcdn.icons8.com/setup/LunacySetup_15.0.exe) \| <a href="https://apps.apple.com/app/id1582493835" target="_blank">App Store</a> \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_15.0.dmg) \| <a href="https://snapcraft.io/lunacy" target="_blank">Snapcraft</a> \| [Linux Installer](https://lcdn.icons8.com/setup/Lunacy_15.0.deb) \| [Flatpak](https://flathub.org/en/apps/com.icons8.Lunacy)
+[Windows Installer](https://lcdn.icons8.com/setup/LunacySetup_15.0.exe) \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_15.0.dmg) \| [Linux Installer](https://lcdn.icons8.com/setup/Lunacy_15.0.deb)
 
 - **Component properties**. Use them to customize your components.
 - **Variable themes**. Create as many themes as you need and switch between them.
