@@ -52,6 +52,60 @@ To get beta updates in Lunacy, go to **Help** > **About** and select **Check for
 - **Updated packages**. New versions of the libraries behind Lunacy’s interface, rendering, and text bring a range of small improvements.
 - **More precise alignment**. Layers now center and snap to guides at exact positions, even between pixels.
 - **Older .free files**. Fixed an issue that prevented some Lunacy 14.1 files with color variables from opening.
+- **Sketch and Figma**. We improved Sketch import and export, as well as Figma import.
+- **46 new language options**. Choose your language in **Help → Language**. We also made over 10,000 corrections to existing translations.
+
+<details>
+<summary>See all 46 new language options</summary>
+<ul style="columns: 14em;">
+  <li>Albanian</li>
+  <li>Amharic</li>
+  <li>Azerbaijani (Latin)</li>
+  <li>Belarusian</li>
+  <li>Bengali</li>
+  <li>Bulgarian</li>
+  <li>Burmese</li>
+  <li>Catalan</li>
+  <li>Croatian</li>
+  <li>Danish</li>
+  <li>Egyptian Arabic</li>
+  <li>Estonian</li>
+  <li>Filipino</li>
+  <li>Finnish</li>
+  <li>Georgian</li>
+  <li>Greek</li>
+  <li>Gujarati</li>
+  <li>Hindi</li>
+  <li>Icelandic</li>
+  <li>Kannada</li>
+  <li>Kazakh</li>
+  <li>Khmer</li>
+  <li>Latvian</li>
+  <li>Lithuanian</li>
+  <li>Macedonian</li>
+  <li>Malay</li>
+  <li>Malayalam</li>
+  <li>Marathi</li>
+  <li>Nepali</li>
+  <li>Norwegian Bokmål</li>
+  <li>Odia</li>
+  <li>Pashto</li>
+  <li>Portuguese (Portugal)</li>
+  <li>Punjabi (Gurmukhi)</li>
+  <li>Punjabi (Shahmukhi)</li>
+  <li>Serbian (Cyrillic)</li>
+  <li>Slovak</li>
+  <li>Slovenian</li>
+  <li>Spanish (Latin America)</li>
+  <li>Swahili</li>
+  <li>Swedish</li>
+  <li>Tamil</li>
+  <li>Telugu</li>
+  <li>Thai</li>
+  <li>Urdu</li>
+  <li>Uzbek (Latin)</li>
+</ul>
+</details>
 
 # Version 15
 
