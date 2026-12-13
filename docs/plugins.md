@@ -35,7 +35,7 @@ The complete references are available on this site:
 - [MCP](https://lunacy.docs.icons8.com/mcp/) — connect an external AI client to the grouped tools.
 - [AI Chat](https://lunacy.docs.icons8.com/ai-chat/) — use the same automation from Lunacy's built-in chat.
 
-For runnable examples and development articles, use [lunacy-plugins](https://github.com/icons8/lunacy-plugins), its [API v2 reference](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_V2_REFERENCE.md), and [automation workflows](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md).
+For runnable examples and development articles, use [lunacy-plugins](https://github.com/icons8/lunacy-plugins), its [API v2 reference](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_V2_REFERENCE.md), and [automation workflows](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md).
 
 ## Install a plugin
 
@@ -48,6 +48,12 @@ For runnable examples and development articles, use [lunacy-plugins](https://git
 The actual application-data location depends on the platform and package variant. Use the menu command rather than copying a path from another computer or package.
 
 Plugins run programs with your user's operating-system permissions. Inspect a plugin before installing it. The local connection does not prevent the plugin from sending data to another service.
+
+### Check the connection
+
+In Lunacy 16 the local HTTP listener starts automatically. Once Lunacy loads a utility or service plugin, you can call the plugin routes directly. If `GET /v2/get_session` returns HTTP 401, first check that Lunacy loaded the plugin after restart. A service plugin also starts the WebSocket server for events.
+
+Use the HTTP base URL, normally `http://localhost:31415`, for plugin requests. The [MCP endpoint](https://lunacy.docs.icons8.com/mcp/) at `/mcp` is for AI clients and always requires authorization. Keep MCP credentials out of plugin code.
 
 ## Manifest and lifecycle
 
@@ -188,4 +194,4 @@ FREE geometry and the saved `.free` archive are documented in the [FREE format r
 
 ## Next steps
 
-Use the [complete typed API](https://lunacy.docs.icons8.com/plugin-api-v2/) for all actions and exact fields, or the [legacy/events/UI reference](https://lunacy.docs.icons8.com/plugin-api/) to extend an existing plugin. The [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md) provides request sequences and recovery examples.
+Use the [complete typed API](https://lunacy.docs.icons8.com/plugin-api-v2/) for all actions and exact fields, or the [legacy/events/UI reference](https://lunacy.docs.icons8.com/plugin-api/) to extend an existing plugin. The [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) provides request sequences and recovery examples.

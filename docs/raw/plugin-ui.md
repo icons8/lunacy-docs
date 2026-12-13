@@ -1332,9 +1332,9 @@ When implementing preset system:
 
 ## Additional Resources
 
-- [Quick Start Guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/QUICK_START.md) - Your first plugin in 5 minutes
-- [Quick Start UI Guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/QUICK_START_UI.md) - Smart Duplicate tutorial
-- [Plugin Development Guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/PLUGIN_DEVELOPMENT_GUIDE.md) - Complete REST API reference
+- [Quick Start Guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/QUICK_START.md) - Your first plugin in 5 minutes
+- [Quick Start UI Guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/QUICK_START_UI.md) - Smart Duplicate tutorial
+- [Plugin Development Guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/PLUGIN_DEVELOPMENT_GUIDE.md) - Complete REST API reference
 - [API Reference](https://lunacy.docs.icons8.com/raw/plugin-api.md) - Full endpoint documentation
 - [Best Practices](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/BEST_PRACTICES.md) - Development patterns
 - [Examples](https://github.com/icons8/lunacy-plugins/tree/7b82b78118e2c66a474f3d556b171903af12bcbc/examples) - Working plugin examples

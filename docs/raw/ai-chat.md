@@ -24,7 +24,7 @@ Use the base URL required by your provider. Lunacy's client sends chat-completio
 
 Changing base URL or token creates unapplied settings until you use Apply. Model selection and reasoning options depend on the models exposed by the configured provider. A failed connection check or empty model list needs to be resolved before expecting document automation to work.
 
-AI Chat uses application handlers directly inside Lunacy. It does not require you to enable the external MCP listener or configure another desktop AI client.
+AI Chat runs tools directly inside Lunacy. You can use it without configuring an external MCP client or copying an authorization header.
 
 ## Ask for a bounded task
 
@@ -108,4 +108,4 @@ The assistant still uses Lunacy's document access, read-only, filesystem-grant a
 | File access denied | Grant access through the normal application open/save workflow. |
 | A generated binding/override is unsupported | Inspect the target's native representation or edit the accessible source asset. |
 
-The [MCP tool catalog](https://lunacy.docs.icons8.com/raw/mcp.md) explains the shared operation names. For exact request fields and developer examples, use the [complete Plugin API v2 reference](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md) and the [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md).
+The [MCP tool catalog](https://lunacy.docs.icons8.com/raw/mcp.md) explains the shared operation names. For exact request fields and developer examples, use the [complete Plugin API v2 reference](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md) and the [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md).

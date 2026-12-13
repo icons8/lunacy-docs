@@ -4,7 +4,7 @@ permalink: /mcp/
 keywords:
 comments: false
 title: MCP
-description: Connect an AI client to Lunacy through Model Context Protocol
+description: Connect a local AI client to Lunacy over Streamable HTTP or stdio
 icon: 'icons8-new-logo'
 micro_nav: false
 page_nav:
@@ -18,30 +18,35 @@ page_nav:
 
 ## What MCP does
 
-Lunacy's Model Context Protocol server lets an external AI client inspect and edit the open editor. The client starts a local stdio process, and that process calls the running application's local Automation API. The GUI must be running for document operations.
-
-The current grouped catalog contains 11 tools. It covers document/page management, reusable assets, layer geometry, images/export, history, and help. It shares the same production editing operations as [plugins](https://lunacy.docs.icons8.com/plugins/) and the built-in [AI Chat](https://lunacy.docs.icons8.com/ai-chat/).
-
-### Availability
-
-The 11-tool catalog described here requires a build that includes the grouped automation update. Other released builds can expose a different inventory. Check your client's `tools/list`, then read `session.get` for the running application's native operations, binding locations and limits. A tool's presence does not grant permission to edit a document or library.
-
-The 26 underlying HTTP v2 methods are documented in the [complete API reference](https://lunacy.docs.icons8.com/plugin-api-v2/). That reference also provides the exact action fields used inside grouped requests.
+Lunacy 16 starts a local Streamable HTTP server when you open the desktop app. An external AI client can inspect and edit documents in the running editor. You only need to configure the client once. Keep Lunacy open while you work.
 
 ## Connect a client
 
-1. Open Lunacy and a document you intend to work with.
-2. Enable **AI → Model Context Protocol → Enable MCP Server**. Wording can vary with the UI language.
-3. Use **Copy MCP Server Entry** to get a configuration entry for your installation. **Copy MCP Servers File** produces a complete configuration object for a new client setup.
-4. Add the copied entry to your MCP client's configuration. Preserve other server entries and the surrounding configuration.
-5. Restart or reconnect that client and refresh its tool inventory.
-6. Ask it to read the session and list documents before editing.
+1. Open Lunacy and choose **AI → Model Context Protocol**.
+2. Choose **Copy MCP server entry** to add Lunacy to an existing configuration. Choose **Copy MCP servers file** for a new file in the `mcpServers` JSON format.
+3. In a trusted client, select **Streamable HTTP** and use the copied URL and `Authorization` header. If the client uses a different configuration format, transfer both values into its server settings. Preserve any other server entries.
+4. Reconnect the client and ask it to list the open documents. Check the document name before asking it to make changes.
 
-Use the generated configuration because executable paths and launch commands differ between regular, Store, and Flatpak packages. A regular installation uses the application executable with `-mcp`; the stdio helper is distinct from the GUI window. Advanced `--host` and `--port` arguments select the Automation API endpoint used by the helper. They do not create another editor document session or grant access to a remote account.
+The default URL is `http://localhost:31415/mcp`. Use a client on the same machine that supports custom headers. The URL alone is insufficient. The copied configuration contains a private bearer token that grants access to the editor. Keep it out of repositories, screenshots and chat messages. The AI client may send document data and screenshots to its provider.
 
-Any client that supports this stdio MCP server can be configured using its own server-entry format. Exact configuration-file locations and restart behavior belong to that client, rather than to Lunacy.
+### Troubleshoot a connection
 
-The transport is local. The selected AI client or provider can still receive the document data, tool responses, and screenshots used for the conversation. Review that client's settings before sharing sensitive work.
+- **Connection refused**. Make sure Lunacy is open. If another app was using port 31415 when Lunacy started, copy the configuration again to get the current port.
+- **HTTP 401**. Check that the client sends the entire `Authorization` header from the copied entry, including the `Bearer` prefix.
+- **HTTP 403**. Use a local desktop client. Lunacy rejects requests that include an `Origin` header, even from a local address.
+- **Revoke access**. Quit Lunacy and its stdio helpers, remove `mcp.token` from the folder shown by **Help → Open App Data Folder**, then restart Lunacy. Copy the new configuration only to clients you trust.
+
+### Existing stdio clients and older builds
+
+Clients that require stdio can still launch Lunacy with `-mcp` or `-mcp_svg`. The helper connects to the running editor and automatically supplies the local credential only for `localhost:31415`. Overriding `--host` with `127.0.0.1` or choosing another `--port` can result in HTTP 401. If the editor selected another port, use the copied Streamable HTTP configuration with a compatible client.
+
+If your build still shows a server checkbox under **AI → Model Context Protocol**, enable it and use the stdio configuration generated by that build. The launch command can vary by package.
+
+## Check the available tools
+
+The grouped catalog shares 11 tools with [AI Chat](https://lunacy.docs.icons8.com/ai-chat/) and uses the same editing operations as [plugins](https://lunacy.docs.icons8.com/plugins/). Older builds may expose different tools. Check `tools/list` and call `session.get` for the current operations, bindings and limits. A listed tool does not grant permission to edit a document or library.
+
+The [API v2 reference](https://lunacy.docs.icons8.com/plugin-api-v2/) describes the 26 underlying HTTP methods and their request fields.
 
 ## The 11 tools
 
@@ -61,7 +66,7 @@ Each call has one `request` object and an `operation` discriminator. Dotted name
 | `history` | `list`, `undo`, `redo` |
 | `documentation` | `topic`, `free_format`, `prompt` |
 
-FREE and SVG modes expose the same groups and both geometry formats. The alternate command-line mode is `-mcp_svg`; FREE mode also exposes its prompt endpoints. Do not assume that an inventory cached from an older build is current.
+Streamable HTTP and both stdio modes expose the same groups and geometry formats. HTTP and `-mcp` also expose the two documentation prompts. Do not assume that an inventory cached from an older build is current.
 
 ## First calls
 
@@ -150,4 +155,4 @@ The session's operation descriptors name underlying HTTP routes. To use a route 
 
 The old standalone MCP names are no longer advertised by the grouped build. Refresh the client inventory after updating. Existing HTTP endpoints remain available to plugins.
 
-See the [repository API article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_V2_REFERENCE.md) and [workflow examples](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md) for complete method/action payloads.
+See the [repository API article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_V2_REFERENCE.md) and [workflow examples](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) for complete method/action payloads.

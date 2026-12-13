@@ -16,7 +16,7 @@ page_nav:
         url: '/mcp'
 ---
 
-This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_REFERENCE.md) at commit `7b82b781`, checked on November 5, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
+This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_REFERENCE.md) at commit `e700e987`, updated on December 14, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
 
 This page documents the legacy layer/image/export API and plugin WebSocket/UI contracts. The new document, component, style, variable and library operations have a separate [Automation API v2 reference](https://lunacy.docs.icons8.com/plugin-api-v2/), [complete request schemas](https://lunacy.docs.icons8.com/plugin-api-schemas/), and [worked workflows](https://lunacy.docs.icons8.com/plugin-workflows/).
 
@@ -24,7 +24,21 @@ The v2 additions require a matching preview build. Probe `/v2/get_session`; do n
 
 ## Connection and response formats
 
-The default HTTP address is `http://localhost:31415`. The plugin WebSocket server starts at `ws://localhost:31416`. Each server can choose a later available port independently; use the running application's actual ports. An installed valid plugin starts the local automation service automatically. For standalone development, **AI → Model Context Protocol → MCP server enabled** can enable it without a plugin. See the [development guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/PLUGIN_DEVELOPMENT_GUIDE.md) for manifests and lifecycle modes.
+Lunacy 16 starts its local HTTP listener automatically. Install a utility or service plugin and restart
+Lunacy before testing direct routes such as `/getselected` or `/v2/get_session`. If no plugin has loaded,
+these requests return HTTP 401 without authorization. Check the plugin folder and manifest first.
+
+| Connection | Default address | When to use it |
+| --- | --- | --- |
+| Plugin HTTP | `http://localhost:31415` | Send requests directly to plugin routes. |
+| Plugin WebSocket | `ws://localhost:31416` | Receive events after Lunacy loads a service plugin. |
+| [MCP](https://lunacy.docs.icons8.com/mcp/) | `http://localhost:31415/mcp` | Connect an external AI client using the authorization header from Lunacy. |
+
+If port 31415 is busy, HTTP skips the WebSocket default and tries 31417 next. Use the actual HTTP port
+shown in **AI → Model Context Protocol → Copy MCP server entry**. For plugins, use only the base URL.
+Keep the copied authorization header private. The MCP endpoint requires it even when a plugin is installed.
+
+See the [development guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/PLUGIN_DEVELOPMENT_GUIDE.md) for manifests and lifecycle modes.
 
 Legacy endpoints return different formats: FREE JSON text, plain text, structured JSON, SVG or binary bytes. There is no universal legacy success/error envelope. Many string-based tools return a plain-text operation failure even with HTTP 200. Inspect the documented body as well as status. JSON text may arrive with `text/plain`; do not assume `response.json()` works for every endpoint. UI operations have their own `success` property; only `/v2/*` uses the v2 `ok` envelope.
 
@@ -217,7 +231,7 @@ Fields support `id`, `type`, `label`, and optional `description`, `placeholder`,
 }
 ```
 
-Register after the WebSocket `plugin_initialized` handshake and repeat after reconnecting. See the [UI tutorial](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/QUICK_START_UI.md), [UI guide](https://lunacy.docs.icons8.com/plugin-ui/), and [service example](https://github.com/icons8/lunacy-plugins/tree/7b82b78118e2c66a474f3d556b171903af12bcbc/featured-plugins/bitmap-to-vector-plugin).
+Register after the WebSocket `plugin_initialized` handshake and repeat after reconnecting. See the [UI tutorial](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/QUICK_START_UI.md), [UI guide](https://lunacy.docs.icons8.com/plugin-ui/), and [service example](https://github.com/icons8/lunacy-plugins/tree/7b82b78118e2c66a474f3d556b171903af12bcbc/featured-plugins/bitmap-to-vector-plugin).
 
 ## WebSocket events
 

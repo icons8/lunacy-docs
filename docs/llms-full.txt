@@ -112,7 +112,7 @@ Use the base URL required by your provider. Lunacy's client sends chat-completio
 
 Changing base URL or token creates unapplied settings until you use Apply. Model selection and reasoning options depend on the models exposed by the configured provider. A failed connection check or empty model list needs to be resolved before expecting document automation to work.
 
-AI Chat uses application handlers directly inside Lunacy. It does not require you to enable the external MCP listener or configure another desktop AI client.
+AI Chat runs tools directly inside Lunacy. You can use it without configuring an external MCP client or copying an authorization header.
 
 ## Ask for a bounded task
 
@@ -196,7 +196,7 @@ The assistant still uses Lunacy's document access, read-only, filesystem-grant a
 | File access denied | Grant access through the normal application open/save workflow. |
 | A generated binding/override is unsupported | Inspect the target's native representation or edit the accessible source asset. |
 
-The [MCP tool catalog](https://lunacy.docs.icons8.com/mcp/) explains the shared operation names. For exact request fields and developer examples, use the [complete Plugin API v2 reference](https://lunacy.docs.icons8.com/plugin-api-v2/) and the [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md).
+The [MCP tool catalog](https://lunacy.docs.icons8.com/mcp/) explains the shared operation names. For exact request fields and developer examples, use the [complete Plugin API v2 reference](https://lunacy.docs.icons8.com/plugin-api-v2/) and the [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md).
 
 
 # Auto layout
@@ -3511,34 +3511,39 @@ In your browser, reload the page by pressing `Ctrl + F5`/ `⌘ ⌥ R` to make su
 # MCP
 Source: https://lunacy.docs.icons8.com/raw/mcp.md
 
-Connect an AI client to Lunacy through Model Context Protocol
+Connect a local AI client to Lunacy over Streamable HTTP or stdio
 
 ## What MCP does
 
-Lunacy's Model Context Protocol server lets an external AI client inspect and edit the open editor. The client starts a local stdio process, and that process calls the running application's local Automation API. The GUI must be running for document operations.
-
-The current grouped catalog contains 11 tools. It covers document/page management, reusable assets, layer geometry, images/export, history, and help. It shares the same production editing operations as [plugins](https://lunacy.docs.icons8.com/plugins/) and the built-in [AI Chat](https://lunacy.docs.icons8.com/ai-chat/).
-
-### Availability
-
-The 11-tool catalog described here requires a build that includes the grouped automation update. Other released builds can expose a different inventory. Check your client's `tools/list`, then read `session.get` for the running application's native operations, binding locations and limits. A tool's presence does not grant permission to edit a document or library.
-
-The 26 underlying HTTP v2 methods are documented in the [complete API reference](https://lunacy.docs.icons8.com/plugin-api-v2/). That reference also provides the exact action fields used inside grouped requests.
+Lunacy 16 starts a local Streamable HTTP server when you open the desktop app. An external AI client can inspect and edit documents in the running editor. You only need to configure the client once. Keep Lunacy open while you work.
 
 ## Connect a client
 
-1. Open Lunacy and a document you intend to work with.
-2. Enable **AI → Model Context Protocol → Enable MCP Server**. Wording can vary with the UI language.
-3. Use **Copy MCP Server Entry** to get a configuration entry for your installation. **Copy MCP Servers File** produces a complete configuration object for a new client setup.
-4. Add the copied entry to your MCP client's configuration. Preserve other server entries and the surrounding configuration.
-5. Restart or reconnect that client and refresh its tool inventory.
-6. Ask it to read the session and list documents before editing.
+1. Open Lunacy and choose **AI → Model Context Protocol**.
+2. Choose **Copy MCP server entry** to add Lunacy to an existing configuration. Choose **Copy MCP servers file** for a new file in the `mcpServers` JSON format.
+3. In a trusted client, select **Streamable HTTP** and use the copied URL and `Authorization` header. If the client uses a different configuration format, transfer both values into its server settings. Preserve any other server entries.
+4. Reconnect the client and ask it to list the open documents. Check the document name before asking it to make changes.
 
-Use the generated configuration because executable paths and launch commands differ between regular, Store, and Flatpak packages. A regular installation uses the application executable with `-mcp`; the stdio helper is distinct from the GUI window. Advanced `--host` and `--port` arguments select the Automation API endpoint used by the helper. They do not create another editor document session or grant access to a remote account.
+The default URL is `http://localhost:31415/mcp`. Use a client on the same machine that supports custom headers. The URL alone is insufficient. The copied configuration contains a private bearer token that grants access to the editor. Keep it out of repositories, screenshots and chat messages. The AI client may send document data and screenshots to its provider.
 
-Any client that supports this stdio MCP server can be configured using its own server-entry format. Exact configuration-file locations and restart behavior belong to that client, rather than to Lunacy.
+### Troubleshoot a connection
 
-The transport is local. The selected AI client or provider can still receive the document data, tool responses, and screenshots used for the conversation. Review that client's settings before sharing sensitive work.
+- **Connection refused**. Make sure Lunacy is open. If another app was using port 31415 when Lunacy started, copy the configuration again to get the current port.
+- **HTTP 401**. Check that the client sends the entire `Authorization` header from the copied entry, including the `Bearer` prefix.
+- **HTTP 403**. Use a local desktop client. Lunacy rejects requests that include an `Origin` header, even from a local address.
+- **Revoke access**. Quit Lunacy and its stdio helpers, remove `mcp.token` from the folder shown by **Help → Open App Data Folder**, then restart Lunacy. Copy the new configuration only to clients you trust.
+
+### Existing stdio clients and older builds
+
+Clients that require stdio can still launch Lunacy with `-mcp` or `-mcp_svg`. The helper connects to the running editor and automatically supplies the local credential only for `localhost:31415`. Overriding `--host` with `127.0.0.1` or choosing another `--port` can result in HTTP 401. If the editor selected another port, use the copied Streamable HTTP configuration with a compatible client.
+
+If your build still shows a server checkbox under **AI → Model Context Protocol**, enable it and use the stdio configuration generated by that build. The launch command can vary by package.
+
+## Check the available tools
+
+The grouped catalog shares 11 tools with [AI Chat](https://lunacy.docs.icons8.com/ai-chat/) and uses the same editing operations as [plugins](https://lunacy.docs.icons8.com/plugins/). Older builds may expose different tools. Check `tools/list` and call `session.get` for the current operations, bindings and limits. A listed tool does not grant permission to edit a document or library.
+
+The [API v2 reference](https://lunacy.docs.icons8.com/plugin-api-v2/) describes the 26 underlying HTTP methods and their request fields.
 
 ## The 11 tools
 
@@ -3558,7 +3563,7 @@ Each call has one `request` object and an `operation` discriminator. Dotted name
 | `history` | `list`, `undo`, `redo` |
 | `documentation` | `topic`, `free_format`, `prompt` |
 
-FREE and SVG modes expose the same groups and both geometry formats. The alternate command-line mode is `-mcp_svg`; FREE mode also exposes its prompt endpoints. Do not assume that an inventory cached from an older build is current.
+Streamable HTTP and both stdio modes expose the same groups and geometry formats. HTTP and `-mcp` also expose the two documentation prompts. Do not assume that an inventory cached from an older build is current.
 
 ## First calls
 
@@ -3647,7 +3652,7 @@ The session's operation descriptors name underlying HTTP routes. To use a route 
 
 The old standalone MCP names are no longer advertised by the grouped build. Refresh the client inventory after updating. Existing HTTP endpoints remain available to plugins.
 
-See the [repository API article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_V2_REFERENCE.md) and [workflow examples](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md) for complete method/action payloads.
+See the [repository API article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_V2_REFERENCE.md) and [workflow examples](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) for complete method/action payloads.
 
 
 # Plugin API v2 reference
@@ -3655,13 +3660,19 @@ Source: https://lunacy.docs.icons8.com/raw/plugin-api-v2.md
 
 All typed document, component, style, variable and library methods and schemas
 
-This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_V2_REFERENCE.md) at commit `7b82b781`, checked on November 5, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
+This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_V2_REFERENCE.md) at commit `e700e987`, updated on December 14, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
 
-> Availability: preview API. Use a matching Lunacy build that advertises these operations through `/v2/get_session`; older installed releases may not include them. Snapshot checked on 2026-11-05.
+> Availability depends on your build. Check `/v2/get_session` for supported operations.
+> The operation descriptions below reflect the November 5, 2026 preview.
 
 This reference documents direct HTTP calls from plugins. MCP and the built-in AI Chat group the same operations into 11 tools, but a plugin sends the HTTP body directly: do not add the MCP `request.operation` wrapper. Legacy layer, image, export, event and UI contracts remain available in the [legacy API reference](https://lunacy.docs.icons8.com/plugin-api/) and [UI guide](https://lunacy.docs.icons8.com/plugin-ui/). Start with the [worked workflows](https://lunacy.docs.icons8.com/plugin-workflows/).
 
 ## Transport and availability
+
+In Lunacy 16, install a plugin and restart Lunacy before running these examples. An unauthenticated
+`/v2/get_session` request returns HTTP 401 if no plugin has loaded. Check the
+[connection guide](https://lunacy.docs.icons8.com/plugin-api/#connection-and-response-formats)
+before troubleshooting individual operations.
 
 The usual base URL is `http://localhost:31415`; use the address configured by the running application. All 26 methods below accept POST JSON. `get_session` also accepts GET. Request and response property names are camelCase; enum/discriminator values are strings. JSON member order does not matter. Unknown fields, unknown actions, numeric enums and malformed typed references are rejected. A valid parser schema does not grant permissions or establish a valid model operation.
 
@@ -4954,7 +4965,7 @@ Source: https://lunacy.docs.icons8.com/raw/plugin-api.md
 
 Complete legacy HTTP, WebSocket event and plugin UI contracts
 
-This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_REFERENCE.md) at commit `7b82b781`, checked on November 5, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
+This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_REFERENCE.md) at commit `e700e987`, updated on December 14, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
 
 This page documents the legacy layer/image/export API and plugin WebSocket/UI contracts. The new document, component, style, variable and library operations have a separate [Automation API v2 reference](https://lunacy.docs.icons8.com/plugin-api-v2/), [complete request schemas](https://lunacy.docs.icons8.com/plugin-api-schemas/), and [worked workflows](https://lunacy.docs.icons8.com/plugin-workflows/).
 
@@ -4962,7 +4973,21 @@ The v2 additions require a matching preview build. Probe `/v2/get_session`; do n
 
 ## Connection and response formats
 
-The default HTTP address is `http://localhost:31415`. The plugin WebSocket server starts at `ws://localhost:31416`. Each server can choose a later available port independently; use the running application's actual ports. An installed valid plugin starts the local automation service automatically. For standalone development, **AI → Model Context Protocol → MCP server enabled** can enable it without a plugin. See the [development guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/PLUGIN_DEVELOPMENT_GUIDE.md) for manifests and lifecycle modes.
+Lunacy 16 starts its local HTTP listener automatically. Install a utility or service plugin and restart
+Lunacy before testing direct routes such as `/getselected` or `/v2/get_session`. If no plugin has loaded,
+these requests return HTTP 401 without authorization. Check the plugin folder and manifest first.
+
+| Connection | Default address | When to use it |
+| --- | --- | --- |
+| Plugin HTTP | `http://localhost:31415` | Send requests directly to plugin routes. |
+| Plugin WebSocket | `ws://localhost:31416` | Receive events after Lunacy loads a service plugin. |
+| [MCP](https://lunacy.docs.icons8.com/mcp/) | `http://localhost:31415/mcp` | Connect an external AI client using the authorization header from Lunacy. |
+
+If port 31415 is busy, HTTP skips the WebSocket default and tries 31417 next. Use the actual HTTP port
+shown in **AI → Model Context Protocol → Copy MCP server entry**. For plugins, use only the base URL.
+Keep the copied authorization header private. The MCP endpoint requires it even when a plugin is installed.
+
+See the [development guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/PLUGIN_DEVELOPMENT_GUIDE.md) for manifests and lifecycle modes.
 
 Legacy endpoints return different formats: FREE JSON text, plain text, structured JSON, SVG or binary bytes. There is no universal legacy success/error envelope. Many string-based tools return a plain-text operation failure even with HTTP 200. Inspect the documented body as well as status. JSON text may arrive with `text/plain`; do not assume `response.json()` works for every endpoint. UI operations have their own `success` property; only `/v2/*` uses the v2 `ok` envelope.
 
@@ -5155,7 +5180,7 @@ Fields support `id`, `type`, `label`, and optional `description`, `placeholder`,
 }
 ```
 
-Register after the WebSocket `plugin_initialized` handshake and repeat after reconnecting. See the [UI tutorial](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/QUICK_START_UI.md), [UI guide](https://lunacy.docs.icons8.com/plugin-ui/), and [service example](https://github.com/icons8/lunacy-plugins/tree/7b82b78118e2c66a474f3d556b171903af12bcbc/featured-plugins/bitmap-to-vector-plugin).
+Register after the WebSocket `plugin_initialized` handshake and repeat after reconnecting. See the [UI tutorial](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/QUICK_START_UI.md), [UI guide](https://lunacy.docs.icons8.com/plugin-ui/), and [service example](https://github.com/icons8/lunacy-plugins/tree/7b82b78118e2c66a474f3d556b171903af12bcbc/featured-plugins/bitmap-to-vector-plugin).
 
 ## WebSocket events
 
@@ -6569,9 +6594,9 @@ When implementing preset system:
 
 ## Additional Resources
 
-- [Quick Start Guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/QUICK_START.md) - Your first plugin in 5 minutes
-- [Quick Start UI Guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/QUICK_START_UI.md) - Smart Duplicate tutorial
-- [Plugin Development Guide](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/PLUGIN_DEVELOPMENT_GUIDE.md) - Complete REST API reference
+- [Quick Start Guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/QUICK_START.md) - Your first plugin in 5 minutes
+- [Quick Start UI Guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/QUICK_START_UI.md) - Smart Duplicate tutorial
+- [Plugin Development Guide](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/PLUGIN_DEVELOPMENT_GUIDE.md) - Complete REST API reference
 - [API Reference](https://lunacy.docs.icons8.com/plugin-api/) - Full endpoint documentation
 - [Best Practices](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/BEST_PRACTICES.md) - Development patterns
 - [Examples](https://github.com/icons8/lunacy-plugins/tree/7b82b78118e2c66a474f3d556b171903af12bcbc/examples) - Working plugin examples
@@ -6582,11 +6607,17 @@ Source: https://lunacy.docs.icons8.com/raw/plugin-workflows.md
 
 Complete examples for discovery, revision checks, validation, mutations and recovery
 
-This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md) at commit `7b82b781`, checked on November 5, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
+This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) at commit `e700e987`, updated on December 14, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.
 
-These examples use the preview [Automation API v2](https://lunacy.docs.icons8.com/plugin-api-v2/). They need a matching Lunacy build; probe `/v2/get_session` instead of assuming an installed release includes them. HTTP requests contain the documented body directly. The grouped MCP/AI Chat `request.operation` wrapper is not part of HTTP.
+These examples use the preview [Automation API v2](https://lunacy.docs.icons8.com/plugin-api-v2/). Check `/v2/get_session` for available
+operations. Send each HTTP body directly to its route. Only MCP and AI Chat use the grouped
+`request.operation` wrapper.
 
 The sequence is discovery → explicit target → revision → validation → commit → readback. Run examples on a document you intend to edit. Placeholders in JSON, such as `<document-handle>`, must be replaced with actual discovered values.
+
+Before running the scripts in Lunacy 16, install a plugin, restart Lunacy and open a test document.
+Use the [plugin HTTP base URL](https://lunacy.docs.icons8.com/plugin-api/#connection-and-response-formats) for `LUNACY_API`.
+Leave off the `/mcp` suffix and keep MCP credentials out of plugin code.
 
 ## A complete variable workflow
 
@@ -6968,7 +6999,7 @@ The complete references are available on this site:
 - [MCP](https://lunacy.docs.icons8.com/mcp/) — connect an external AI client to the grouped tools.
 - [AI Chat](https://lunacy.docs.icons8.com/ai-chat/) — use the same automation from Lunacy's built-in chat.
 
-For runnable examples and development articles, use [lunacy-plugins](https://github.com/icons8/lunacy-plugins), its [API v2 reference](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/API_V2_REFERENCE.md), and [automation workflows](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md).
+For runnable examples and development articles, use [lunacy-plugins](https://github.com/icons8/lunacy-plugins), its [API v2 reference](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/API_V2_REFERENCE.md), and [automation workflows](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md).
 
 ## Install a plugin
 
@@ -6981,6 +7012,12 @@ For runnable examples and development articles, use [lunacy-plugins](https://git
 The actual application-data location depends on the platform and package variant. Use the menu command rather than copying a path from another computer or package.
 
 Plugins run programs with your user's operating-system permissions. Inspect a plugin before installing it. The local connection does not prevent the plugin from sending data to another service.
+
+### Check the connection
+
+In Lunacy 16 the local HTTP listener starts automatically. Once Lunacy loads a utility or service plugin, you can call the plugin routes directly. If `GET /v2/get_session` returns HTTP 401, first check that Lunacy loaded the plugin after restart. A service plugin also starts the WebSocket server for events.
+
+Use the HTTP base URL, normally `http://localhost:31415`, for plugin requests. The [MCP endpoint](https://lunacy.docs.icons8.com/mcp/) at `/mcp` is for AI clients and always requires authorization. Keep MCP credentials out of plugin code.
 
 ## Manifest and lifecycle
 
@@ -7121,7 +7158,7 @@ FREE geometry and the saved `.free` archive are documented in the [FREE format r
 
 ## Next steps
 
-Use the [complete typed API](https://lunacy.docs.icons8.com/plugin-api-v2/) for all actions and exact fields, or the [legacy/events/UI reference](https://lunacy.docs.icons8.com/plugin-api/) to extend an existing plugin. The [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/7b82b78118e2c66a474f3d556b171903af12bcbc/docs/AUTOMATION_WORKFLOWS.md) provides request sequences and recovery examples.
+Use the [complete typed API](https://lunacy.docs.icons8.com/plugin-api-v2/) for all actions and exact fields, or the [legacy/events/UI reference](https://lunacy.docs.icons8.com/plugin-api/) to extend an existing plugin. The [repository workflow article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) provides request sequences and recovery examples.
 
 
 # Private Cloud
