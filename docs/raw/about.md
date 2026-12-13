@@ -30,7 +30,7 @@ Users working on different platforms can collaborate on the same design in real-
 
 #### Built-in graphics
 
-Lunacy includes **[icons](https://lunacy.docs.icons8.com/libraries/#icons)**, **[photos](https://lunacy.docs.icons8.com/libraries/#photos-and-masked-photos)**, and **[illustrations](https://lunacy.docs.icons8.com/libraries/#illustrations)**.
+Lunacy includes **[icons](https://lunacy.docs.icons8.com/raw/libraries.md#icons)**, **[photos](https://lunacy.docs.icons8.com/raw/libraries.md#photos-and-masked-photos)**, and **[illustrations](https://lunacy.docs.icons8.com/raw/libraries.md#illustrations)**.
 
 You can use these graphics for free as long as you include a link to Icons8 in your final work. Or you can subscribe to <a href="https://lunacy.docs.icons8.com/raw/subscriptions.md#graphics-subscriptions" target="_blank">one of our paid plans</a> and forget about link attribution.
 
