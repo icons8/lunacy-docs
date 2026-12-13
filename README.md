@@ -105,3 +105,5 @@ The available AI tools and Automation API methods depend on your Lunacy build. C
 Corrections, clearer examples, illustrations, and video tutorials are welcome. Open the relevant article above, choose **Edit this file** on GitHub, and submit a pull request. For a new guide, add a link in the matching section of this README.
 
 Edit the source articles in [`docs/`](docs/). The [documentation generator](scripts/Program.cs) rebuilds `docs/raw/`, `docs/llms.txt`, and `docs/llms-full.txt` from those sources.
+
+After each push to `master`, [GitHub Actions](https://github.com/icons8/lunacy-docs/actions/workflows/generate-llms.yml) runs the generator and commits any changes to the generated files. It then requests a GitHub Pages rebuild. To preview the output locally with the .NET 10 SDK, run `dotnet run --project scripts/Scripts.csproj` from the repository root.
