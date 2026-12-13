@@ -2,26 +2,39 @@ name: "[Search] Build and publish search index"
 
 on:
   push:
-    branches: ['master']
+    branches: [master]
+  pull_request:
+    paths:
+      - docs/Gemfile
+      - docs/Gemfile.lock
+      - .github/workflows/jekyll-algolia.yml
 
+permissions:
+  contents: read
 
 jobs:
   build:
-    name: Algolia push records
-
     runs-on: ubuntu-24.04
-
+    defaults:
+      run:
+        working-directory: docs
     steps:
-      - uses: actions/checkout@v1
-      - name: Set up Ruby 3.1.2
-        uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@v7
         with:
-          ruby-version: 3.1.2
-      - name: Install dependencies and push records
-        run: |
-          cd docs
-          gem install bundler
-          bundle install --jobs 4 --retry 3
-          bundle exec jekyll algolia
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          working-directory: docs
+          bundler-cache: true
+      - name: Check search index
+        if: github.event_name == 'pull_request'
+        run: bundle exec jekyll algolia --dry-run
+        env:
+          # The plugin requires a nonempty value even in dry-run mode.
+          ALGOLIA_API_KEY: dry-run-only
+      - name: Publish search index
+        if: github.event_name == 'push'
+        run: bundle exec jekyll algolia
         env:
           ALGOLIA_API_KEY: ${{ secrets.ALGOLIA_API_KEY }}
