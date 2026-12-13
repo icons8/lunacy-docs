@@ -87,7 +87,7 @@ To change the properties of an individual word, you don’t necessarily have to 
 - `Ctrl + I` / `⌘ + I` — *Italic*
 - `Ctrl + U` / `⌘ + U` — Underline
 
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/text_individual_word_formatting.png" height="auto"><source src="/public/text_block_formatting.mp4" type="video/mp4"></video>
+<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/text_individual_word_formatting.png" height="auto"><source src="/public/text_individual_word_formatting.mp4" type="video/mp4"></video>
     
 #### Font size
 

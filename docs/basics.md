@@ -398,7 +398,7 @@ To **change the position of a page** in the list, simply drag it to where you wa
 
 The rest of the actions are accessible through the **context menu**, which you can access by right-clicking a page name.
 
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/page_add_rename.png" height="auto"><source src="/page_add_rename.mp4" type="video/mp4"></video>
+<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/page_add_rename.png" height="auto"><source src="/public/page_add_rename.mp4" type="video/mp4"></video>
 
 There is also a special type of page — the **Components** page. It stores the reusable <a href="https://lunacy.docs.icons8.com/components" target="_blank">components</a>. you can create in your designs.
 

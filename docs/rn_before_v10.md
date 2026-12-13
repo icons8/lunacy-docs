@@ -2601,7 +2601,7 @@ _RELEASED October 19, 2018_
 
 - Vector tool! You can create and edit the polygons and Bezier curves. 
 
-![Vector tool](Images/VectorTool.png)
+![Vector tool](public/VectorTool.png)
 
 - [Help!](https://lunacy.docs.icons8.com/lunacy-docs) 
 - Symbols: we’ve just started to provide the basic functionality for saving symbols in output files! Expect the extended set of operations with symbols in the upcoming releases.
