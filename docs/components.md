@@ -18,7 +18,7 @@ page_nav:
         content: Shared libraries
         url: '/sharedlibraries'
     prev:
-        content: Layer and text styles
+        content: Styles
         url: '/layerstyles'
 ---
 
@@ -28,9 +28,9 @@ The main advantage of using components is that you can edit multiple instances o
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_basics.png" height="auto"><source src="/public/component_basics.mp4" type="video/mp4"></video>
 
-<div class="callout callout--info"> <p><strong>Note:</strong> If a component has multiple states, any changes you make apply only to instances of the same state. Instances of other states will not be affected.</p> </div>
+<div class="callout callout--info"> <p><strong>Note:</strong> Editing one state updates instances of that state. Use Multi-Edit States to change several states together.</p> </div>
 
-## [Component basics](component-basics)
+## [Component basics](#component-basics)
 
 These are the basic terms related to components and their functions:
 
@@ -38,23 +38,15 @@ These are the basic terms related to components and their functions:
 
 * **Component instance**. You create a component **instance** any time you duplicate a main component. When you edit a main component, the changes apply to all of its instances at once.
 
-* **Override**. When you modify an instance, you create an **override**. The main component won't be affected, and if you edit it later, the changes won't apply to instances with overrides.
+* **Override**. A change to one instance. If you override a button’s label, changing the main component’s fill still updates the button. The label stays as you set it.
 
-* **Component page**. A dedicated document page used for storing main components. Lunacy adds it automatically.
-
-    <div class="callout callout--info">
-    <p><strong>Note:</strong> Starting from v.12, the Component page appears only in two cases:</p>
-        <ul>
-            <li>When you copy a component from another file to a local file</li>
-            <li>When you drop on the canvas an element from the GUI tool (button, checkbox, etc.)</li>
-        </ul>
-    </div>
+* **Components page**. You can create main components on any page. Lunacy creates a dedicated page when you copy a component into a local file from another document or place a GUI tool element on the canvas.
 
 * **Component state**. A component can have different variants (Default, Hovered, Pressed, etc.). These variants are called [component states](#component-states).
 
 * **Nested components**. You can nest several components in a more complex component. This gives you the most freedom and flexibility in editing your designs, and it’s an even more powerful feature when coupled with <a href="https://lunacy.docs.icons8.com/autolayout/#nested-auto-layouts" target="_blank">nested auto layouts</a>. 
 
-## [Creating components](creating-components)
+## [Creating components](#creating-components)
 
 To **create a component**:
 
@@ -63,34 +55,18 @@ To **create a component**:
 
 <embed type="image/svg+xml" alt="creating_component" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/hRtUIR33v0uSHlyfeTDbqA.svg" /> 
 
-<!--
-
-#### Layers vs. Frames
-
-When you create a component from a <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layer or layer group</a>, Lunacy automatically frames it and transfers it to a separate Components page where it’s stored as a main component. An instance of the newly created component remains on the canvas.
-
-If you create a component out of a <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">frame</a>, it will stay on the canvas as a main component, which you can then copy to create instances.
-
-The difference is shown here:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_frame_layer_difference.png" height="auto"><source src="/public/component_frame_layer_difference.mp4" type="video/mp4"></video>
-
-Find out more about [component pages](#components-page).
-
--->
-
 #### Components and instances in the Layer list
 
 <embed type="image/svg+xml" alt="Components_in_layer_list" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/-kkur9FADkmKjIa6O0cOBg.svg" /> 
 
 
-Main components are bold and colored pink in the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a>, and there’s a component symbol (<embed type="image/svg+xml" alt="main_component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/JApz_Mo2XE6YIoPMoYA3ow.svg" width="16" />) in front of their name.
+Main components are bold and colored pink in the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a>, and there’s a component symbol (<embed type="image/svg+xml" alt="main_component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/JApz_Mo2XE6YIoPMoYA3ow.svg" width="16" />) in front of their name.
 
 Сomponents with more than one [state](#component-states) come with a dashed border around the symbol.
 
 Component instance names aren’t bold but have the instance symbol (<embed type="image/svg+xml" alt="instance_icon" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/7zBFwNg0JEKWT8fAiIVn9A.svg" width="16" />) and the same pink color. When they’re selected, their properties and options appear in the **Component** section of the right panel.
 
-## [Reusing components](reusing-components)
+## [Reusing components](#reusing-components)
 
 All the components in your document appear in the **Components tab** in the left panel.
 
@@ -114,51 +90,18 @@ Right-click a component in the **Components tab** to bring up the context menu w
 <embed type="image/svg+xml" alt="components_conext_menu" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/eML-tlBOk0aTrB6E2O7xiA.svg" /> 
 
 
-<div class="callout callout--info"> <p><strong>Note:</strong> If you created any elements using the <a href="https://lunacy.docs.icons8.com/tools/#gui-tool" target="_blank">GUI tool</a>, they will also appear in the <b>Components tab</b> in the group named <b>Web</b>.</p> </div>
+Controls placed with the [GUI tool](https://lunacy.docs.icons8.com/tools/#gui-tool) also appear in **Components**.
 
 
-<!--
+## Component properties
 
-## [Managing components](managing-components)
+Use properties to make common changes available directly on an instance. For a button, you might expose the label, whether an icon is visible, and which icon to use.
 
-#### [Main component properties](#main-component-properties)
+1. Select the main component and click **+** (**Add Property**) beside **Properties** in the right panel. Choose a type, give the property a clear name, and set its default.
+2. Select the relevant layer inside the component and bind the matching field to the property. Use **Text** for the label, **Bool** for visibility, and **Instance Swap** for a nested icon instance.
+3. Place two instances of the button. Select one and change the exposed values in the right panel. The other instance keeps the defaults.
 
-When you select a main component, the **Component** section in the right panel displays these properties:
-
-<embed type="image/svg+xml" alt="component_main_properties" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/NcGkZHpkfUadWBBYQjj0QA.svg" width="844" /> 
-
-#### Component type
-
-Select one of the presets to organize your components by type. 
-
-<div class="callout callout--info"> <p><strong>Note:</strong> This setting currently has no visible effect. It’s reserved for future use in upcoming releases.</p> </div>
-
-#### Resizing behavior
-
-Choose whether to adjust the content of the component when it’s resized.
-
-#### Color picker, opacity, and visibility
-
-Set the component’s background color and show/hide it by pressing the <embed type="image/svg+xml" alt="eye_hide" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/Aa8CJl234kaxZXUTplkR4g.svg" width="24" /> / <embed type="image/svg+xml" alt="eye_show" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/y6Qj385WoUu0be9H0CO3lA.svg" width="20" /> icons.
-
-#### Include background in export
-
-Include/exclude the component’s background when exporting it.
-
-#### Include in instances
-
-Include/exclude the component’s background in its instances.
-
-#### [Components page](components-page)
-
-You can use **Components page** that Lunacy generates automatically to store all of your main components. Alternatively, you can turn any page into a **Components page**:
-
-1. Right-click the page in the **Page list**.
-2. Select **Set as Components Page**.
-
-<div class="callout callout--info"> <p><strong>Note:</strong> If you set one of your pages as a Components page, make sure its primary purpose is to store components. You’ll avoid confusion, and it will be easier to organize all of your design elements.</p> </div>
-
--->
+Use [states](#component-states) for coordinated variants such as a pressed button. Use [variables](https://lunacy.docs.icons8.com/variables/) when the same value should change across different components.
 
 ## [Component states](#component-states)
 
@@ -173,6 +116,8 @@ To **create a component state**:
 
 
 Lunacy automatically assigns names to states (Default, Hover, Pressed, etc.). 
+
+Use **Multi-Edit States** (`Q`) to edit matching elements across several states together.
 
 To **rename a state**:
 
@@ -196,39 +141,13 @@ To **switch through component states**:
 
 <div class="callout callout--info"> <p><strong>Note:</strong> Switching component states doesn’t affect overrides.</p> </div>
 
-<!--
-
-## Organizing components
-
-As your document grows along with the number of components in it, you'll probably want to organize them so you can quickly find the necessary component when you need it. 
-
-This is how component categories and subcategories appear in the **Components tab**:
-
-<embed type="image/svg+xml" alt="categories_components" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/TDamndg4PkCuDPWyD2wrEQ.svg" width="844" /> 
-
-They also appear in the **Component state** dropdown menu in the right panel.
-
-You can manually place your components in categories in the left panel (the **Group** option on the context menu) or use `/` in component names, like this: 
-
-`Category name / Subcategory name /Component name`. 
-
-Here's an example with just the category name and component name:
-
-<embed type="image/svg+xml" alt="button_components" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/VItNofN-PkGFXHrOt_lQIA.svg" width="844" /> 
-
-Still, the quickest way to categorize your components is to create [component states](#component-states).
-
--->
-
-
-
 ## [Editing components](#editing-components)
 
 You can **edit a component**:
 
 - Right on the canvas like any other design element. This is the most straightforward and convenient way to edit components.
 - In the **Component editor**.
-- On the **Components page**.
+- On the page containing the main component, using **Go to Component**.
 
 #### Making edits in the Component editor
 
@@ -239,21 +158,9 @@ You can **edit a component**:
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_editor_ph.png" height="auto"><source src="/public/copmonent_editor.mp4" type="video/mp4"></video>
 
-#### Making edits on the Components page
+#### Finding the main component
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Starting from v.12, the Component page appears only in two cases:</p>
-    <ul>
-      <li>When you copy a component from another file to a local file</li>
-      <li>When you drop on the canvas an element from the GUI tool (button, checkbox, etc.)</li>
-    </ul>
-</div>
-
-1. Right-click on an instance and select **Go to Component** in the **right panel** or manually switch to the **Components page**.
-2. Edit the required component.
-3. Once you’re done:
-    - If you used the **Go to Component** option, click the **Back to instance** button at the top left corner of the canvas.
-    - If you manually opened the Components page, simply switch back to the previous page to continue working with the document.
+Select an instance and choose **Go to Component** in the right panel. Edit the main component on its page, then click **Back to instance** to return.
 
 ## [Swapping components](#swapping-components)
 
@@ -271,7 +178,7 @@ next to it:
 1. In the right panel, open the Component list.
 2. Select the required component (and its state).
     
-The video below shows both these merthods.
+The video below shows both these methods.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_switching_ph.png" height="auto"><source src="/public/copmonent_switching.mp4" type="video/mp4"></video>
 
@@ -279,7 +186,7 @@ The video below shows both these merthods.
 
 #### Deleting components
 
-Delete components from the **Components tab** (using the [context menu](#components-tab-context-menu)) or the **Components page** (simply delete the component frame). 
+Right-click the main component in the **Components** tab and choose **Delete**, or delete its frame on the canvas.
 
 When you delete a component, all of its instances turn into frames.
 
@@ -304,15 +211,17 @@ When you select a component instance, the right panel shows an additional sectio
 
 
 - **Component list**. A dropdown menu displaying the name of the component. When open, it shows all other components available in the document. By choosing items in the list you can [swap components](#swapping-components).
-- **Component states**. Previews of all availalable [component states](#component-states). 
+- **Component states**. Previews of all available [component states](#component-states).
 - **Detach from component**. Use this button (or `Ctrl + Alt + D` / `⌘ + ⌥ + B`) to detach an instance from its component. Once detached, the instance will no longer reflect changes made to the original component.
 - **Go to Component**. This button will bring you to the instance's main component.
 - **Reset overrides**. Use this button to remove all [overrides](#overrides) and restore the instance to the component’s original appearance.
-- **Component type**. This setting currently has no visible effect.
+
+
+To detach an instance and its nested instances together, choose **Deep Detach Instances** from the context menu (`Ctrl + Alt + Shift + B` / `⌘ + ⌥ + Shift + B`). Detached layers stop receiving component updates.
 
 ## Overrides
 
-To reiterate, an override is any edit you make to a component instance. Let's go over them in detail.
+Select an instance with local changes to see the **Overrides** inspector in the right panel. Review the changed properties before resetting them. **Reset overrides** restores the main component’s values for the instance.
 
 Click `▾` next to the title of a component instance in the Layer list to expand its contents. You can modify all the layers inside it to apply the changes to **this component instance only**, creating an override:
 
@@ -326,7 +235,7 @@ Here’s a simple example of a card component made up of an image (an oval with 
 
 You can easily reset all of these overrides by pressing <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg"  width="16" > in the instance properties. 
 
-Here’s a full list of layers and properties you can create overrides for:
+Here are some examples of properties you can create overrides for:
 
 - Fills and images
 - Text content and properties
@@ -334,121 +243,6 @@ Here’s a full list of layers and properties you can create overrides for:
 - Auto layouts
 - Tints
 - Hotspots
-
-<!--
-
-#### Understanding overrides
-
-To understand how all of them work, we'll use more complex examples. Also, instead of making some overrides (like text and image edits) manually, we'll use some of Lunacy's handy time-saving features like <a href="https://lunacy.docs.icons8.com/text/#text-generation-and-text-snippets" target="_blank">text generation</a> and the <a href="https://lunacy.docs.icons8.com/tools/#avatar-tool" target="_blank">Avatar tool</a>.
-
-One of the examples we'll use is this profile card UI:
-
-<embed type="image/svg+xml" alt="component_card_ui_elements" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/6BMwQzFTN0iOtpjr70XqOw.svg" width="844"/> 
-
-All the components used in the layout are on the left, and their instances are nested in the profile card frame, which is a component itself.
-
-When using complex components such as this one, you can easily change the states of the nested components, manually edit them, or modify all instances by adjusting the component. 
-
-#### Fills and images
-
-The two images in the card are easily editable. The background behind the profile photo is a simple shape with an **Image** fill.
-
-To change it in an instance, you only need to click it, then select the **color icon** in the **Fill** section and choose an image:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_fill_image.png" height="auto"><source src="/public/component_fill_image.mp4" type="video/mp4"></video>
-
-You can do the same with the profile picture, provided it's a circle with an **Image** fill. To speed up the process, we recommend using Lunacy’s **Avatar tool** for placeholder profile pictures: simply press `Q` to place a randomly generated avatar picture directly onto the canvas. 
-
-Now, when you make a component instance, a new avatar is generated automatically:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_copying_cards.png" height="auto"><source src="/public/component_copying_cards.mp4" type="video/mp4"></video>
-
-
-#### Text content and properties
-
-You can easily change the text and/or its properties in the component instance text layers. 
-
-Use the **Text** section in the right panel to:
-
-- Change the **content** of the text layer.
-- Set new **fonts** and **text colors**.
-- Edit **typographic properties**.
-- Alter the text’s **advanced settings**.
-
-##### Using generated texts
-In the demo above, along with the avatar, nearly all of the texts changed to randomized placeholders as well. This is because most of the texts in the layout were generated by Lunacy’s text generation feature.
-
-An extensive list of text generation options appears whenever you add a layer using the text tool (`T`). It creates randomized texts for your layouts so you don’t have to do the work yourself. Find out more about <a href="https://lunacy.docs.icons8.com/tips/#text-generation" target="_blank">text generation</a>.
-
-So, when we were creating component instances in the demo above, new texts appeared automatically.  
-
-#### Layer and text styles
-
-In the component, we used text and color styles to design our layouts. This is a convenient feature for keeping your designs consistent and easily editable. 
-
-Simply switch styles, create new ones, or edit and delete existing styles in the **Style** section of the right panel:
-
-<embed type="image/svg+xml" alt="style_dropdown_menu" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/_1_XLrY8B0WTqyjneVrQaw.svg" width="844" /> 
-
-
-#### Auto layout overrides
-
-When you modify auto layout settings in instances, a **Reset overrides** button appears in the **Auto layout** section of the right panel:
-
-<embed type="image/svg+xml" alt="component_auto_layout_reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/nfoh4DzycUK4PGMjgu8Xrg.svg" width="844" /> 
-
-Use it to reset **only the auto layout overrides** in an instance:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_auto_layout_instance.png" height="auto"><source src="/public/component_auto_layout_instance.mp4" type="video/mp4"></video>
-
-Press the same button in the **Components** section to **reset all overrides** in the instance, **including** overrides made to the auto layout. Read in more detail about <a href="https://lunacy.docs.icons8.com/autolayout/#auto-layout-overrides" target="_blank">auto layout overrides</a>.
-
-#### Tint overrides
-
-A <a href="https://lunacy.docs.icons8.com/styling/#tints" target="_blank">tint</a> is a property you can add to a layer group or component instance. It’s useful for adding color to elements with semi-transparent parts or complex icons.
-
-Tint overrides are useful for designing tabs or panels with elements that can have different states expressed through different colors.
-
-<div class="callout callout--info"> <p><strong>Note:</strong> You'll need to add default tints before you can create tint overrides.</p> </div>
-
-The demo below shows three instances of the same component. We applied a tint override to one of them, then moved to the main component and modified the default tint. The change applied only to the instances without the override:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_tint_overrides.png" height="auto"><source src="/public/component_tint_overrides.mp4" type="video/mp4"></video>
-
-When you apply an override, the <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg"  width="16" > button appears in the **Tint** section of the right panel. Use it to remove only the tint override.
-
-#### Hotspot overrides
-
-If there’s a <a href="https://lunacy.docs.icons8.com/prototyping/#hotspots" target="_blank">hotspot</a> in your layout, you can override its target frame.
-
-#### None override
-
-You can **hide a nested component** using the **None override** option.
-
-To do this:
-
-1. Select a nested component.
-2. Open the component state menu in the **Component** section of the right panel. 
-3. Choose **No Component**.
-
-<embed type="image/svg+xml" alt="override_no_component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/1rNKrYADVkKFezruOa3PvA.svg" width="844" /> 
-
-Lunacy will override the component with the so-called **none component**. Later on, you can always override the none component with any other component.
-
-## [Components and auto layouts](#combining-auto-layouts-and-components)
-
-You’ve seen how using components makes the design process faster and much easier. Adding auto layouts to the mix speeds things up even more. 
-
-Creating components with auto layout, then nesting those in larger auto layout frames makes it easy to manage complex designs and quickly update them when needed. 
-
-If any spacing or padding distances seem off or you’re still in drafting mode, using components and auto layouts is the fastest way to test different versions of your designs.
-
-For example, there’s quite a few auto layouts in our profile card examples:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_auto_layout_main.png" height="auto"><source src="/public/component_auto_layout_main.mp4" type="video/mp4"></video>
-
-
--->
 
 ## Component-related shortcuts and menu options 
 
@@ -466,11 +260,11 @@ To recap, here’s a list of context menu options and shortcuts you can use to w
 
 | Option     | Description    | Windows and Linux Shortcut / Menu Option | MacOS Shortcut / Menu Option  |
 | -- | -- | ----------------------------- | ----------------------- |
-| Create New Component State | Add a new state for the component.                  | `Ctrl + Alt + S`      | `⌘ + ⌥ + S`  |
+| Create New Component State | Add a new state for the component.                  | `Ctrl + Alt + P`      | `⌘ + ⌥ + P`  |
 | Go to Main Component     | Brings you to the main component of the selected instance. To return to the instance from the main component, click the **Back to instance** button that appears at the top-left corner of the canvas.   | `Ctrl + Alt + E`       | `⌘ + ⌥ + E`     |
-| Detach from Components     | When you detach an instance from its main component, it becomes a group. All further changes to the main component will no longer apply to the detached instance.  | `Ctrl + Alt + D`            | `⌘ + ⌥ + B`     |
-| Detach from Library      | This command only applies to components from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits" target="_blank">UI kits</a>. Detached components become native to the document and appear on the **Components tab** and the **Components page**. | `-`      | `-`|
+| Detach from Components     | When you detach an instance from its main component, it stops receiving changes from the main component.  | `Ctrl + Alt + D`            | `⌘ + ⌥ + B`     |
+| Detach from Library | Make a library component local to this document. | — | — |
 | Reset Instance Size        | Restore the original size of any component instance.     | `Ctrl + Alt + R`  | `⌘ + ⌥ + R`        |
 | Reset Overrides  | Use this command to undo all overrides and revert the instance to the style of its main component. You can also use the Reset overrides button in the **Component** section of the right panel.   | `-`   | `-`  |
-| Send to Component page     | This command only applies to main components and becomes available when a component isn't on the dedicated **Components page**.    | `-`   | `-`         |
+| Send to Components Page | Move a main component to the dedicated page. | `Ctrl + Alt + M` | `⌘ + ⌥ + M` |
 

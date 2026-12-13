@@ -5,8 +5,8 @@ keywords:
 comments: false
 
 # Hero section
-title: Color variables
-description: How to create and manage color variables
+title: Variables
+description: Bind colors, numbers, text, and booleans and switch themes by collection
 icon: 'paint-palette'
 
 # Micro navigation
@@ -15,20 +15,39 @@ micro_nav: false
 # Page navigation
 page_nav:
     next:
-        content: Layer and text styles
+        content: Styles
         url: '/layerstyles'
     prev:
-        content: Styling
+        content: Fills, borders, effects
         url: '/styling'
 ---
 
 
-Color variables are reusable **solid** color presets that help you maintain color consistency across your designs. Once you create a color variable, you can apply it to multiple layers. If you update the variable, all layers using that color will update automatically, making it easier to manage themes and ensure uniformity.
+A variable gives a value a name you can reuse. For example, bind the background of every card to `Surface`. Change the value once to update all the cards, or switch themes to preview a different value without editing the cards.
 
-Color variables can also be organized into groups, similar to <a href="https://lunacy.docs.icons8.com/components/" target="_blank">components</a> and <a href="https://lunacy.docs.icons8.com/layerstyles/" target="_blank">styles</a>, making it simple to switch or edit colors across your design project.
+## Create and bind a variable
 
-By default, the **Variables** tab is populated with the variables from the document [palette](#color-palettes-and-auto-shape-colors). However, you're free to delete them, and create your own color variables.
+Open **Variables** in the left panel (`Alt + 4` on Windows and Linux, `⌥ + 4` on macOS). Choose a collection or click **+** at the top of the panel to create one. Click **+** beside the collection, choose a type that matches the property, and enter a name and value.
 
+| Type | Example | Where to use it |
+| --- | --- | --- |
+| Color | `Surface` = `#FFFFFF` | A solid fill, border, or shadow color |
+| Number | `Gap` = `16` | Spacing, padding, or a numeric value displayed in a text layer |
+| String (text) | `Action label` = `Continue` | The content of a text layer |
+| Boolean | `Show badge` = `true` | Layer visibility |
+
+Select a layer and use **Bind Variable** beside a supported property in the right panel. Choose a compatible variable. For colors, you can also use the [color picker](#creating-a-color-variable). To change just one layer independently, remove its binding before editing the value.
+
+## Collections and themes
+
+A **collection** holds variables that switch themes together. A **theme** supplies a set of values for those variables. A group is just a way to organize names within a collection.
+
+1. Create a collection called `Colors` and add a color variable called `Surface`.
+2. Name the initial theme `Light`. Open the collection’s **+** menu and choose **Create theme** to add `Dark`. Give `Surface` a light value in one theme and a dark value in the other.
+3. Bind a card’s fill to `Surface`. Select its parent frame and choose `Dark` for `Colors` in the right panel. The card inherits the frame’s choice unless it has its own theme selection.
+4. To compare both versions side by side, duplicate the frame and choose `Light` on the copy.
+
+You can select a different theme for each collection on the same layer. For example, switch a `Spacing` collection between `Compact` and `Comfortable` while keeping `Colors` set to `Dark`. To reuse variables in another file, connect a [shared library](https://lunacy.docs.icons8.com/sharedlibraries/).
 
 ## Creating a color variable
 
@@ -38,7 +57,7 @@ By default, the **Variables** tab is populated with the variables from the docum
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/colorvariables_ph.png" height="auto"><source src="/public/colorvariables.mp4" type="video/mp4"></video>
 
-## Applying a color variable to a Layer
+## Applying a color variable to a layer
 
 1. Select the layer you want to style.
 2. Choose the color variable from the color dropdown in the right panel (see the polygon in the video above).
@@ -72,7 +91,7 @@ To create groups:
 
 ## Color palettes and auto shape colors
 
-All newly created documents come with default color variables for main, accent, background, and text colors. They appear on the **Variables** tab in a group named `Palette`. You can click <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg" width="16" > to generate a new palette. 
+Look for **Palette** in **Variables**. If it’s missing, click **Add Palette**. Use **Generate new colors** to replace the palette colors together.
 
 
 Using the document color palette, Lunacy applies color to shapes automatically depending on their size and predicted purpose. Larger shapes have background colors while smaller elements are assigned primary or accent colors.
@@ -81,4 +100,4 @@ Using the document color palette, Lunacy applies color to shapes automatically d
 
 To change palette colors manually, click on the color circles to open the color picker. 
 
-If you want the default shape color to be the usual gray, delete the **Palette** group from the **Variables** tab (watch the video above).
+To draw shapes without automatic palette colors, turn off **AI → Auto Shape Colors**. You can keep the palette for manual use.

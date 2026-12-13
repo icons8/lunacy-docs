@@ -15,7 +15,7 @@ micro_nav: false
 # Page navigation
 page_nav:
     next:
-        content: Color variables
+        content: Variables
         url: '/variables'
     prev:
         content: Text
@@ -33,7 +33,7 @@ These options appear in the right panel whenever you select layer.
 
 <embed type="image/svg+xml" alt="styling_options" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/B5lyWRr6i0CpxecjtRet_w.svg" width="844" /> 
 
-You can apply them to all <a href="https://lunacy.docs.icons8.com/layers/#introduction" target="_blank">types of layers</a>, except for <a href="https://lunacy.docs.icons8.com/tools/#hotspot-tool" target="_blank">hotspots</a>, and <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">slices</a>, though not all layers have all of the styling options available. For example, groups have [tints](#tints) instead of [fills](#fills), and <a href="https://lunacy.docs.icons8.com/components/#managing-instances" target="_blank">component instances</a> have both these options.
+You can apply them to all <a href="https://lunacy.docs.icons8.com/layers/#adding-layers" target="_blank">types of layers</a>, except for <a href="https://lunacy.docs.icons8.com/tools/#hotspot-tool" target="_blank">hotspots</a>, and <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">slices</a>, though not all layers have all of the styling options available. For example, groups have [tints](#tints) instead of [fills](#fills), and <a href="https://lunacy.docs.icons8.com/components/#managing-instances" target="_blank">component instances</a> have both these options.
 
 Save time by <a href="https://lunacy.docs.icons8.com/layerstyles/" target="_blank">creating layer styles</a> for individual or multiple styling options. You can easily reuse them across different layers, keeping your designs consistent.
 
@@ -83,7 +83,7 @@ There are several ways to change the fill color. You can:
 - Open the color picker/slider by clicking the color swatch in the **Fill** section. 
 - Use the **Eyedropper tool** (`I`) and click on a color you want to use for your layer.
 - Pick a color variable or a preset color.
-- Inside the color picker, type or paste the HEX, RGBA, HSB, or HLS value for a solid fill into the color code input field. 
+- Inside the color picker, type or paste the HEX, RGBA, HSB, or HSL value for a solid fill into the color code input field.
 - Enter the HEX value for solid fills manually into the color text box in the **Fill** section or the color picker.
 
 <div class="callout callout--info">
@@ -113,13 +113,9 @@ The color picker displays these settings:
 
 **Opacity slider.** Slide along the bar to adjust the opacity.
 
-**Color code.** Displays the code of the currently selected color:<br>
-- HEX
-- RGB
-- HSB
-- HSL
+**Color code.** Select the color space to view or enter values. The picker supports HEX, RGB, HSB, HSL, LCH, OKLCH, LAB, OKLAB, and HWB. You can paste a CSS color such as `rgb(30, 90, 180)` into the input field.
 
-**Color code input field.** Paste HEX, RGBA, HSB, or HLS values here for maximum accuracy.
+For an individual fill or border, open its color swatch to change the blend mode. For an image fill, the same picker contains the [image filters](https://lunacy.docs.icons8.com/images/#image-filters).
 
 **The opacity entry field.** Manually enter the opacity percentage.
 
@@ -135,63 +131,7 @@ The color picker displays these settings:
 
 **Add color preset.** Use this button to add the currently selected color to **Global** or **Document** presets.
 
-<!--
-
-#### Color variables
-
-With **color variables**, you can efficiently manage colors in your documents and instantly recolor all the layers using the same variable. You can use color variables for fills, borders, and shadows.
-
-In the right panel, color variables appear as round color swatches, while regular fills, border and shadow colors appear as square swatches.
-
-<embed type="image/svg+xml" alt="regular_colors_and_variables" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/xetAMkTRekO9pykOhzt32g.svg" width="844" /> 
-
-To **create a color variable**:
-
-1. Select a layer.
-2. Open up the color picker by clicking the color swatch in the right panel.
-3. Choose a color.
-4. Click **Create Color Variable**.
-
-<embed type="image/svg+xml" alt="create_color_variable" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Dd0LiF8lzkOIx0qX7qof6w.svg" width="844" /> 
-
-To **apply an existing color variable** to a layer:
-
-1. Select a layer.
-2. Open up the color dropdown menu.
-3. Select the required color variable.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_applying_color_variable.png" height="auto"><source src="/public/styling_applying_color_variable.mp4" type="video/mp4"></video>
-
-To **edit a color variable**, open up the color dropdown menu, and click <embed type="image/svg+xml" alt="Group 4" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/EzR_O8DAKkeQ_xZBwCq5rA.svg" width="20" /> to edit the color.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_edit_variable.png" height="auto"><source src="/public/styling_edit_variable.mp4" type="video/mp4"></video>
-
-With a layer selected, use one of these ways to **detach a layer from a color variable**:
-
-- [Change its color](#fills).
-- Click `+` in the right panel to add a new fill and delete the color variable fill.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_detach_variable.png" height="auto"><source src="/public/styling_detach_variable.mp4" type="video/mp4"></video>
-
-#### Color palettes and auto shape colors
-
-All newly created documents have a color palette which includes document color variables for main, accent, background, and text colors.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_color_palettes.png" height="auto"><source src="/public/styling_color_palettes.mp4" type="video/mp4"></video>
-
-To **see the entire palette**, deselect all layers. 
-
-To **generate a new one**, press <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/w29IHdVZY06gaocLrc13Dw.svg" width="20" />. 
-
-To **change palette colors manually**, click on the color swatches to open the color picker.
-
-Using the document color palette, Lunacy applies color to shapes automatically depending on their size and predicted purpose. Larger shapes have background colors while smaller elements are assigned primary or accent colors.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_auto_shape.png" height="auto"><source src="/public/styling_auto_shape.mp4" type="video/mp4"></video>
-
-If you want the default shape color to be the usual gray, **delete all palette colors** by pressing <embed type="image/svg+xml" alt="Delete_button" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/mzlutszh_UmV3L0QGqvUfg.svg" width="20" > next to each one.
-
--->
+See [Variables](https://lunacy.docs.icons8.com/variables/) to bind a color and switch it across themes.
 
 ### Fill types
 
@@ -202,6 +142,7 @@ There are three major types of fills:
     - Linear
     - Radial
     - Angular
+    - Diamond
 3. **Image fills**
 
 You can set these fills for a layer and adjust them in the **Fill** section of the right panel.
@@ -242,10 +183,7 @@ To **define a solid fill**, use [any of the ways described in the section above]
 To **add a gradient fill**:
 
 1. In the **Fills** section of the right panel, click the color swatch to open up the color picker.
-2. At the top of the color picker, click one of these buttons to select the gradient type: 
-    * linear (<embed type="image/svg+xml" alt="linear_gradient" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/ucBlC-G4FkGfihMcQeu-hg.svg" width="20"/>) 
-    * radial (<embed type="image/svg+xml" alt="radial_gradient" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/VI1Nwhu1AkyQwtPO8_4wfg.svg" width="20"/>) 
-    * angular (<embed type="image/svg+xml" alt="angular_gradient" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/pZ1KZ-MEKU6F_f96xtFiVw.svg" width="20"/>) 
+2. At the top of the color picker, select **Linear**, **Radial**, **Angular**, or **Diamond**.
 3. The gradient bar with two handles will show up in the color picker.
 4. Also, you will see a gradient control with two color points over the layer. The appearance of the gradient control depends on the selected gradient type.
 5. Use the gradient control and/or the gradient bar to get the desired effect. 
@@ -281,6 +219,10 @@ When you select the radial type, the gradient control is the radius of a circle.
 When you select an angular gradient, the gradient control takes the form of a circle with color points on its edges. Drag the points around the circle to get the desired gradient effect and add some extra color points if needed.
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_angular.png" height="auto"><source src="/public/styling_angular.mp4" type="video/mp4"></video>
+
+##### Diamond gradients
+
+Choose **Diamond** to spread colors from a center point along diamond-shaped contours. Drag the center to move the highlight and adjust the handles to change the spread. Edit the stops in the gradient bar.
 
 #### Image fills
 
@@ -329,7 +271,7 @@ Overrides to tints added to component instances are useful when you are designin
 
 When you override a tint, the <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/w29IHdVZY06gaocLrc13Dw.svg" width="20" /> button appears in the **Tint** section of the right panel. Clicking it removes only the tint override, while all other overrides stay unchanged.
 
-Read <a href="https://lunacy.docs.icons8.com/components/#tint-overrides" target="_blank">more about tint overrides</a> in the <a href="https://lunacy.docs.icons8.com/components/" target="_blank">Components</a> page.
+On a component instance, a tint is an [override](https://lunacy.docs.icons8.com/components/#overrides). Reset it to restore the original appearance.
 
 ## Borders
 
@@ -392,7 +334,7 @@ You can add drop shadows and inner shadows to your layers. Both types have the s
 
 ### Blurs
 
-There are two types of blur effects you can add to layers:
+Choose a blur based on which part of the design should look out of focus.
 
 **Gaussian** — blurs the selected layer.
 
@@ -400,6 +342,8 @@ There are two types of blur effects you can add to layers:
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_blur.png" height="auto"><source src="/public/styling_blur.mp4" type="video/mp4"></video>
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Blur is quite a demanding effect in terms of computing resources. Avoid excessive usage of blurs within a document. For this reason, we limited the maximum blur value that you can set using the slider to 50. Manually, you can set values up to 10,000.</p>
-</div>
+**Motion Blur** — set the direction and distance of the blur to suggest movement along a line.
+
+**Zoom Blur** — position the center of the effect and adjust the strength to make the layer appear to move toward or away from that point.
+
+**Progressive Blur (Lunacy 16)** — move the control points on the canvas and set a radius for each point. To fade from sharp to blurred, set the first radius to zero and increase the second.

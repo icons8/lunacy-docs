@@ -18,7 +18,7 @@ page_nav:
         content: Contacts
         url: '/contact'
     prev:
-        content: FAQ
+        content: FAQs
         url: '/faq'
 ---
 

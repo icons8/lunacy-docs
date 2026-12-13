@@ -28,13 +28,13 @@ Learn more about Lunacy's features, interface capabilities, and useful tips and 
 
 #### Navigation
 
-If your design is taking up too much space on the canvas, use the mouse wheel to scroll vertically. To scroll horizontally, additionally hold down `Shift`.
+By default, use the mouse wheel to scroll vertically. To scroll horizontally, additionally hold down `Shift`.
 
 Another way to navigate the canvas is to hold down `Space` to activate the **Hand** tool and drag the canvas to wherever you need.
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/moving_around_canvas.png" height="auto"><source src="/public/moving_around_canvas.mp4" type="video/mp4"></video>
 
-You can always use the scroll bars on the right and bottom of the workspace, but it's not as convenient as the other options.
+Open the zoom control at the top right to enable **Pan with Right Click** or **Zoom with Scroll Wheel**. The first lets you drag with the right mouse button. The second makes the wheel zoom without holding `Ctrl` or `⌘`.
 
 
 #### Zooming in and out
@@ -85,7 +85,7 @@ Using the Layer list, you can:
 |  Hide layers                    |   To hide layers, layer groups, or individual items inside layer groups, select a layer and click the eye icon next to its name. You can also hide layers by using the `Ctrl + H` / `⌘ + H` shortcut or the corresponding option on the context menu.     |
 |    Lock layers            |     Lock layers, grouped layers, or individual layers within a group to protect them from accidental edits. To do this, select a layer in the Layer list and click the lock icon, press `Ctrl + L` / `⌘ + L`, or use the corresponding option on the context menu. To select locked layers and edit their properties in the right panel, right-click them on the canvas or select them in the Layer list. |
 
-Other basic operations with layers are available on the <a href="https://lunacy.docs.icons8.com/basics/#the-context-menu" target="_blank">context menu</a>.
+Other basic operations with layers are available on the <a href="https://lunacy.docs.icons8.com/basics/#context-menu" target="_blank">context menu</a>.
 
 #### Useful tips
 
@@ -111,7 +111,7 @@ The **Design** tab is the one you'll interact with the most when working on your
 |  <embed type="image/svg+xml" alt="layer_position_size" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/s3beB96toEGEkauAALbBGA.svg" width="500" />  |  **Layer size and position.** Change the size of your layers and their position on the canvas. Use the buttons next to the position controls to flip your images and toggle the lock button on and off to preserve aspect ratio when resizing.  Controls vary depending on the selected layer.   |
 | <embed type="image/svg+xml" alt="rotate_corner" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/EWKB-3JAmEWF1tsSA8CWHw.svg" width="500" />  | **Rotation and corner radius.** Rotate your layers and change their corner radius properties. |
 | <embed type="image/svg+xml" alt="component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kv1070nxoEG0xJn6p3EqCQ.svg" width="500" /> |   **Component options.** Use this section to manage <a href="https://lunacy.docs.icons8.com/components/">components</a>. Create new component states, switch between them, and detach instances from main components.  |
-|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits">UI kits</a>, create your own, and detach layers from applied styles. |
+|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/sharedlibraries/">shared libraries</a>, create your own, and detach layers from applied styles. |
 |  <embed type="image/svg+xml" alt="opacity_blend" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/jU4eHkw6H0aRu54WtjdtlQ.svg" width="500" />   |   **Opacity and blend mode settings.** Set the overall opacity of a layer and its blending mode.   |
 |  <embed type="image/svg+xml" alt="fills" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/fIXEmqXID02zbOWgEcQtOA.svg" width="500" />   |   **Fills.**  Change the color of your layer.  |
 |  <embed type="image/svg+xml" alt="borders" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/hCg84E6xQ02xJxqoFK17hg.svg" width="500" />   |   **Borders.**  Add borders to your layers. |
@@ -121,11 +121,11 @@ The **Design** tab is the one you'll interact with the most when working on your
 
 #### Export tab
 
-Click on the **Export** tab to open up export settings for your entire project or select individual/multiple layers to export just them.  Read in detail about <a href="https://lunacy.docs.icons8.com/export_new/#export-settings" target="_blank">export settings</a>. 
+Click on the **Export** tab to open up export settings for your entire project or select individual/multiple layers to export just them.  Read in detail about <a href="https://lunacy.docs.icons8.com/export/#export-settings" target="_blank">export settings</a>.
 
 Use the **Linked Design** option to include embed links to your designs directly into website code: when you update them in Lunacy, they'll be automatically updated on your website. Learn more about linked design <a href="https://lunacy.docs.icons8.com/linked_design/" target="_blank">in this section</a>.
 
-Also, on the **Export** tab, you can see the <a href="https://lunacy.docs.icons8.com/export/#code-preview-and-linked-design" target="_blank">displays the code corresponding</a> to selected layers.
+Also, on the **Export** tab, you can see the <a href="https://lunacy.docs.icons8.com/export/#code-preview" target="_blank">displays the code corresponding</a> to selected layers.
 
 #### Right panel properties with no selected layers
 
@@ -159,9 +159,11 @@ To **change values in the right panel** input fields:
 
 Rulers are enabled by default and use pixels as a measurement unit. They appear at the top and on the left side of the canvas. 
 
-To toggle rulers on and off, use the `Ctrl + R` / `⌘ + R` shortcut or select **View → Rulers** on the menu bar.
+To toggle rulers on and off, use the `Ctrl + R` / `⌃ + R` shortcut or select **View → Rulers** on the menu bar.
 
 #### [Guides](#guides)
+
+In Lunacy 16, centering and snapping to a guide can place a layer between pixels. If an aligned object has a fractional coordinate, rounding it can move it off the guide.
 
 To create a guide, click anywhere on a ruler and drag the guide onto the canvas. You can now position layers along the guide. Moving a layer close to it snaps the layer to the guide.
 
@@ -179,7 +181,7 @@ Lunacy has **square** and **layout grids**. If needed, you can display both of t
 
 #### [Square grid](#square-grid)
 
-If there are no frames on the canvas, Lunacy displays a square grid. Toggle it on and off by clicking the **Show/Hide grid** button on the right panel or pressing `Ctrl + '` / `⌘ + '`.
+If there are no frames on the canvas, Lunacy displays a square grid. Toggle it on and off by clicking the **Show/Hide grid** button on the right panel.
 
 If you have frames on the canvas, use the same button to toggle grids on and off:
 
@@ -192,7 +194,7 @@ To set the size of grid cells, enter the desired value in the **Grid size** fiel
 
 #### [Layout grid](#layout-grid)
 
-Layout grids are useful for positioning design elements within your [frame](#frames). If you have several frames on a page, you can toggle layout grids on and off for them just like with sqaure grids, using the corresponding button in the right panel.
+Use `Shift + G` / `⌃ + G` to toggle layout guides. Layout grids are useful for positioning design elements within your [frame](https://lunacy.docs.icons8.com/layers/#frames). If you have several frames on a page, you can toggle layout grids on and off for them just like with square grids, using the corresponding button in the right panel.
 
 Each frame can have its own layout grid settings:
 
@@ -322,7 +324,7 @@ Here is the same layer with the feature disabled (left) and enabled (right):
 
 You can also toggle this feature on and off in the menu bar by selecting **View → Pixels on Zoom**.
 
-## [Context menu](#the-context-menu)
+## [Context menu](#context-menu)
 
 The **context menu** appears when you right-click on a layer. The items on the menu vary depending on the layer you select. Almost all context menu options have shortcuts you can use to speed up your workflow.
 
@@ -366,6 +368,8 @@ To quickly find the required menu option, you can use the search field at the to
 
 
 ## Document pages
+
+To separate groups of pages, right-click a page and choose **Add Separator**, or create an empty page named `-`.
 
 There can be any number of **pages** in a document. 
 

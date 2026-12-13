@@ -15,8 +15,8 @@ micro_nav: false
 # Page navigation
 page_nav:
     next:
-        content: Layer and text styles
-        url: '/layerstyles'
+        content: Editing shapes
+        url: '/editing_shapes'
     prev:
         content: Tools
         url: '/tools'
@@ -36,7 +36,7 @@ There are several types of layers in Lunacy:
 * <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">Slices</a>
 * [Sections](#sections)
 
-Follow the links above to learn how to work with specific layers in detail. In this section, we’ll go over the basics: how to create, edit, and organize layers on the canvas and the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a>.
+Follow the links above to learn how to work with specific layers in detail. In this section, we’ll go over the basics: how to create, edit, and organize layers on the canvas and the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a>.
 
 ## Adding layers
 
@@ -59,7 +59,7 @@ Note the different icons these layers have before their titles in the Layer list
 
 ### [Layer properties](#layer-properties)
 
-The properties displayed in the <a href="https://lunacy.docs.icons8.com/interface/#the-right-panel" target="_blank">right panel</a> when a layer is selected depend on the type of layer. The ones listed below are universal for almost all layer types:
+The properties displayed in the <a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">right panel</a> when a layer is selected depend on the type of layer. The ones listed below are universal for almost all layer types:
 
 | Right panel properties &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |   
 |---------------------------------------------------|-------------------------------------------------------|
@@ -67,7 +67,7 @@ The properties displayed in the <a href="https://lunacy.docs.icons8.com/interfac
 |  <embed type="image/svg+xml" alt="layer_position_size" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/s3beB96toEGEkauAALbBGA.svg" width="500" />  |  **Layer size and position.** Change the size of your layers and their position on the canvas. Use the buttons next to the position controls to flip your images and toggle the lock button on and off to preserve aspect ratio when resizing.  Controls vary depending on the selected layer.   |
 | <embed type="image/svg+xml" alt="rotate_corner" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/EWKB-3JAmEWF1tsSA8CWHw.svg" width="500" />  | **Rotation and corner radius.** Rotate your layers and change their corner radius properties. Use the two buttons on the right to adjust the radius of individual corners and to enable smooth corner radius like in iOS interfaces. |
 | <embed type="image/svg+xml" alt="component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kv1070nxoEG0xJn6p3EqCQ.svg" width="500" /> |   **Component options.** Use this section to manage <a href="https://lunacy.docs.icons8.com/components/">components</a>. Create new component states, switch between them, and detach instances from main components.  |
-|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits">UI kits</a>, create your own, and detach layers from applied styles. |
+|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/sharedlibraries/">shared libraries</a>, create your own, and detach layers from applied styles. |
 |  <embed type="image/svg+xml" alt="opacity_blend" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/jU4eHkw6H0aRu54WtjdtlQ.svg" width="500" />   |   **Opacity and blend mode settings.** Set the overall opacity of a layer and its blending mode.   |
 |  <embed type="image/svg+xml" alt="fills" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/fIXEmqXID02zbOWgEcQtOA.svg" width="500" />   |   **Fills.**  Change the color of your layer.  |
 |  <embed type="image/svg+xml" alt="borders" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/hCg84E6xQ02xJxqoFK17hg.svg" width="500" />   |   **Borders.**  Add borders to your layers. |
@@ -76,6 +76,8 @@ The properties displayed in the <a href="https://lunacy.docs.icons8.com/interfac
 | <embed type="image/svg+xml" alt="selection_properties" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/-zycpFIau0603lT5epFZFQ.svg" width="500" />  |     **Selection properties.**  Shows the colors and fonts used in selected layers. |
 
 ### Locking and hiding layers
+
+To unlock nested layers together, select their container and choose **Layer → Deep Unlock Selection** (`Ctrl + Alt + Shift + L` / `⌘ + ⌥ + Shift + L`).
 
 **Lock layers** to protect them from accidental edits using the `Ctrl + Shift + L` / `⌘ + Shift + L` shortcuts.
 
@@ -167,6 +169,8 @@ Hold down `Shift` or `Ctrl` / `⌘` to **select multiple layers**.
 <br>
 <a href="https://lunacy.docs.icons8.com/tools/#select-tool" target="_blank">Select tool</a>
 
+Select a layer and use **Select matching layers** (`Ctrl + Alt + A` / `⌘ + ⌥ + A`) to find layers with matching properties. To pick a layer underneath another, hold `Ctrl` / `⌘` and right-click to open the layer selection menu.
+
 #### [Selection fonts and colors](#selection-fonts-and-colors)
 
 When you select two or more layers, the right panel displays all of the **fonts and colors** used in those layers in the right panel. This way, you can quickly switch fonts and colors for several layers at a time.
@@ -240,6 +244,8 @@ Combining **Repeat grid** with the <a href="https://lunacy.docs.icons8.com/tools
 
 #### Copy/Paste style
 
+For more specific changes, open **Copy as** in the context menu to copy prototyping, auto layout, or layout grid settings. Then paste them onto the target layer.
+
 You can quickly **copy and paste styling properties** (fills, borders, effects) between layers. 
 
 To **copy the properties of a layer**:
@@ -268,6 +274,8 @@ Various copy/paste options are also available on the context menu:
 ### [Arranging layers](#arranging-layers)
 
 #### Auto Z-index
+
+Turn **AI → Auto Z-Index** off if you want to control stacking order yourself.
 
 Lunacy automatically determines the order of layers (the Z-index) on the canvas depending on their size. For example, if you drag a smaller layer (that’s at the bottom of the layer list) over a larger one, Lunacy places the small layer on top.
 
@@ -371,6 +379,10 @@ To **rotate a layer**, select it, then:
 To quickly return the layer into its initial position, type `0` in the angle rotation field of the right panel and press `Enter`. You can also hold down `Shift` when rotating the layer to rotate at 90° or 45° angles to quickly get it to its original orientation.
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/layers_rotating_resetting.png" height="auto"><source src="/public/layers_rotating_resetting.mp4" type="video/mp4"></video>
+
+#### Skewing layers
+
+Select a layer and choose **Layer → Add Skew**. Adjust the skew in the right panel. If a shape editor doesn’t work as expected, reset the skew, edit the shape, then reapply the skew.
 
 #### Flipping layers
 

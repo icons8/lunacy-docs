@@ -24,7 +24,7 @@ doks:
       url: '/text'
     - title: 'Fills, borders, effects'
       url: '/styling'
-    - title: 'Color variables'
+    - title: 'Variables'
       url: '/variables'  
     - title: 'Styles'
       url: '/layerstyles/'

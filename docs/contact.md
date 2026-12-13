@@ -15,7 +15,7 @@ micro_nav: false
 # Page navigation
 page_nav:
     next:
-        content: Release history
+        content: Release History
         url: '/release-notes'
     prev:
         content: Troubleshooting

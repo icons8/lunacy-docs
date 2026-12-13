@@ -31,9 +31,9 @@ Export your designs from Lunacy using the **Export** tab in the **right panel**:
 You can export nearly any element from Lunacy, including:
 
 - Individual or multiple <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> and layer groups (separately or as a single image)
-- <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">Frames</a> (with and without the frame background)
+- <a href="https://lunacy.docs.icons8.com/layers/#frames" target="_blank">Frames</a> (with and without the frame background)
 - Content within <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">slices</a>
-- <a href="https://lunacy.docs.icons8.com/interface/#document-pages" target="_blank">Document pages</a>
+- <a href="https://lunacy.docs.icons8.com/basics/#document-pages" target="_blank">Document pages</a>
 - Entire documents
 
 With a single export operation, you can get multiple files of different formats and sizes. 
@@ -61,6 +61,10 @@ You can save exported files **to your computer** and also [upload your layers](#
 2.  If there is **at least one frame** in your document, when you use the **Export Document** option, Lunacy will ignore all **layers located outside of frames**, as well as **main components**.
 3. The **maximum height and width** of resulting raster files is **16,000 pixels**.
 
+## Review a batch before export
+
+Select the layers or frames to export and press `Ctrl + Shift + E` on Windows or Linux, or `⌘ + Shift + E` on macOS. The export popup lists the presets for the selection. Include the outputs you need and start the export. For example, you can export just the SVG versions of a set of icons without deleting their PNG presets.
+
 ## Export settings
 
 Open the **Export** tab to export a layer or the entire document: 
@@ -82,7 +86,7 @@ By default, Lunacy exports layers at their original size (**1x**). You can chang
 
 #### Prefix/Suffix
 
-Defines the suffix or prefix of the export's file name. For any export size larger than 1x, Lunacy generates a default a default `@<size>` suffix, but you can enter your own in the input field (use only letters and numbers).
+Enter a prefix or suffix to distinguish exported files. A suffix such as `@2x` goes after the layer name. Use `/` in a prefix to create folders. For example, the prefix `icons/navigation/` exports a layer named `back` in SVG format as `icons/navigation/back.svg`.
 
 #### Format
 
@@ -252,6 +256,10 @@ Alternatively, right-click the link and select **Remove this file from Lunacy se
 To **delete all cloud uploads**, click <embed type="image/svg+xml" alt="delete_button" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kZ6IazBibE-dMPVUiDhphA.svg" width="12" /> next to the **Cloud uploads** title.
 
 <div class="callout callout--info"> <p><strong>Note:</strong> We do not read or analyze the files that you upload to cloud. The guaranteed storage period of uploaded files is <bold>60 days</bold>. After that, they can be deleted from our servers without prior notice. Deleted files cannot be restored.</p> </div>
+
+## Custom properties
+
+Select an imported layer and open **Export** to inspect custom data stored by plugins. Use context menu search for **Add Custom Property** or **Clear Custom Properties**. **Deep Clear Custom Properties** also clears nested layers. Save a copy first if another tool needs this data.
 
 ## Code preview
 

@@ -9,11 +9,11 @@ icon: 'icons8-new-logo'
 micro_nav: false
 page_nav:
     prev:
-        content: Plugins
-        url: '/plugins'
+        content: Plugin API v2 reference
+        url: '/plugin-api-v2'
     next:
-        content: MCP
-        url: '/mcp'
+        content: Plugin UI guide
+        url: '/plugin-ui'
 ---
 
 This complete reference is synchronized from the [lunacy-plugins article](https://github.com/icons8/lunacy-plugins/blob/e700e9878d2c5fd1eaef66e14781c597d21696eb/docs/AUTOMATION_WORKFLOWS.md) at commit `e700e987`, updated on December 14, 2026. See [Plugins](https://lunacy.docs.icons8.com/plugins/) for installation and manifests.

@@ -1,4 +1,3 @@
-# Lunacy Shortcuts
+# Lunacy shortcut examples
 
-Currently this is just an example of shortcuts files. 
-When feature will be ready in Lunacy, you can make your own custom shortcuts map and use it inside Lunacy.
+See the [desktop shortcut guide](../docs/shortcuts.md) for Windows, Linux, and macOS. The JSON files here illustrate key-to-command mappings. They are partial examples, not importable keyboard settings.
