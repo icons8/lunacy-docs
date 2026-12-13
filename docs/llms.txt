@@ -5,7 +5,7 @@
 
 ## Docs
 
-- [About Lunacy](https://lunacy.docs.icons8.com/raw/about.md): Basic information about Lunacy.
+- [About Lunacy](https://lunacy.docs.icons8.com/raw/about.md): Introduction to Lunacy.
 - [AI Chat](https://lunacy.docs.icons8.com/raw/ai-chat.md): Use an AI assistant inside Lunacy to inspect and edit your designs.
 - [Auto layout](https://lunacy.docs.icons8.com/raw/autolayout.md): Learn how to create dynamic designs with auto layout.
 - [Basics](https://lunacy.docs.icons8.com/raw/basics.md): An overview of Lunacy's basic features and capabilities.

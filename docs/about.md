@@ -6,7 +6,7 @@ comments: false
 
 # Hero section
 title: About Lunacy
-description: Basic information about Lunacy
+description: Introduction to Lunacy
 icon: 'lunacy'
 
 # Micro navigation
@@ -46,7 +46,7 @@ Users working on different platforms can collaborate on the same design in real-
 
 #### Built-in graphics
 
-Lunacy comes equipped with a variety of built-in graphics, including **icons, photos, and illustrations.**
+Lunacy includes **[icons](https://lunacy.docs.icons8.com/libraries/#icons)**, **[photos](https://lunacy.docs.icons8.com/libraries/#photos-and-masked-photos)**, and **[illustrations](https://lunacy.docs.icons8.com/libraries/#illustrations)**.
 
 You can use these graphics for free as long as you include a link to Icons8 in your final work. Or you can subscribe to <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">one of our paid plans</a> and forget about link attribution.
 
