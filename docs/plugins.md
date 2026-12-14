@@ -9,8 +9,8 @@ icon: 'icons8-new-logo'
 micro_nav: false
 page_nav:
     prev:
-        content: Tips and tricks
-        url: '/tips'
+        content: Release History
+        url: '/release-notes'
     next:
         content: Plugin API reference
         url: '/plugin-api'
@@ -24,7 +24,7 @@ The application supplies the editing operations and their undo behavior. A plugi
 
 ### Availability
 
-This guide covers the existing plugin interface and the new typed v2 API and grouped automation catalog, checked on November 5, 2026. The v2 API and the 11-group MCP/AI Chat catalog require a build that includes them; they are not a guarantee about every released Lunacy build. Ask the running application for `GET /v2/get_session`. A missing route means that build does not expose this v2 interface.
+Lunacy 16 starts the local HTTP server automatically. Available operations depend on the build and loaded plugins. Ask the running application for `GET /v2/get_session`. A missing route means that build does not expose this v2 interface.
 
 The complete references are available on this site:
 

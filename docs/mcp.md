@@ -9,8 +9,8 @@ icon: 'icons8-new-logo'
 micro_nav: false
 page_nav:
     prev:
-        content: Plugins
-        url: '/plugins'
+        content: Plugin UI guide
+        url: '/plugin-ui'
     next:
         content: AI Chat
         url: '/ai-chat'

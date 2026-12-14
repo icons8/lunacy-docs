@@ -1,6 +1,6 @@
 # Lunacy documentation
 
-[Lunacy](https://icons8.com/lunacy) is a vector design app for Windows, macOS, and Linux. You can design interfaces offline, build interactive prototypes, and work with teammates in cloud documents.
+[Lunacy](https://icons8.com/lunacy) is a vector design app for Windows, macOS, Linux, and the [web](https://lunacyapp.com). You can design interfaces offline, build interactive prototypes, and work with teammates in cloud documents.
 
 Every article below opens here on GitHub. Use the outline at the top of a Markdown file to jump to a section. For embedded videos and illustrations that GitHub doesn't display, open the [documentation website](https://lunacy.docs.icons8.com/).
 
@@ -38,9 +38,9 @@ Every article below opens here on GitHub. Use the outline at the top of a Markdo
 | [Layers](docs/layers.md) | Select, group, align, and arrange layers in frames and sections. |
 | [Editing shapes](docs/editing_shapes.md) | Edit vector points, combine shapes with Boolean operations, and create masks. |
 | [Fills, borders, and effects](docs/styling.md) | Apply gradients, adjust borders, and add shadows or blur. |
-| [Text](docs/text.md) | Format type, generate placeholder copy, replace missing fonts, and embed fonts. |
+| [Text](docs/text.md) | Adjust variable fonts, bind text to variables, replace missing fonts, and embed fonts. |
 | [Images](docs/images.md) | Add, replace, crop, and adjust images on the canvas. |
-| [Built-in graphics](docs/libraries.md) | Find Icons8 icons, photos, cutouts, and illustrations inside Lunacy. |
+| [Built-in graphics](docs/libraries.md) | Find Icons8 icons, photos, illustrations, and templates inside Lunacy. |
 
 You can also browse the [Icons8 icon library](https://icons8.com/icons?utm_source=github) and [illustration collections](https://icons8.com/illustrations?utm_source=github) online.
 
@@ -49,10 +49,10 @@ You can also browse the [Icons8 icon library](https://icons8.com/icons?utm_sourc
 | Guide | What you'll learn |
 | --- | --- |
 | [Auto layout](docs/autolayout.md) | Set padding, spacing, and sizing so frames adapt when their contents change. |
-| [Components](docs/components.md) | Create reusable controls, define states, and override individual instances. |
+| [Components](docs/components.md) | Create reusable controls, expose properties, define states, and override individual instances. |
 | [Styles](docs/layerstyles.md) | Define shared properties for colors, effects, text, and layout grids. |
-| [Color variables](docs/variables.md) | Organize palettes and update a color across the layers that use it. |
-| [Shared libraries](docs/sharedlibraries.md) | Connect cloud files to reuse components and styles across projects. |
+| [Variables](docs/variables.md) | Bind colors, numbers, text, and booleans and select a theme for each collection. |
+| [Shared libraries](docs/sharedlibraries.md) | Connect a cloud document or a local `.free` library to reuse components, styles, and variables. |
 
 ## Prototyping and export
 

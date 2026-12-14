@@ -1607,7 +1607,7 @@ The figure below shows views of suggestions panel for a shape and a text.
 
 ![Suggestions panels](/public/rn-suggpanels.png)
 
-For details about using the panels, read <a href="https://lunacy.docs.icons8.com/styling/#suggestions-panel" target="_blank">here</a> and <a href="https://lunacy.docs.icons8.com/text/#suggestions-panel" target="_blank">here</a>.
+
 
 #### Tints
 Tints are a quick and easy way to apply a color to grouped objects and symbol instances. They are particularly useful when you need to adjust the color of a semi-filled object or a complex icon.
@@ -1638,7 +1638,7 @@ When you select a control added with any of these tools, you see the suggestions
 
 ![GUI tools](/public/rn5_9-guitools3.png)
 
-To edit the appearance of a control, use the <a href="https://lunacy.docs.icons8.com/components/#editing-main-components" target="_blank">symbol editor</a>.
+To edit the appearance of a control, use the <a href="https://lunacy.docs.icons8.com/components/#editing-components" target="_blank">symbol editor</a>.
 
 #### Symbol tool
 
@@ -1692,13 +1692,13 @@ You no longer need to switch to the Symbols page to edit masters.  Just select a
 
 ![Edit symbol button](/public/rn5_8-symboleditorbtn.png)
 
-For details and a demo, click <a href="https://lunacy.docs.icons8.com/components/#editing-main-components" target="_blank">here</a>.
+For details and a demo, click <a href="https://lunacy.docs.icons8.com/components/#editing-components" target="_blank">here</a>.
 
 #### Smart distribute
 
 Now you can quickly arrange multiple objects into nice grids with equal spacing between rows and columns.
 
-For this, select the objects and click the **Tidy up** button in the Inspector. Then drag the red handles that will appear between the "rows" and "columns". Click the red circle in the center of an object and drag to move it to another grid "cell". For details and a demo, click <a href="https://lunacy.docs.icons8.com/objects/#smart-distribute" target="_blank">here</a>.
+For this, select the objects and click the **Tidy up** button in the Inspector. Then drag the red handles that will appear between the "rows" and "columns". Click the red circle in the center of an object and drag to move it to another grid "cell". For details and a demo, click <a href="https://lunacy.docs.icons8.com/layers/#smart-distribute" target="_blank">here</a>.
 
 ![Smart distribute](/public/objects-smartdistribph.png)
 
@@ -2601,9 +2601,9 @@ _RELEASED October 19, 2018_
 
 - Vector tool! You can create and edit the polygons and Bezier curves. 
 
-![Vector tool](public/VectorTool.png)
+![Vector tool](/public/VectorTool.png)
 
-- [Help!](https://lunacy.docs.icons8.com/lunacy-docs) 
+- [Help!](https://lunacy.docs.icons8.com/)
 - Symbols: we’ve just started to provide the basic functionality for saving symbols in output files! Expect the extended set of operations with symbols in the upcoming releases.
 - Added functionality to add, delete, and rename pages.
 - Added vertical alignment for text
@@ -2658,7 +2658,7 @@ _RELEASED October 19, 2018_
 - Linear and radial gradient editors
 - Dragging images from the desktop into shapes as image-fill
 - Support of sketch files converted from PSD by third-party service
-- More [hotkeys](/man/hot-keys)
+- More [hotkeys](/shortcuts/)
 
 ### Improvements
 

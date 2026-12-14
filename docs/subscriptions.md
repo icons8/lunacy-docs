@@ -32,7 +32,7 @@ We offer **3 types** of subscriptions:
 
 ## Graphics Subscriptions
 
-Our graphics are completely free, but if you use them in your designs, you’ll need to include an attribution link. Also, SVG icons and high-resolution PNGs aren’t available. 
+Free graphics require an attribution link to Icons8. The desktop app includes [PNG icons and free SVG assets](https://lunacy.docs.icons8.com/libraries/#icons) you can use offline. Premium formats and higher resolutions depend on your subscription.
 
 To get full access to our graphics, you can:
 

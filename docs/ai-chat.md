@@ -12,7 +12,7 @@ page_nav:
         content: MCP
         url: '/mcp'
     next:
-        content: Free format
+        content: FREE format
         url: '/free-format'
 ---
 
@@ -20,7 +20,7 @@ page_nav:
 
 AI Chat is Lunacy's built-in conversation panel. In a build with the grouped automation update, it uses the same 11 domain tools as [MCP](https://lunacy.docs.icons8.com/mcp/): components, styles, variables, documents, pages, libraries, layers, images, history, session, and documentation. The model can inspect existing designs, propose changes, execute native operations, and read the results.
 
-The grouped catalog requires a matching build. Older releases can expose a smaller set of chat functions. The public references on this site describe the current development API, checked on November 5, 2026; do not assume every released build includes it.
+Lunacy 15 introduced support for your own OpenAI-compatible provider. Available tools depend on your build and model. Check the provider settings below before starting a task.
 
 Chat also has its own web-fetch, question, and todo tools, plus optional skills. Those helpers are separate from the 11 shared automation groups.
 

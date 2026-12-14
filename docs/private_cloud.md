@@ -22,9 +22,7 @@ page_nav:
         url: '/clouddocs'
 ---
 
-Many industries feel uneasy knowing that their data is floating somewhere in the clouds without proper control — banking, healthcare, insurance, you name it.
-
-For design teams working in such fields, Lunacy offers a **Private Cloud** solution with two deployment options: **on-premises** and **virtual private server (VPS)**.
+[Lunacy Dedicated Cloud](https://icons8.com/lunacy-dedicated) lets your organization host its own collaboration service. Teams can also deploy the web editor inside a closed network. Ask your administrator for the address of your deployment.
 
 ## Private cloud on-premises
 
@@ -37,16 +35,11 @@ For companies with a strong focus on security who prefer to keep all their data 
 - You take full care of the server and backups.
 - Your administrator installs the updates after all the required checks.
 
-**What you get**
-
-- Total control over your design cloud.
-- Happy design and other teams enjoying the perks that cloud collaboration brings.
-- Happy security department since no data gets outside.
-
+Your administrator controls access to the service and decides which external integrations are available. Features that contact third-party services need network access to those services.
 
 ## Private cloud on VPS
 
-This option is for the teams that don’t feel like sharing a common cloud with the rest of the world but aren’t quite ready to manage their own servers. 
+Choose a managed virtual private server if you want a separate deployment and need help maintaining it.
 
 **How it works**
 
@@ -54,15 +47,5 @@ This option is for the teams that don’t feel like sharing a common cloud with 
 - You configure the teams and control who can edit or view certain documents.
 - You make backups of your documents or delegate it to our engineers.
 - Our engineers assist you with any technical matters as needed.
-- Unlike users of privately hosted clouds, you can keep using built-in graphics and Lunacy’s AI tools.
 
-**What you get**
-
-- Efficient design team working in a modern collaborative design editor.
-- Peace of mind about the security of your design data.
-- No headache about managing your private design cloud.
-
-
-Both solutions, Private Cloud on-premises and VPS, come with *24/7 priority support*, a *dedicated customer success manager*, and *priority feature requests*.
-
-Contact us, to [request a demo](https://ic8.link/B9oI8).
+Contact Icons8 to [discuss hosting and request a demo](https://icons8.com/lunacy-dedicated).

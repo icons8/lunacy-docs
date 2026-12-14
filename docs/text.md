@@ -15,11 +15,11 @@ micro_nav: false
 # Page navigation
 page_nav:
     next:
-        content: Styling
+        content: Fills, borders, effects
         url: '/styling'
     prev:
-        content: Layers
-        url: '/layers'
+        content: Editing shapes
+        url: '/editing_shapes'
 ---
 
 This section describes how to add and modify text layers in Lunacy, and how to use the built-in placeholder text generation tool.
@@ -47,7 +47,7 @@ Lunacy has a wide range of text editing options, all located in their respective
 
 - **Text layer properties in the right panel.** The **Text** section appears in the right panel whenever you select a text layer. It’s a more convenient way to access all the text options available on the menu bar, including fonts, their weight and size, line and paragraph spacing, advanced text options such as text case, list styling, and others.
 - **Text style menu.** Also located in the right panel. It contains the list of all applicable text styles in the document.
-- **Text options** **on the menu bar.** Open the **Text** tab on the menu bar to access all the text options available in the right panel, as well as the **Fonts embedding** and **Emoji style** options. Read more about [embedding fonts](#fonts-embedding) and [working with emojis](#working-with-emojis) below.
+- **Text options** **on the menu bar.** Open the **Text** tab on the menu bar to access all the text options available in the right panel, as well as the **Fonts embedding** and **Emoji style** options. Read more about [embedding fonts](#fonts-embedding) and [working with emojis](#using-emojis) below.
 
 ## Editing text
 
@@ -73,6 +73,8 @@ Once you add and select a text layer, the **Text** section appears in the right 
 </div>
 
 #### Font list
+
+Mark frequently used fonts as favorites. Filter the list by favorites, document fonts, Google Fonts, or monospaced fonts. Select multiple languages to narrow the list to fonts for multilingual text.
 
 To change fonts, click on the font list menu in the **right panel**, then:
 
@@ -108,7 +110,24 @@ To change the properties of an individual word, you don’t necessarily have to 
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/text_individual_word_formatting.png" height="auto"><source src="/public/text_individual_word_formatting.mp4" type="video/mp4"></video>
     
+#### Variable fonts
+
+Select a text layer and choose a variable font. Open **Variable axes** to choose a preset or adjust individual axes. For example, increase weight to emphasize a heading and reduce width to fit it on one line. The font determines which axes and ranges are available.
+
+If the font supports **Optical sizing**, choose **Auto** to adapt letterforms to the font size or **Manual** to set the optical size yourself.
+
+#### Vertical trim
+
+Use **Vertical Trim** in the right panel to remove extra space above and below the letters. This helps center a label in a button without changing the font size. Check accented letters and descenders when choosing the trim.
+
+#### Bind text to variables
+
+Select the text layer and use **Bind Variable** for its content. Choose a text variable for a label or a number variable for a value such as a cart count. Changing the variable updates the displayed text.
+
+To vary the formatting of only part of a line, enter text editing mode, select the range, and bind a supported formatting property such as its color. The rest of the line keeps its formatting. See [Variables](https://lunacy.docs.icons8.com/variables/) for an example with themes.
+
 #### Font size
+
 
 Use this field to **set the font size** or press `Ctrl + Alt + "+"` / `⌥ + ⌘ + "+"` and `Ctrl + Alt + "-"`/`⌥ + ⌘ + "-"` to increase and decrease the font size respectively.
 
@@ -120,7 +139,7 @@ You can also change the font size directly on the canvas by dragging the circula
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/basics/#right-panel-properties" target="_blank">Right panel properties</a>
+<a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">Right panel properties</a>
     
 #### Line, letter, and paragraph spacing
 
@@ -356,7 +375,7 @@ To **embed fonts**:
      <p><strong>Note:</strong> By embedding a font, you confirm that you have a license allowing you to distribute the font.</p>
 </div>
 
-## [Using emojis](#working-with-emojis)
+## [Using emojis](#using-emojis)
 
 You can add emojis to text layers in any convenient way by using the emoji keyboard on your OS or pasting them into the text box. The emoji styles in Lunacy include Apple, Microsoft, and Noto style emojis. 
 

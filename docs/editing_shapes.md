@@ -165,10 +165,10 @@ Use **Boolean operations** to combine shapes into more complex forms:
 1. Select two or more overlapping shapes.
 2. On the **context toolbar**, select the Boolean operation you need.
 
-- **Union.** Creates a shape from the sum of the areas of the selected shapes (`Ctrl + Shift + U` / `Ctrl + Shift + U`).
-- **Subtract.** The opposite of Union. Removes the overlapping area(s) from the shape layer at the bottom of the selection (`Ctrl + Shift + P` / `Ctrl + Shift + P`).
-- **Intersect.** The resulting shape only includes the area where all selected shapes overlap (`Ctrl + Shift + I` / `Ctrl + Shift + I`).
-- **Difference.** The opposite of Intersect. Creates a shape from the areas where the selected shapes do not overlap (`Ctrl + Shift + X` / `Ctrl + Shift + X`).
+- **Union.** Creates a shape from the sum of the areas of the selected shapes (`Ctrl + Shift + U` / `⌘ + Shift + U`).
+- **Subtract.** The opposite of Union. Removes the overlapping area(s) from the shape layer at the bottom of the selection (`Ctrl + Shift + P` / `⌘ + Shift + P`).
+- **Intersect.** The resulting shape only includes the area where all selected shapes overlap (`Ctrl + Shift + I` / `⌘ + Shift + I`).
+- **Difference.** The opposite of Intersect. Creates a shape from the areas where the selected shapes do not overlap (`Ctrl + Shift + X` / `⌘ + Shift + X`).
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/editing_shapes_boolean.png" height="auto"><source src="/public/editing_shapes_boolean.mp4" type="video/mp4"></video>
 
@@ -184,6 +184,10 @@ You can select individual shapes within the group through the Layer list or on t
      <p><strong>Tip:</strong> There is no button or shortcut to disassemble a Boolean group, but you can drag shapes out of the group in the Layer list. Read the full list of useful Lunacy tips and tricks.</p>
 </div>
 
+## Divide selection
+
+Select overlapping shapes and choose **Divide Selection** or press `Ctrl + Shift + D` / `⌘ + Shift + D`. Lunacy splits the shapes at their intersections. For example, divide two overlapping circles to get two outer pieces and a lens in the middle. Select the middle piece to recolor or remove it.
+
 ## Flatten selection
 
 The **Flatten selection** operation is another method of creating complex forms by combining two or more primitive shapes. It’s similar to the Boolean Union operation, the difference being that the result of flattening is a single layer that cannot be disconnected.
@@ -195,6 +199,8 @@ The **Flatten selection** option appears on the **context toolbar** and is also 
 <embed type="image/svg+xml" alt="flatten" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/2kTVePjMxUW4h91CwQ6mww.svg" width="844" /> 
 
 ## Masks
+
+Choose **Vector** to clip to the mask’s shape, **Alpha** to use opacity, or **Luminance** to use brightness. For example, a black-to-white gradient in a luminance mask gradually reveals the masked content.
 
 Use **masks** to display parts of layers and hide the rest.
 

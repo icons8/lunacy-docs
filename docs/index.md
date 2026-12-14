@@ -57,8 +57,8 @@ grid_navigation:
       excerpt: Learn about tools that will help you create your unique style
       url: '/styling'
       icon: 'design'
-    - title: 'Color variables'
-      excerpt: How to create and manage color variables
+    - title: 'Variables'
+      excerpt: Bind colors, numbers, text, and booleans and switch themes by collection
       url: '/variables'
       icon: 'paint-palette'
     - title: 'Styles'
@@ -70,7 +70,7 @@ grid_navigation:
       url: '/components'
       icon: 'refresh'
     - title: 'Shared libraries'
-      excerpt: How to reuse components and styles from other files
+      excerpt: Reuse components, styles, and variables from cloud or local documents
       url: '/sharedlibraries'
       icon: 'open-book'
     - title: 'Auto layout'
@@ -78,7 +78,7 @@ grid_navigation:
       url: '/autolayout/'
       icon: 'document-body'
     - title: 'Built-in graphics'
-      excerpt: How to make use of our built-in icons, photos, images and UI kits
+      excerpt: Find offline icons, photos, illustrations, and templates
       url: '/libraries'
       icon: 'icons8-new-logo'
     - title: 'Images'

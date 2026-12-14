@@ -20,11 +20,7 @@ page_nav:
 ---
 
 
-Lunacy is a next-gen vector graphic design software for UI/UX and web design. 
-
-#### Faster than Figma, smarter than Sketch
-
-Created by designers for designers, Lunacy optimizes your workflow and minimizes distractions. No more wasting time googling suitable icons and photos, switching apps to remove backgrounds, or thinking of placeholder texts. Lunacy takes care of all that, and more.
+Lunacy is a vector design app for interfaces, graphics, and interactive prototypes. [Open Lunacy in your browser](https://lunacyapp.com) or [download the desktop app](https://icons8.com/lunacy) to work offline.
 
 #### Free
 
@@ -50,11 +46,13 @@ Lunacy includes **[icons](https://lunacy.docs.icons8.com/libraries/#icons)**, **
 
 You can use these graphics for free as long as you include a link to Icons8 in your final work. Or you can subscribe to <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">one of our paid plans</a> and forget about link attribution.
 
-Lunacy also has **built-in UI kits** to help you design interfaces faster and more efficiently.
+Start with a [template](https://lunacy.docs.icons8.com/libraries/#templates) or use the [GUI tool](https://lunacy.docs.icons8.com/tools/#gui-tool) to place platform-specific controls.
 
 #### AI-powered tools 
 
 Lunacy has a wide range of AI-powered tools that will save you valuable time during the design process:
+
+[AI Chat](https://lunacy.docs.icons8.com/ai-chat/) — connect an OpenAI-compatible provider, choose a model, and ask it to inspect or edit your document. For external clients, see [MCP](https://lunacy.docs.icons8.com/mcp/).
 
 **Background remover** — get rid of photo backgrounds in one click.
 
@@ -70,13 +68,13 @@ You can work both with cloud and local documents. Switch between the cloud and l
 
 **Local documents**:
 
-* Privacy — whatever you save to a local file stays local.
+* Local files stay on your device unless you share them or use a feature that sends data to an external service.
 * Your designs are always available, even on low-bandwidth connections or with no internet at all.
 
 **Cloud documents**:
 
 * Accessible from any device.
-* Up to 10 simultaneous editors.
+* Editor limits depend on your [personal or team plan](https://lunacy.docs.icons8.com/subscriptions/).
 * <a href="https://lunacy.docs.icons8.com/clouddocs/#observer-mode" target="_blank">Observer mode</a>, <a href="https://lunacy.docs.icons8.com/comments/" target="_blank">comments</a>, and other collaboration perks.
 
 **Private Cloud**
@@ -91,12 +89,4 @@ If you have experience with Sketch or Figma, you'll feel right at home in Lunacy
 
 The default file format in Lunacy is [.free](https://github.com/icons8/free).
 
-Lunacy works natively with `.sketch` files. You can open, edit, and save them back in the same format without extra steps. It handles everything from dusty kits from Sketchappsources to the latest versions.
-
-You can also keep working on your Figma designs. Lunacy opens `.fig` files just as easily.
-
-#### No limitations
-
-Thanks to native support for the Sketch format, you can use Lunacy with all the major handoff and version control tools like Avocode, Zeplin, Abstract, Simpli.
-
-If you need to, you can easily import `.sketch` files to Figma or XD.
+Open, edit, and save `.sketch` documents, including Sketch 2025 files with stack layouts. To bring in a Figma design, [open a local `.fig` copy](https://lunacy.docs.icons8.com/interface/#opening-documents). Save your work as `.free` to keep editing it in Lunacy.

@@ -39,7 +39,7 @@ If you need more info, all the details about auto layouts are in this section.
 
 ### The basics
 
-The option to enable auto layout appears in the <a href="https://lunacy.docs.icons8.com/basics/#working_with_the_right-panel" target="_blank">right panel</a> whenever you select a frame:
+The option to enable auto layout appears in the <a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">right panel</a> whenever you select a frame:
 
 <embed type="image/svg+xml" alt="autolayout_inactive" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/YA58uerpykS3l4kmQ2iPmQ.svg" width="844" /> 
 
@@ -74,9 +74,9 @@ In Lunacy, you can apply auto layout to:
 
     Nothing unfixable by `Ctrl + Z`, but still an inconvenience.
 
-3. You can add auto layouts to any frame with any kind of content: the frame can include just layers or a mix of <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> and <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">frames</a>. All the elements will be affected by auto layout settings unless you exclude them (for example, using absolute position, which we will go over below).
+3. You can add auto layouts to any frame with any kind of content: the frame can include just layers or a mix of <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> and <a href="https://lunacy.docs.icons8.com/layers/#frames" target="_blank">frames</a>. All the elements will be affected by auto layout settings unless you exclude them (for example, using absolute position, which we will go over below).
 
-## [Creating an auto layout frame](#creating-auto-layout)
+## [Creating an auto layout frame](#creating-an-auto-layout-frame)
 
 To **add auto layout** to a frame:
 
@@ -125,6 +125,12 @@ Set a **vertical** or **horizontal orientation** for elements in an auto layout.
 To combine both these options, you’ll need to nest auto layout frames in a larger frame.
 
 
+#### Wrap and reorder
+
+Choose **Wrap** to move items onto a new row when they no longer fit. Try it on a row of tags. Set a width for the frame, adjust the gaps, then drag the edge inward to check where the tags wrap.
+
+Drag an item within the frame to change its position in the layout. Watch the insertion point before releasing it. Snapping helps align items to frame bounds, padding, and wrapped rows.
+
 #### Alignment controls
 
 Align your layers within the auto layout. Since alignment options will be determined by auto layout settings, this section of the right panel will be unavailable:
@@ -167,7 +173,7 @@ Control the way elements are distributed within the auto layout:
 
 #### Stacking behavior
 
-Determine how elements are stacked when spacing between them is negative. This is useful for designing elements that may overlap in a layout: avatar pictures, images, slides, cards, and so on. The default stacking option is **First on top**, meaning that the top layer in the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a> will be placed first in a stack. To reverse the order, set this option to **Last on top**:
+Determine how elements are stacked when spacing between them is negative. This is useful for designing elements that may overlap in a layout: avatar pictures, images, slides, cards, and so on. The default stacking option is **First on top**, meaning that the top layer in the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a> will be placed first in a stack. To reverse the order, set this option to **Last on top**:
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/autolayout_stacking.png" height="auto"><source src="/public/autolayout_stacking.mp4" type="video/mp4"></video>
 
@@ -205,7 +211,7 @@ Here, you can:
     Once a layer has an absolute position, you’ll be able to set constraint options for it. Read in detail about those [below](#constraint-options).
 
 
-## [Removing elements from an auto layout](#removing-elements-from-auto-layout)
+## [Removing elements from an auto layout](#removing-elements-from-an-auto-layout)
 
 To **remove an individual element from an auto layout** frame:
 
@@ -214,7 +220,7 @@ To **remove an individual element from an auto layout** frame:
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/autolayout_remove.png" height="auto"><source src="/public/autolayout_remove.mp4" type="video/mp4"></video>
 
-## [Changing elements in auto layouts](#changing-elements-in-auto-layout)
+## [Changing elements in auto layouts](#changing-elements-in-auto-layouts)
 
 This section goes over:
 
@@ -223,7 +229,7 @@ This section goes over:
 - Constraint options and how they influence the behavior of elements in an auto layout.
 - Adding and resetting component overrides in an auto layout.
 
-### [Resizing auto layout elements](#changing-auto-layout-elements)
+### [Resizing auto layout elements](#resizing-auto-layout-elements)
 
 Auto layout frames will adapt to changes in child element size based on your settings. 
 
@@ -327,5 +333,5 @@ Changing the original, or main, component (either its element properties or its 
 
 <embed type="image/svg+xml" alt="auto_layout_components_edit" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/fNthiKa0dUaYZjEjSuP_Hw.svg" width="844" /> 
 
-Read in detail about <a href="https://lunacy.docs.icons8.com/components/#components-and-auto-layouts" target="_blank">using auto layouts with components</a>.
+To expose editable labels or icons in an auto layout, use [component properties](https://lunacy.docs.icons8.com/components/#component-properties).
 

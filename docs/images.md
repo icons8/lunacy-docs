@@ -18,7 +18,7 @@ page_nav:
         content: Export
         url: '/export'
     prev:
-        content: Libraries
+        content: Built-in graphics
         url: '/libraries'
 ---
 
@@ -64,7 +64,7 @@ To use **images from the Lunacy Photos library**:
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/images_photo_library.png" height="auto"><source src="/public/images_photo_library.mp4" type="video/mp4"></video>
 
 <div class="callout callout--info">
-    <p><strong>Tip:</strong> Use low-res photos, PNG icons, and illustrations for free as long as you include a link to <a href="www.icons8.com" target="_blank">icons8.com</a> in your final work.<br><br>To access <b>high-res photos and editable SVGs</b> without mandatory attribution use our graphics without mandatory attribution, consider our <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">graphics subscription</a>. By subscribing, you'll be supporting our artists and contributing to Lunacy's further development.</p>
+    <p><strong>Tip:</strong> Use low-res photos, PNG icons, and illustrations for free as long as you include a link to <a href="https://icons8.com/" target="_blank">icons8.com</a> in your final work.<br><br>To access <b>high-res photos and editable SVGs</b> without mandatory attribution use our graphics without mandatory attribution, consider our <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">graphics subscription</a>. By subscribing, you'll be supporting our artists and contributing to Lunacy's further development.</p>
 </div>
 
 #### Importing images from the browser
@@ -182,21 +182,8 @@ Change the hue, saturation, contrast, and other properties of your images.
 
 To do this:
 
-1. Select one or several image layers.
-2. Click `+` next to **Image filters** in the right panel.
-3. Drag the sliders to adjust the image.
-
-
-<embed type="image/svg+xml" alt="image_filters1" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/g1bNFusqNUyU5XqLxLHBzA.svg" /> 
-
-
-
-<!--
-
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/images_adjustments.png" height="auto"><source src="/public/images_adjustments.mp4" type="video/mp4"></video>
-
--->
+1. Select the layer and click its image swatch in **Fill** to open the color picker.
+2. Open the image filters and adjust the sliders. If the layer has several fills, check that you’re editing the right one.
 
 These adjustments are all reversible. You can discard all changes and restore the original image by clicking the Reset values (<embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg"  width="20" >) button next to the section header.
 
