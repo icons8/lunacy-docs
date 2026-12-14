@@ -28,7 +28,7 @@ There are two ways of creating styles.
 
 1. Select a layer with the properties you're likely to reuse.
 2. Go to the **Styles** tab and click `+` next to the type of style you're going to create.
-3. Type the new new style name and press `Enter` or click anywhere over the canvas.
+3. Type the new style name and press `Enter` or click anywhere over the canvas.
 
 **Way 2.** Click `+` in the **Styles** list and define all the required properties.
 
@@ -119,5 +119,5 @@ To copy styles between documents:
 4. Open the **Styles** tab.
 5. Right-click over the left panel and select **Paste style** on the displayed menu.
 
-Also, if you're working with a cloud document, you can consider <a href="https://lunacy.docs.icons8.com/raw/sharedlibraries.md" target="_blank">sharing styles</a>.
+To reuse styles across documents, connect a [cloud or local library](https://lunacy.docs.icons8.com/raw/sharedlibraries.md).
 

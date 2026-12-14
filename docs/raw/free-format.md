@@ -5,11 +5,20 @@
 
 ## Reference snapshot
 
-This page mirrors the complete published [icons8/free specification](https://github.com/icons8/free), checked on November 5, 2026, at [commit 9b2fc846](https://github.com/icons8/free/blob/9b2fc846453f1917216a8d8202e2f31d48996115/README.md). The newest published changelog section in that snapshot is format version 11. The upstream README body below is preserved verbatim; its SHA256 is `008d6d00098694395ea998cf7c2a16fb0af8436f8d2913d58b8253fbea020098`.
+This page mirrors the published [icons8/free specification](https://github.com/icons8/free/blob/26398335723a685348f9edb11df04bf7bd6d95c7/README.md) at commit `26398335`. The latest version in its changelog is **FREE 11**. The app and file format have separate version numbers. Check `meta.json` for the format version of a particular file.
 
-Development builds implementing the new automation API can write format version 12, including generated border/effect/text/guide style-link override fields. Those additions are described in the separate, currently unmerged [FREE 12 proposal](https://github.com/icons8/free/pull/4). They are not silently mixed into the published-main specification below. Inspect an archive's `meta.json` and the reader version when handling a newer development document.
+The [FREE 12 proposal](https://github.com/icons8/free/pull/4) describes additional style-link overrides. Check the proposal’s status before relying on those fields.
+
+The SHA256 of the upstream Markdown is `02ee8264c1638272881dbaa4331877d9ac74a47aa987355a1a24c284695b8323`.
 
 The saved `.free` archive is distinct from [Plugin API](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md) envelopes, live document handles, request replay data, and AI chat history.
+
+### Type notation
+
+- <a id="[string,string"></a>`[string,string]` maps a property name to a string value.
+- <a id="[string,float"></a>`[string,float]` maps a font axis tag to a numeric coordinate.
+- <a id="Vector2"></a>`Vector2` describes a two-dimensional offset, with horizontal and vertical components.
+- <a id="stringValue"></a>`stringValue` refers to [StringValue](#StringValue), the text value for a theme.
 
 <!-- upstream-free-readme:start -->
 # Free Format
@@ -357,6 +366,13 @@ Base class for any layer on a canvas.
 * Custom: [[string,string]](#[string,string) - key/Value map for custom properties of a layer. Similar to UserInfo is Sketch and PluginData in Figma.
 * Themes: [ThemeSelection[]](#ThemeSelection) - variable themes selections.
 * Binds: [Bind[]](#Bind) - binds of variables to target fields like: fontSize, cornerRadius, thickness, etc.
+* PhotoId: [string](#string) - identifier of a photo from the Lunacy gallery.
+* IllustrationId: [string](#string) - identifier of an illustraion from the Lunacy gallery.
+* IconId: [string](#string) - identifier of an icon from the Lunacy gallery.
+* AvatarId: [string](#string) - identifier of a Lunacy-generated avatar.
+* Data: [DataInfo](#DataInfo) - information about auto generated texts.
+* Upscaled: [bool](#bool) = `false` - if the image has been upscaled in Lunacy.
+* BackgroundRemove: [BackgroundRemovalState](#BackgroundRemovalState) = `None` - background removal procedure info.
 * FillsId: [GUID](#GUID) - color style id for fills.
 * BordersId: [GUID](#GUID) - color style id for borders.
 * EffectsId: [GUID](#GUID) - effect style id.
@@ -380,18 +396,6 @@ Base class for any layer on a canvas.
 * ImageFilters: [ImageFilters](#ImageFilters) - filters applied to an image (hue, saturartion, etc.), if any.
 * CornerRadius: [float[]](#float) = `float[4]` - sets the corner radius of the frame/instance/component/states/section.
 * SmoothCorners: [bool](#bool) = `false` - enables smooth rounded corners like in iOS interfaces.
-
-<details>
-<summary>Lunacy specific</summary>
-
-* PhotoId: [string](#string) - identifier of a photo from the Lunacy gallery.
-* IllustrationId: [string](#string) - identifier of an illustraion from the Lunacy gallery.
-* IconId: [string](#string) - identifier of an icon from the Lunacy gallery.
-* AvatarId: [string](#string) - identifier of a Lunacy-generated avatar.
-* Data: [DataInfo](#DataInfo) - information about auto generated texts.
-* Upscaled: [bool](#bool) = `false` - if the image has been upscaled in Lunacy.
-* BackgroundRemove: [BackgroundRemovalState](#BackgroundRemovalState) = `None` - background removal procedure info.
-</details>
 
 ### <a name="Frame"></a>Frame
 A frame is a special type of layers that serves as a container for other layers or layer groups. Frames are a must for auto-layout and prototypes.
@@ -1129,6 +1133,13 @@ Defines the settings of a blur or glass effect. Glass uses its own frost radius;
 * Enabled: [bool](#bool) = `true` - if the blur is enabled.
 * Type: [BlurType](#BlurType) = `Gaussian` - sets the blur type.
 
+### <a name="DataInfo"></a>DataInfo
+Information about auto generated texts.
+
+* Type: [DataType](#DataType) = `Unknown` - category of generated text (person, address, date, etc.).
+* Field: [DataFieldType](#DataFieldType) = `Unknown` - type of generated text (full name or first name, city or ZIP code, etc.).
+* Format: [string](#string) - format for Data Type. Used for Date/Time values.
+
 ### <a name="Document"></a>Document
 The document's .json structure.
 
@@ -1244,6 +1255,16 @@ Style (bold, italic, etc.) applied to a part of text or single word within a tex
 * BaselinePos: [BaselinePosition](#BaselinePosition) = `Normal` - text position against the baseline.
 * Binds: [Bind[]](#Bind) - binds of variables to target fields like: fontSize, fontWeight, etc.
 
+### <a name="Measurement"></a>Measurement
+A persistent distance measurement between two layers.
+
+* Start: [GUID](#GUID) - identifier of the layer at the start of the measurement.
+* End: [GUID](#GUID) - identifier of the layer at the end of the measurement.
+* StartSide: [SideType](#SideType) = `Left` - bound side used on the start layer.
+* EndSide: [SideType](#SideType) = `Left` - bound side used on the end layer.
+* StartPos: [float](#float) = `0` - normalized position along the start bound.
+* Text: [string](#string) - optional custom measurement label.
+
 ### <a name="Meta"></a>Meta
 Contains metadata about the document.
 
@@ -1334,19 +1355,14 @@ Document page properties.
 
 * Id: [GUID](#GUID) - unique page ID.
 * Name: [string](#string) - page name.
+* NameFixed: [bool](#bool) = `false` - whether the page name was explicitly set by the user.
 * Background: [Color](#Color) = `00000000` - canvas color.
 * ComponentPage: [bool](#bool) = `false` - if the page is used to store components.
 * Rulers: [Rulers](#Rulers) - rulers applied by the user.
+* Measurements: [Measurement[]](#Measurement) - persistent distance measurements created on the page.
 * Origin: [Point](#Point) = `[0,0]` - point where the user left off the page.
 * Zoom: [float](#float) = `1` - zoom scale last applied to the page.
 * Layers: [Layer[]](#Layer) - list of layers in the page.
-
-<details>
-<summary>Lunacy specific</summary>
-
-* NameFixed: [bool](#bool) = `false` - whether the page name was explicitly set by the user.
-* Measurements: [Measurement[]](#Measurement) - persistent distance measurements created on the page.
-</details>
 
 ### <a name="Pattern"></a>Pattern
 Defines the image fill options.
@@ -1501,6 +1517,14 @@ Defines the appearance of arrowheads.
 * `5` CircleFilled - filled circle arrowhead.
 * `6` Square - square arrowhead.
 * `7` SquareFilled - filled square arrowhead.
+
+### <a name="BackgroundRemovalState"></a>BackgroundRemovalState Enum
+Background removal procedure info.
+
+* `0` None
+* `1` InProgress
+* `2` Done
+* `3` Failed
 
 ### <a name="BaselinePosition"></a>BaselinePosition Enum
 Defines text position against the baseline.
@@ -1691,6 +1715,56 @@ Defines the types of points on Bézier curves.
 * `4` OnlyFrom - only From branch.
 * `5` OnlyTo - only To branch.
 
+### <a name="DataFieldType"></a>DataFieldType Enum
+Defines the type of generated text.
+
+* `0` Unknown
+* `1` FullName
+* `2` FirstName
+* `3` LastName
+* `4` Phone
+* `5` Email
+* `6` FullAddress
+* `7` State
+* `8` City
+* `9` ZipCode
+* `10` Theme
+* `11` Header
+* `12` Paragraph
+* `13` Company
+* `14` Department
+* `15` JobTitle
+* `16` Amount
+* `17` CreditCard
+* `18` Day
+* `19` DayOfWeek
+* `20` Year
+* `21` Month
+* `22` DateSlash
+* `23` DateDot
+* `24` DateFull
+* `25` Time12
+* `26` Time24
+* `27` Country
+* `28` Language
+* `29` Url
+* `30` UserName
+* `31` FileName
+
+### <a name="DataType"></a>DataType Enum
+Defines the category of generated text.
+
+* `0` Unknown
+* `1` Address
+* `2` Article
+* `3` Business
+* `4` Country
+* `5` Date
+* `6` Language
+* `7` Person
+* `8` Technology
+* `9` Time
+
 ### <a name="ExpressionFunction"></a>ExpressionFunction Enum
 
 * `0` Unknown - no expression function.
@@ -1878,6 +1952,14 @@ Defines the scale type for exported objects.
 * `1` Width
 * `2` Height
 
+### <a name="SideType"></a>SideType Enum
+Side of a layer bound used as a measurement endpoint.
+
+* `0` Left - left side.
+* `1` Right - right side.
+* `2` Top - top side.
+* `3` Bottom - bottom side.
+
 ### <a name="TextBehavior"></a>TextBehavior Enum
 Defines textbox behavior options.
 
@@ -1912,89 +1994,6 @@ Defines how a set of layers is aligned vertically.
 * `1` Center - layers are vertically centered.
 * `2` Bottom - layers are aligend to the bottom.
 * `3` Distribute - layers are vertically justified.
-
-### <a name="DataInfo"></a>DataInfo
-Information about auto generated texts. _//Lunacy Specific_
-
-* Type: [DataType](#DataType) = `Unknown` - category of generated text (person, address, date, etc.).
-* Field: [DataFieldType](#DataFieldType) = `Unknown` - type of generated text (full name or first name, city or ZIP code, etc.).
-* Format: [string](#string) - format for Data Type. Used for Date/Time values.
-
-### <a name="Measurement"></a>Measurement
-A persistent distance measurement between two layers. _//Lunacy Specific_
-
-* Start: [GUID](#GUID) - identifier of the layer at the start of the measurement.
-* End: [GUID](#GUID) - identifier of the layer at the end of the measurement.
-* StartSide: [SideType](#SideType) = `Left` - bound side used on the start layer.
-* EndSide: [SideType](#SideType) = `Left` - bound side used on the end layer.
-* StartPos: [float](#float) = `0` - normalized position along the start bound.
-* Text: [string](#string) - optional custom measurement label.
-
-### <a name="BackgroundRemovalState"></a>BackgroundRemovalState Enum
-Background removal procedure info. _//Lunacy Specific_
-
-* `0` None
-* `1` InProgress
-* `2` Done
-* `3` Failed
-
-### <a name="DataFieldType"></a>DataFieldType Enum
-Defines the type of generated text. _//Lunacy Specific_
-
-* `0` Unknown
-* `1` FullName
-* `2` FirstName
-* `3` LastName
-* `4` Phone
-* `5` Email
-* `6` FullAddress
-* `7` State
-* `8` City
-* `9` ZipCode
-* `10` Theme
-* `11` Header
-* `12` Paragraph
-* `13` Company
-* `14` Department
-* `15` JobTitle
-* `16` Amount
-* `17` CreditCard
-* `18` Day
-* `19` DayOfWeek
-* `20` Year
-* `21` Month
-* `22` DateSlash
-* `23` DateDot
-* `24` DateFull
-* `25` Time12
-* `26` Time24
-* `27` Country
-* `28` Language
-* `29` Url
-* `30` UserName
-* `31` FileName
-
-### <a name="DataType"></a>DataType Enum
-Defines the category of generated text. _//Lunacy Specific_
-
-* `0` Unknown
-* `1` Address
-* `2` Article
-* `3` Business
-* `4` Country
-* `5` Date
-* `6` Language
-* `7` Person
-* `8` Technology
-* `9` Time
-
-### <a name="SideType"></a>SideType Enum
-Side of a layer bound used as a measurement endpoint. _//Lunacy Specific_
-
-* `0` Left - left side.
-* `1` Right - right side.
-* `2` Top - top side.
-* `3` Bottom - bottom side.
 
 ### <a name="ColorOverride"></a>ColorOverride
 Defines color overrides for components. _//Sketch Compatibility_

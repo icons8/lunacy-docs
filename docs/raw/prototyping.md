@@ -84,6 +84,8 @@ The action determines what happens next in the prototype after a trigger.
 
 ### Destinations
 
+To send several buttons to the same screen, select them together and choose the target frame once in the **Prototyping** section of the right panel.
+
 The destinations dropdown (<embed type="image/svg+xml" alt="Icon 24" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/eADidnPOo0GeElwzqXhkFg.svg" />) lists all available frames in the document, including those on other pages. Keeping frame names clear and organized is a good practice, especially in large projects—it will save you time when selecting the right frame.
 
 <div class="callout callout--info">
@@ -96,6 +98,7 @@ Animations define how transitions between frames happen, adding fluidity to inte
 
 | **Animation type**  | **What it does**                                       | **Example use case**                                    | **Adjustable settings** |
 |--------------------|------------------------------------------------|------------------------------------------------|------------------|
+| **Smart Animate** | Animates changes between matching layers in two frames. | Duplicate a frame, move a card, and link the two frames to preview the movement. | Timing and easing |
 | **Instant**       | Changes the frame immediately, with no transition. | Best for quick jumps between screens without visual effects. | None |
 | **Dissolve**      | Fades the current frame into the next one.         | Smooth transitions for modals, pop-ups, or scene changes. | - Effects  <br> - Duration |
 | **Move In / Out** | Moves the new frame in or the old frame out from a specified direction. | Creating a slide-in menu or overlay effect. | - Effects  <br> - Direction  <br> - Duration |
@@ -108,6 +111,7 @@ You can preview how an animation will look and feel by hovering over the preview
 #### Animation effects
 
 You can choose between the following animation effects:  
+- **Spring** – adjust the spring response to control how the motion settles at its destination.
 - **Linear** – moves at a steady pace without acceleration.  
 - **Ease In** – starts slow and gradually speeds up.  
 - **Ease Out** – moves quickly at first, then slows down before stopping.  
@@ -129,38 +133,21 @@ These options determine how an element behaves when users scroll the prototype:
 
 ### Scrollable prototypes
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Scrollable prototypes work only with frames based on <a href="https://lunacy.docs.icons8.com/raw/layers.md#adding-frames" target="_blank">frame presets</a> (Full HD, iMac, iPhone, etc.).</p>
-    <p>If the list of preset frames does not include a frame of the required size, you can <a href="https://lunacy.docs.icons8.com/raw/layers.md#custom-presets" target="_blank">create a custom preset</a>.</p>
-</div>
+1. Size a frame to the visible area. Place content inside the frame so it extends beyond the bottom or side. Check the nesting in the Layer list.
+2. Select the frame and set its scroll overflow in **Prototyping** to **Vertical**, **Horizontal**, or **Both directions**.
+3. Preview the frame and scroll over the content. If nothing moves, check that the content exceeds the frame in the chosen direction and that **No Scrolling** is off.
 
-To **create a scrollable prototype**:
-
-1. Create a frame using a preset.
-2. Resize the frame vertically. Resized frames have the label **Resized** in the right panel:
-
-    <embed type="image/svg+xml" alt="Rezsized frame" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/GOdSpBpfskmcQGujzSMcPA.svg" /> 
-
-3. Fill the frame with content and link it with other frames.
-
-Preview the prototype as usual and scroll down to test out the interface.
+For a horizontal carousel inside a vertical feed, set horizontal overflow on the nested frame and vertical overflow on the parent. Use **Fixed** on a header that should stay in view.
 
 ## Previewing prototypes
 
 To **preview a prototype**, select the frame you want to start with and click the **Play** button (<embed type="image/svg+xml" alt="Play" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/HD-TYiNcVEy5Npo_ePOa8w.svg" width="20" />) at the top right corner of the interface.
 
-If you want to always preview your prototype from a certain frame:
+### Multiple flows
 
-1. Left-click over the frame.
-2. On the context menu, select **Set as Start Point**.
-3. Before running the prototype player, make sure that nothing is selected.
+Right-click a frame and choose **Set as Start Point**. Repeat on another frame on the same page to create a second flow. For example, start one flow at sign-in and another at checkout.
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Selected frames override start points.</p>
-</div>
-
-To exit the prototype player, click <embed type="image/svg+xml" alt="Play" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/HD-TYiNcVEy5Npo_ePOa8w.svg" width="20" /> again, or press `Esc`.
-
+Clear the selection and run the desired flow from the list in the right panel. To test a screen in isolation, select that frame and click **Play**. A selected frame takes precedence over a flow’s start point.
 
 ## Sharing prototype previews
 

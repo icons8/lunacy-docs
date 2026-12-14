@@ -12,22 +12,24 @@ Below is a brief description of all available tools, which we will then go over 
 | Tool | Description  | Keyboard shortcut  |
 | -------------------------------------------- | ------------------------- | -------------------------- |
 |  <embed type="image/svg+xml" alt="select_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/XJmTZpQ6GUKjSTnqKK67BA.svg" width="28" />     | **Select tool.** Use it to select, move, and resize <a href="https://lunacy.docs.icons8.com/raw/layers.md" target="_blank">layers</a> on the canvas. | `V` or press `Esc` when an element or another tool is selected.  |
-|    <embed type="image/svg+xml" alt="frame_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/L-UJeydBOkSl1XtJ_06Mfw.svg" width="28" />  | **Frame tool.** Used for creating <a href="https://lunacy.docs.icons8.com/raw/basics.md#frames" target="_blank">frames</a>. 
+|    <embed type="image/svg+xml" alt="frame_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/L-UJeydBOkSl1XtJ_06Mfw.svg" width="28" />  | **Frame tool.** Used for creating <a href="https://lunacy.docs.icons8.com/raw/layers.md#frames" target="_blank">frames</a>. | `F` or `A` |
 |   <embed type="image/svg+xml" alt="shape_tools" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/mZX7QztLGUC-R8_CAht2cQ.svg" width="240" />     | **Shape tools.** A set of common shapes you can add to the canvas. Each tool has a shortcut, either a single, double, or repeated press of a button.   | `R` — rectangle<br>`R`, `R` — rounded rectangle<br>`L` — line<br>`L`, `L` — arrow<br>`O` — oval<br>`O`, `O` — triangle <br>`O`, `O`, `O` — polygon<br>`O`, `O`, `O`, `O` — star |
-|   <embed type="image/svg+xml" alt="text_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/P69ZzGxWo0upt-S25nVP5g.svg" width="28" />     | **Text tool.** Add text layers to the document. Comes with an on-canvas <a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation-and-text-snippets" target="_blank">text generation</a> option.| `T`    |
+|   <embed type="image/svg+xml" alt="text_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/P69ZzGxWo0upt-S25nVP5g.svg" width="28" />     | **Text tool.** Add text layers to the document. Comes with an on-canvas <a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation" target="_blank">text generation</a> option.| `T`    |
 |     <embed type="image/svg+xml" alt="pen_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/ox33KNr9I0Sby8cSNl1BIg.svg" width="28" />    | **Pen tool.** Used for creating custom vectors or shapes.| `P`    |
 |   <embed type="image/svg+xml" alt="img_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Ow3QgJBiy0KHVu-4_JiYXQ.svg" width="28" />   | **Image tool.** Use it for importing images.      | `M`    |
-|   <embed type="image/svg+xml" alt="gui_tools" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/jVG8u-6oukqQkwog6PvoVg.svg" width="240" />      | **GUI tool.** A set of basic interface element components from <a href="https://lunacy.docs.icons8.com/raw/libraries.md#ui-kits" target="_blank">UI kits</a> (buttons, checkboxes, radio buttons, and so on) that you can quickly add to your designs.      | `B` — button<br>`D` — text input field<br>`F` — checkbox<br>`Y` — radio button<br>`J` — toggle<br>`W` — dropdown  |
-| <embed type="image/svg+xml" alt="icon_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/B0LK2cd1-USlSrOotEB22Q.svg" width="28" />     |  **Icon tool.** Keeps recently used icons at hand.  | `X`    |
+|   <embed type="image/svg+xml" alt="gui_tools" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/jVG8u-6oukqQkwog6PvoVg.svg" width="240" />      | **GUI tool.** A set of basic interface element components from the selected platform (buttons, checkboxes, radio buttons, and so on) that you can quickly add to your designs.      | `B` — button<br>`D` — text input field<br>`J` — toggle<br>`W` — dropdown  |
+| | **Connector tool.** Link layers with a line that follows them. | `X` |
+| | **Section tool.** Organize related layers on the canvas. | `Shift + S` |
+| <embed type="image/svg+xml" alt="icon_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/B0LK2cd1-USlSrOotEB22Q.svg" width="28" />     |  **Icon tool.** Keeps recently used icons at hand.  | `N`    |
 |  <embed type="image/svg+xml" alt="comment_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/P4EDGuPTdkSRCxwgY5ydxw.svg" width="28" />   | **Comment tool.** Activate it to leave <a href="https://lunacy.docs.icons8.com/raw/comments.md" target="_blank">comments</a> anywhere on the canvas (only available in <a href="https://lunacy.docs.icons8.com/raw/clouddocs.md" target="_blank">cloud documents</a>).| `C`    |
 |   <embed type="image/svg+xml" alt="scale_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/scm-lgqtykigv546NkSUrQ.svg" width="28" /> | **Scale tool.** Proportionally change the size of the elements on the canvas. | `K`    |
 | <embed type="image/svg+xml" alt="eyedropper_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/j1f4Pah3E0-4RKYAG490bw.svg" width="28" /> | **Eyedropper tool.** Use it to sample colors.| `I`    |
 |   <embed type="image/svg+xml" alt="hand_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/aeKlQKB3oUKrkJnxg0MmSg.svg" width="28" />     | **Hand tool.** Used for easily navigating the canvas.   | Hold down `Space` or the **middle mouse button**    |
-| <embed type="image/svg+xml" alt="hotspot_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/lW_uQvz74UigFsTCevtrUw.svg" width="28" />    | **Hotspot tool.** Add <a href="https://lunacy.docs.icons8.com/raw/prototyping.md#hotspots" target="_blank">hotspots</a> (interactive zones) to your designs when working with prototypes.    | `H`    |
+| <embed type="image/svg+xml" alt="hotspot_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/lW_uQvz74UigFsTCevtrUw.svg" width="28" />    | **Hotspot tool.** Add <a href="https://lunacy.docs.icons8.com/raw/tools.md#hotspot-tool" target="_blank">hotspots</a> (interactive zones) to your designs when working with prototypes.    | `H`    |
 |   <embed type="image/svg+xml" alt="slice_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/V28c8SJgbUCAuVoMTZDcPA.svg" width="28" />    | **Slice tool.** Specify a region, or <a href="https://lunacy.docs.icons8.com/raw/export.md#using-slices-for-export" target="_blank">slice</a>, of the canvas and <a href="https://lunacy.docs.icons8.com/raw/export.md" target="_blank">export</a> it. The slice can include parts of frames, several parts of different frames, and so on.  | `E`    |
 |  <embed type="image/svg+xml" alt="pencil_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/FahQcMve1EOAIZSZ_ayN_w.svg" width="28" />    | **Pencil tool.** Used for drawing freehand shapes.      | `P`, `P`       |
-|  <embed type="image/svg+xml" alt="avatar_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/rUxSy1TC9EWHGcnfCjjHdQ.svg" width="28" />    | **Avatar tool.** Add randomly generated avatars to your designs.     | `Q`    |
-| <embed type="image/svg+xml" alt="component_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/02TX6jrbmUemFRYnGU5Ubg.svg" width="28" />   | **Component tool.** Useful when you’re creating interface mockups: add placeholder components and then replace them with UI elements later.  | `S`    |
+|  <embed type="image/svg+xml" alt="avatar_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/rUxSy1TC9EWHGcnfCjjHdQ.svg" width="28" />    | **Avatar tool.** Add randomly generated avatars to your designs.     | `U`    |
+| <embed type="image/svg+xml" alt="component_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/02TX6jrbmUemFRYnGU5Ubg.svg" width="28" />   | **Component tool.** Useful when you’re creating interface mockups: add placeholder components and then replace them with UI elements later.  | `Y`    |
 | <embed type="image/svg+xml" alt="Copy Rotation" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/vYhxX1OdAUq6KS_Qf0etlQ.svg" width="28" />  | **Rotate copies tool.** Creates multiple rotated copies of any shape around a central point. Perfect for designing patterns, circular layouts, and symmetrical artwork.  | `Ctrl/⌘ + Shift + B`    |
 
 
@@ -47,7 +49,7 @@ The **Select tool** is active by default when no other tool is in use.
 
 With it, you can select any layer on the canvas (provided it’s not locked), then move and modify the element as you wish:
 
-- **Select** a layer by clicking it. A selection frame with handles will enclose the element and its name will be highlighted in the <a href="https://lunacy.docs.icons8.com/raw/interface.md#layer-list" target="_blank">Layer list</a>. Hold down `Shift` and click multiple elements to select all of them. If you need to select every element on the page, press `Shift + A`.
+- **Select** a layer by clicking it. A selection frame with handles will enclose the element and its name will be highlighted in the <a href="https://lunacy.docs.icons8.com/raw/basics.md#layer-list" target="_blank">Layer list</a>. Hold down `Shift` and click multiple elements to select all of them. If you need to select every element on the page, press `Shift + A`.
 - **Move** layers by dragging them on the canvas.
 - **Resize** and **rotate** layers using the handles at the coners of the selection frame. 
 
@@ -89,7 +91,7 @@ Instead of dragging, you can set the frame size using the **preset list** that a
 
 **See also:**
 <br> 
-<a href="https://lunacy.docs.icons8.com/raw/basics.md#frames" target="_blank">Frames</a>
+<a href="https://lunacy.docs.icons8.com/raw/layers.md#frames" target="_blank">Frames</a>
 
 ## Shape tools
 
@@ -121,7 +123,7 @@ Some more shape tips:
 
 **See also:**
 <br> 
-<a href="https://lunacy.docs.icons8.com/editing/" target="_blank">Editing shapes</a>
+<a href="https://lunacy.docs.icons8.com/raw/editing_shapes.md" target="_blank">Editing shapes</a>
 
 ## Text tool
 
@@ -130,7 +132,7 @@ To **add a text layer**, press `T` and click over the area of the canvas where y
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_text_type_and_generate.png" height="auto"><source src="/public/tools_text_type_and_generate.mp4" type="video/mp4"></video>
 
 **See also:**
-<br><a href="https://lunacy.docs.icons8.com/raw/text.md" target="_blank">Text</a><br><a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation-and-text-snippets" target="_blank">Text generation</a>
+<br><a href="https://lunacy.docs.icons8.com/raw/text.md" target="_blank">Text</a><br><a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation" target="_blank">Text generation</a>
 
 ## Pen tool
 
@@ -224,7 +226,7 @@ You can also **hide one of the handles of a disconnected point** by dragging the
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/editing/#vector-editing" target="_blank">Vector editing</a>
+<a href="https://lunacy.docs.icons8.com/raw/editing_shapes.md#vector-editing" target="_blank">Vector editing</a>
 
 ## Pencil tool
 
@@ -280,14 +282,24 @@ Of course, you can always **drag and drop images** from your files into Lunacy a
 <br>
 <a href="https://lunacy.docs.icons8.com/raw/images.md" target="_blank">Images</a>
 
+## Connector tool
+
+Press `X` and drag from one layer to another. Move either layer to check that the connector follows it. Select the connector to adjust the line and arrowheads. To make a clickable link in a prototype, use the [Hotspot tool](#hotspot-tool).
+
+<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/connectors_ph.png"><source src="/public/connectors.mp4" type="video/mp4"></video>
+
+## Section tool
+
+Press `Shift + S` and drag around related layers. Click the section label to select it, then rename it, change its fill, or move the [section](https://lunacy.docs.icons8.com/raw/layers.md#sections) and its contents together.
+
 ## GUI tool
+
+Choose the target platform in the platform selector before placing a control. The GUI tool uses components for that platform.
 
 The **GUI tool** features a set of basic UI elements that you can add to your designs as components:
 
 - Button (`B`)
 - Text input field (`D`)
-- Checkbox (`F`)
-- Radio button (`Y`)
 - Toggle (`J`)
 - Dropdown menu (`W`)
 
@@ -303,14 +315,14 @@ Use the **Component tool** to quickly create draft interface mockups. With it, y
 
 To **draw a placeholder component**:
 
-1. Press `S` or select the **Component tool** on the toolbar.
+1. Press `Y` or select the **Component tool** on the toolbar.
 2. Drag over the area where you want the placeholder component to be.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_component_placeholders.png" height="auto"><source src="/public/tools_component_placeholders.mp4" type="video/mp4"></video>
 
 Placeholder components appear as pink rectangles with a question mark. To place components into these placeholders, select them and <a href="https://lunacy.docs.icons8.com/raw/components.md" target="_blank">swap them</a> with components from the **Components tab** in the left panel or the **Component section** in the right panel.
 
-With the **Component tool** enabled, press `S` and `Shift + S` to switch back-and-forth between recently used components and quickly add them to the canvas.
+With the **Component tool** active, press `Shift + Y` to cycle through recently used components.
 
 **See also:**
 <br>
@@ -319,7 +331,7 @@ With the **Component tool** enabled, press `S` and `Shift + S` to switch back-an
 
 ## Icon tool
 
-The **Icon tool** simplifies your workflow by keeping recently used icons at hand. To activate it, press `X` or select it on the toolbar. The **Icons** content tab will open up on the left, displaying a variety of icons of different themes and styles:
+The **Icon tool** simplifies your workflow by keeping recently used icons at hand. To activate it, press `N` or select it on the toolbar. The **Icons** content tab will open up on the left, displaying a variety of icons of different themes and styles:
 
 <embed type="image/svg+xml" alt="icons_library" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/m6GPDhlcsEabGp_o39HUNQ.svg" width="844" /> 
 
@@ -327,7 +339,7 @@ Also, if you’ve already added icons to the document, the latest used one will 
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_icon_tool.png" height="auto"><source src="/public/tools_icon_tool.mp4" type="video/mp4"></video>
 
-Like with the **Component tool**, when the **Icon tool** is active, use `X` and `Shift + X` to switch through recently used icons.
+With the **Icon tool** active, press `Shift + X` to cycle through recently used icons.
 
 ## Comment tool
 
@@ -352,11 +364,11 @@ To **add a comment** to a document:
 
 ## Avatar tool
 
-Use the **Avatar tool** to generate user avatars, so you don’t have to look for stock photos online. Choose from **real-life models** or **AI-generated people**. Combine it with Lunacy’s <a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation-and-text-snippets" target="_blank">text generation</a> feature, and you’ll save a massive amount of time.
+Use the **Avatar tool** to generate user avatars, so you don’t have to look for stock photos online. Choose from **real-life models** or **AI-generated people**. Combine it with Lunacy’s <a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation" target="_blank">text generation</a> feature, and you’ll save a massive amount of time.
 
 To **add an avatar** to the canvas:
 
-1. Activate the **Avatar tool** by pressing `Q` or selecting it on the toolbar.
+1. Activate the **Avatar tool** by pressing `U` or selecting it on the toolbar.
 2. **Click** or **click and drag** on the canvas to place the avatar.
 3. Copy the avatars as many times as you need to get new photos. To change existing avatars:
     - With a single avatar selected, click the refresh button (<embed type="image/svg+xml" alt="Refresh/Normal" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Wrpud5KNLUe9hzSDiwGnew.svg" width="24" />) at the top-left corner of a selected avatar.
@@ -387,7 +399,7 @@ You can also **change the background in AI-generated avatars**:
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_generated_avatar_background.png" height="auto"><source src="/public/tools_generated_avatar_background.mp4" type="video/mp4"></video>
 
-Although avatars appear as circles when you add them to the canvas, they’re actually rounded rectangles, so you can <a href="https://lunacy.docs.icons8.com/raw/tips.md#adjusting-the-corner-radius-setting-for-rectangles" target="_blank">modify their corner radius</a> if you need.
+Although avatars appear as circles when you add them to the canvas, they’re actually rounded rectangles, so you can <a href="https://lunacy.docs.icons8.com/raw/editing_shapes.md#corner-radius" target="_blank">modify their corner radius</a> if you need.
 
 Moreover, you can **create avatars from any shape**. To do this, select a shape, then enable the **Avatar tool** and click **Generate avatar** in the **right panel**. This also works with generated photos.
 

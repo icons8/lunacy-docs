@@ -15,7 +15,7 @@ This chapter covers the basics of working with teams, collaboration and project 
 
 Teams are available for all registered users. You can create one team on the trial plan and <a href="https://lunacy.docs.icons8.com/raw/subscriptions.md#team-plans" target="_blank">switch over to the paid team plan</a> whenever you’re ready.
 
-### [Trial team plan vs. paid team plan](#trial-vs-paid-teams)
+### [Trial team plan vs. paid team plan](#trial-team-plan-vs-paid-team-plan)
 
 | | Trial team plan         | Professional team plan            |
 | ---------------------------- | ----------------------- | -------------------------- |
@@ -79,11 +79,9 @@ To **create a project**:
 
 <embed type="image/svg+xml" alt="creating-project" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/txs4F1_xYEKOBjSbCfVczA.svg" width="844" /> 
 
-You can now add documents to the project. Using the three prompts at the top of the project page, you can:
+Create a cloud document in the project or import a local design (`.free`, `.sketch`, or `.fig`).
 
-- Create new cloud documents.
-- Import existing `.sketch` files.
-- Import Figma files.
+To move a cloud document, right-click its tile and choose **Cut**. Open the target project, team, or personal space and choose **Paste**. Check who has access to the destination before moving a shared document.
 
 To **show/hide a project name** in the left panel, use the **Pin** (<embed type="image/svg+xml" alt="pin_button" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/KxHRtwNdm0i00mSBZ7PF9g.svg" width="20" />) button at the top right corner.
 

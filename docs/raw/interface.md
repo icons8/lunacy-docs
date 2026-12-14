@@ -11,18 +11,15 @@ These are the main elements of the interface:
 
 <embed type="image/svg+xml" alt="interface_overview" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/1jBfi42THUuARoHsnZnpLQ.svg" width="844" /> 
 
-* **Сontent tabs**. Use them to switch between:
+* **Content tabs**. Switch between Layers, Components, Styles, Variables, Icons, Photos, Illustrations, and Templates.
+* **Left panel**. Press `Alt + 1` through `Alt + 8` (`⌥ + 1` through `⌥ + 8` on macOS) to switch tabs. Press the active tab’s shortcut again to hide it.
 
-  * The Layer list
-  * Document assets (<a href="https://lunacy.docs.icons8.com/components" target="_blank">components</a>, layer and text <a href="https://lunacy.docs.icons8.com/raw/layerstyles.md" target="_blank">styles</a>)
-  * Built-in collections of icons, photos, illustrations
-* **Left panel**. Displays the contents of the selected tab. Toggle the display of the panel on and off by pressing the shortcut corresponding to each of the 7 tabs: `Alt + 1` / `⌥ + 1` ...  `Alt + 7` / `⌥ + 7`. You can also use `Shift + F1` or **View → Left Panel** in the menu bar.
 * **Toolbar**. Features all the primary design tools you'll need. Read more <a href="https://lunacy.docs.icons8.com/raw/tools.md" target="_blank">about each tool</a>. If you need more space or prefer to use shortcuts, you can hide the toolbar by clicking (**View → Toolbar**) in the menu bar.
 * **Canvas**. This is your working area. Read in detail about <a href="https://lunacy.docs.icons8.com/raw/basics.md#working-with-the-canvas" target="_blank">working with the canvas</a>.
-* **Right panel**. This panel lets you see and adjust the properties of the selected layer. The view of the right panel varies depends on the layer type. Here you can also choose frame presets, choose color palettes, read comments and export your designs. Read more about <a href="https://lunacy.docs.icons8.com/raw/basics.md#right-panel" target="_blank">working with the right panel</a>. 
+* **Right panel**. This panel lets you see and adjust the properties of the selected layer. Drag its edge to resize it. The controls depend on the layer type. Here you can also choose frame presets, choose color palettes, read comments while the Comment tool is active and export your designs. Read more about <a href="https://lunacy.docs.icons8.com/raw/basics.md#right-panel" target="_blank">working with the right panel</a>.
 * **Menu bar**. Displays the options and commands related to files, layers, editing, etc. It also features the <embed type="image/svg+xml" alt="home" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/U0XDSMpAf0a3pPx08RsYUA.svg" width="16" /> button, which opens up the [Home tab](#home-tab).
 * **Context toolbar**. The set of controls displayed on the context toolbar depends on the type of the currently selected layer. Hover the cursor over a tool icon to see a pop-up explaining what it does.
-* **Document tabs**. The tabs of currently open files are displayed on the right of the Home button. Click on the tabs to switch between documents or press `Ctrl + Tab` / `⌘ + Tab` and `Ctrl + Shift + Tab` / `⌘ + Shift + Tab`.
+* **Document tabs**. The tabs of currently open files are displayed on the right of the Home button. Click on the tabs to switch between documents or press `Ctrl + Tab` / `Ctrl + Tab` and `Ctrl + Shift + Tab` / `Ctrl + Shift + Tab`.
 * **Play button**. Starts the prototype previewer. Read more about <a href="https://lunacy.docs.icons8.com/prototyping" target="_blank">prototyping in Lunacy</a>.
 * **Zoom control**. Use it to adjust the zoom value. Read in more detail <a href="https://lunacy.docs.icons8.com/raw/basics.md#zooming-options" target="_blank">about zooming options</a>.
 * **Theme switch**. Use it to switch between the light and dark themes.
@@ -30,16 +27,17 @@ These are the main elements of the interface:
 
   | Button | Description | Windows and Linux Shortcut / Menu Option  |  MacOS Shortcut / Menu Option |
   |---|---|---|---|
-  | <embed type="image/svg+xml" alt="ruler_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/bkTBcjYY-kyIXxUN9M74Bg.svg" width="24" />  | The **Show/Hide rulers** button toggles <a href="https://lunacy.docs.icons8.com/raw/basics.md#rulers-and-guides" target="_blank">rulers</a> on and off. | `Ctrl + R`  | `⌘ + R` |
-  | <embed type="image/svg+xml" alt="square_grid" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/VeNN3bHygkW709kYJw0WBQ.svg" width="24" />  | The **Show grid** button enables the display of the <a href="https://lunacy.docs.icons8.com/raw/basics.md#square-grid" target="_blank">square grid</a>. | `Ctrl + '` | `⌘ + '` |
-  | <embed type="image/svg+xml" alt="layout" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/i0isEF3sxUyjktCmMDT4Jw.svg" width="24" />  | The **Layout grid** button controls the display of the <a href="https://lunacy.docs.icons8.com/raw/basics.md#layout-grid" target="_blank">layout grid</a> and is available only when there is a frame on the canvas. | `Ctrl + \`  | `⌘ + \` |
-  | <embed type="image/svg+xml" alt="prototyping" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/eutHauiFwUuQ4jRcv6LFVQ.svg" width="24" /> | The **Show prototyping** button controls the display of hotspots and <a href="https://lunacy.docs.icons8.com/raw/prototyping.md" target="_blank">prototyping</a> arrows. | **View → Prototyping**   |
-  | <embed type="image/svg+xml" alt="slices" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/5tkaoATGgUK2NjnzbPlsTg.svg" width="24" /> | With the <a href="https://lunacy.docs.icons8.com/raw/tools.md#slice-tool" target="_blank">Slice</a> tool, you can to select a specific area on your design and export it.| **View → Slices**  |
-  | <embed type="image/svg+xml" alt="zoom_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/X_2I4Sz63kOqcKi5fQ5Hmw.svg" width="24" />  | The **Pixels on Zoom** option shows pixels when the zoom value exceeds 100. | **View → Pixels on Zoom** |
-  | <embed type="image/svg+xml" alt="comment" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/LZSDhkDI6EWCctCje5pfpQ.svg" width="24" />  | Toggle the display of document comments in the [right panel](#the-right-panel) on and off. | `-` |
+  | <embed type="image/svg+xml" alt="ruler_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/bkTBcjYY-kyIXxUN9M74Bg.svg" width="24" />  | The **Show/Hide rulers** button toggles <a href="https://lunacy.docs.icons8.com/raw/basics.md#rulers-and-guides" target="_blank">rulers</a> on and off. | `Ctrl + R`  | `⌃ + R` |
+  | <embed type="image/svg+xml" alt="square_grid" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/VeNN3bHygkW709kYJw0WBQ.svg" width="24" />  | The **Show grid** button enables the display of the <a href="https://lunacy.docs.icons8.com/raw/basics.md#square-grid" target="_blank">square grid</a>. | — | — |
+  | <embed type="image/svg+xml" alt="layout" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/i0isEF3sxUyjktCmMDT4Jw.svg" width="24" />  | The **Layout grid** button controls the display of the <a href="https://lunacy.docs.icons8.com/raw/basics.md#layout-grid" target="_blank">layout grid</a> and is available only when there is a frame on the canvas. | `Shift + G` | `⌃ + G` |
+  | <embed type="image/svg+xml" alt="prototyping" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/eutHauiFwUuQ4jRcv6LFVQ.svg" width="24" /> | The **Show prototyping** button controls the display of hotspots and <a href="https://lunacy.docs.icons8.com/raw/prototyping.md" target="_blank">prototyping</a> arrows. | **View → Prototyping** | **View → Prototyping** |
+  | <embed type="image/svg+xml" alt="slices" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/5tkaoATGgUK2NjnzbPlsTg.svg" width="24" /> | With the <a href="https://lunacy.docs.icons8.com/raw/tools.md#slice-tool" target="_blank">Slice</a> tool, you can select a specific area on your design and export it.| **View → Slices** | **View → Slices** |
+  | <embed type="image/svg+xml" alt="zoom_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/X_2I4Sz63kOqcKi5fQ5Hmw.svg" width="24" />  | The **Pixels on Zoom** option shows pixels when the zoom value exceeds 100. | **View → Pixels on Zoom** | **View → Pixels on Zoom** |
 
 
 ### Adjusting Lunacy's interface
+
+Choose **Help → Language** to change the interface language. [Lunacy 16](https://lunacy.docs.icons8.com/raw/release-notes.md#version-16) adds 46 language options.
 
 If you need more space, you can adjust the size of the panels or hide the interface elements that you don't need through the **View** menu:
 
@@ -77,7 +75,7 @@ These are the **main sections** of the Home tab:
 
 
 1. **The Sidebar.** Access your account page, navigate through documents, and manage your team projects. At the bottom of the sidebar, you will find links to the onboarding tutorial, Lunacy documentation, and social media.
-2. **Action Bar.** Use it to create, open, and import documents. Switch between grid and list views, and sort documents as you like. Use the Search field to find documents.
+2. **Action Bar.** Use it to create, open, and import documents. Sort document tiles in ascending or descending order. Use the Search field to find documents.
 3. **Document Viewer.** This section of the Home tab displays previews of your documents and team projects.
 
 ### Working with documents
@@ -107,8 +105,7 @@ To **open a cloud document**, click on its thumbnail on the Home tab.
 
 To **open a cloud document shared with you**:
 1. Copy the link to the document.
-2. Press `Ctrl + V` / `⌘ + V` anywhere in the app.
-3. Click **File → Open URL From Clipboard**.
+2. Press `Ctrl + V` / `⌘ + V` in Lunacy or choose **File → Open URL From Clipboard**.
 
 To **open local documents**, use any of the following options:
 
@@ -116,7 +113,9 @@ To **open local documents**, use any of the following options:
 * Click the **Open** button on the action bar.
 * Click **File → Open** on the menu bar.
 
-Supported formats include `fig`, `sketch`, `svg`, `png`, `jpg`, `jpeg`, `bmp`, `webp`, `ico`, and `gif`.
+Open `.free` documents or `.sketch` files directly. To import a Figma design, save a local `.fig` copy in Figma and open that file in Lunacy. The older Figma API import is deprecated. After import, check variable fonts, component properties, and layout guides, then save a `.free` copy.
+
+You can also import PDF, Adobe Illustrator (`.ai`), SVG, PNG, JPG, JPEG, BMP, WebP, ICO, and GIF files.
 
 
 #### Browsing documents
@@ -129,7 +128,7 @@ In the sidebar, your documents are divided into three categories:
 
 
 <div class="callout callout--info">
-    <p><strong>Note:</strong> If you’re on the <a href="https://lunacy.docs.icons8.com/raw/subscriptions.md#personal-cloud-plan" target="_blank">free plan</a>, deleted documents are stored for 30 days, then they are deleted permanently.</p>
+    <p><strong>Note:</strong> If you’re on the <a href="https://lunacy.docs.icons8.com/raw/subscriptions.md#personal-cloud-plan" target="_blank">free plan</a>, deleted documents are stored for 30 days, after which you can no longer restore them.</p>
 </div>
 
 In any of these sections, you can right-click on a document preview to open the context menu:
@@ -142,7 +141,7 @@ To **search for documents** by keyword, use the search field in the action bar:
 <embed type="image/svg+xml" alt="search_home" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/bALioCg9eEaKUJr28zHwgg.svg" width="844" /> 
 
 
-Use the buttons on the right of the search bar to **sort documents** and **switch views**.
+Use the sort controls beside the search field to change the order of the tiles. Select a team or project before searching to limit results to that location.
 
 #### Managing teams and projects
 
@@ -202,7 +201,7 @@ Use it as a portfolio of your works:
 
 Icons8 graphics are free for personal and commercial use as long as you include an attribution link to us. 
 
-SVG files and high-resolution photos are unavailable on the free plan. To get these options and use our graphics without mandatory attribution, consider a paid graphics subscription. 
+The desktop catalog includes free SVG icons. A graphics subscription provides access to additional formats and higher resolutions and removes the attribution requirement.
 
 You can also upgrade to a **cloud** or **team** plan for more freedom with cloud documents, team creation, and document management. 
 

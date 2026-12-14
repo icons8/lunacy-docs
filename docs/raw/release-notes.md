@@ -10,9 +10,9 @@
 
 <a href="https://www.microsoft.com/store/apps/9pnlmkkpcljj?ocid=badge" target="_blank">Microsoft Store</a> \| [Windows Installer (x64)](https://lcdn.icons8.com/setup/LunacySetup_16.0.exe) \| <a href="https://apps.apple.com/app/id1582493835" target="_blank">App Store</a> \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_16.0.dmg) \| <a href="https://snapcraft.io/lunacy" target="_blank">Snapcraft</a> \| [Linux Installer (x64)](https://lcdn.icons8.com/setup/Lunacy_16.0.deb) \| [Linux Installer (ARM64)](https://lcdn.icons8.com/setup/lunacy_16.0_arm64.deb) \| [Flatpak](https://flathub.org/en/apps/com.icons8.Lunacy)
 
-- **Local Libraries**. Click the book icon in a local document to connect a .free file and reuse its components, styles, and variables offline.
+- **[Local Libraries](https://lunacy.docs.icons8.com/raw/sharedlibraries.md#local-libraries-in-lunacy-16)**. Click the book icon in a local document to connect a .free file and reuse its components, styles, and variables offline.
 - **[MCP](https://lunacy.docs.icons8.com/raw/mcp.md)**. Connect to Lunacy over Streamable HTTP. The server starts automatically when you open the app.
-- **Progressive Blur**. Vary blur strength across a layer. Move control points on the canvas and set a blur radius for each one.
+- **[Progressive Blur](https://lunacy.docs.icons8.com/raw/styling.md#blurs)**. Vary blur strength across a layer. Move control points on the canvas and set a blur radius for each one.
 - **Updated packages**. New versions of the libraries behind Lunacy’s interface, rendering, and text bring a range of small improvements.
 - **More precise alignment**. Layers now center and snap to guides at exact positions, even between pixels.
 - **Older .free files**. Fixed an issue that prevented some Lunacy 14.1 files with color variables from opening.
@@ -77,17 +77,17 @@
 
 [Windows Installer](https://lcdn.icons8.com/setup/LunacySetup_15.0.exe) \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_15.0.dmg) \| [Linux Installer](https://lcdn.icons8.com/setup/Lunacy_15.0.deb)
 
-- **Component properties**. Use them to customize your components.
-- **Variable themes**. Create as many themes as you need and switch between them.
-- **Variable collections**. Manage collections and choose a different theme for each collection on the same layer.
+- **[Component properties](https://lunacy.docs.icons8.com/raw/components.md#component-properties)**. Use them to customize your components.
+- **[Variable themes](https://lunacy.docs.icons8.com/raw/variables.md#collections-and-themes)**. Create as many themes as you need and switch between them.
+- **[Variable collections](https://lunacy.docs.icons8.com/raw/variables.md#collections-and-themes)**. Manage collections and choose a different theme for each collection on the same layer.
 - **10–100× faster auto layout**. Improved performance on large pages with 10,000–100,000 auto layout layers.
-- **New variable types**. Use number, boolean, and text variables in your designs.
-- **Variable fonts**. Adjust weight, width, and other axes, choose presets, and control optical sizing.
-- **Text variable bindings**. Bind text content to text or number variables and use variables to format individual text ranges.
-- **AI Chat**. Connect your own OpenAI-compatible provider, choose a model, and work on your designs directly in Lunacy.
+- **[New variable types](https://lunacy.docs.icons8.com/raw/variables.md)**. Use number, boolean, and text variables in your designs.
+- **[Variable fonts](https://lunacy.docs.icons8.com/raw/text.md#variable-fonts)**. Adjust weight, width, and other axes, choose presets, and control optical sizing.
+- **[Text variable bindings](https://lunacy.docs.icons8.com/raw/text.md#bind-text-to-variables)**. Bind text content to text or number variables and use variables to format individual text ranges.
+- **[AI Chat](https://lunacy.docs.icons8.com/raw/ai-chat.md)**. Connect your own OpenAI-compatible provider, choose a model, and work on your designs directly in Lunacy.
 - **MCP and AI Chat tools**. Manage documents and pages, edit components, styles, and variables, and reuse assets from connected libraries.
 - **Improved .fig import**. Import variable fonts, component properties, and layout guide bindings more accurately.
-- **Offline icons**. Search and browse the updated icon catalog in the desktop app and use PNG and free SVG assets offline.
+- **[Offline icons](https://lunacy.docs.icons8.com/raw/libraries.md#icons)**. Search and browse the updated icon catalog in the desktop app and use PNG and free SVG assets offline.
 - **More reliable components and libraries**. Nested swaps and local overrides survive component and shared style updates. Selected fills refresh when teammates edit a style.
 - **Smoother auto layout editing**. Resize Wrap layouts more reliably, preserve fixed child sizes when including borders, and restore layouts correctly with Undo.
 - **Better prototypes**. Keep transitions when cutting and pasting layers, scroll nested frames correctly, and apply public prototype settings without restarting.
@@ -102,13 +102,13 @@
 
 [Windows Installer](https://lcdn.icons8.com/setup/LunacySetup_14.1.exe) \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_14.1.dmg) \| [Linux Installer](https://lcdn.icons8.com/setup/Lunacy_14.1.deb)
 
-- **Templates tab**. Curated templates by Icons8 for social media covers, posts, and more.
+- **[Templates tab](https://lunacy.docs.icons8.com/raw/libraries.md#templates)**. Curated templates by Icons8 for social media covers, posts, and more.
 - **New effects**. Use Diamond gradient, Zoom Blur, and Motion Blur to enhance your designs.
-- **Export popup**. Open it with `Cmd/Ctrl+Shift+E` to review all export presets for selected objects and include only what you need.
+- **[Export popup](https://lunacy.docs.icons8.com/raw/export.md#review-a-batch-before-export)**. Open it with `Cmd/Ctrl+Shift+E` to review all export presets for selected objects and include only what you need.
 - **Improved snapping**. Added snapping to auto layout wrap, frame padding, and frame bounds, along with improved vector snapping.
 - **Prototyping improvement**.  You can now select multiple objects and assign the same target to all of them through the inspector.
 - **Faster asset panels**. Components, Styles, and Variables trees no longer lag, even with very large lists.
-- **Divide selection**. New operation to split shapes at intersections into pieces.
+- **[Divide selection](https://lunacy.docs.icons8.com/raw/editing_shapes.md#divide-selection)**. New operation to split shapes at intersections into pieces.
 - Improved rendering performance.
 - Over 100 bug fixes.
 
@@ -118,12 +118,12 @@
 
 [Windows Installer](https://lcdn.icons8.com/setup/LunacySetup_13.0.exe) \| [macOS Installer](https://lcdn.icons8.com/setup/Lunacy_13.0.dmg) \| [Linux Installer](https://lcdn.icons8.com/setup/Lunacy_13.0.deb)
 
-* **Scroll overflow**. Content that exceeds a frame’s bounds can now be scrolled on prototypes.
-* **Multiple prototype flows**. Create multiple prototype flows with different starting points on a page. Start a flow from the list in the right panel.
-* **Override inspector**. It now appears in the right panel when a component instance with overrides is selected. It helps manage overrides in complex documents such as design systems.
-* **Vertical trim**. Text layers can now trim extra vertical space, improving alignment and layout consistency.
+* **[Scroll overflow](https://lunacy.docs.icons8.com/raw/prototyping.md#scrollable-prototypes)**. Content that exceeds a frame’s bounds can now be scrolled on prototypes.
+* **[Multiple prototype flows](https://lunacy.docs.icons8.com/raw/prototyping.md#multiple-flows)**. Create multiple prototype flows with different starting points on a page. Start a flow from the list in the right panel.
+* **[Override inspector](https://lunacy.docs.icons8.com/raw/components.md#overrides)**. It now appears in the right panel when a component instance with overrides is selected. It helps manage overrides in complex documents such as design systems.
+* **[Vertical trim](https://lunacy.docs.icons8.com/raw/text.md#vertical-trim)**. Text layers can now trim extra vertical space, improving alignment and layout consistency.
 * **Export file prefixes now create folders**. Using slashes (/) in the prefix will generate corresponding folders during export.
-* **Platform selector**. You can choose the target platform, and the GUI tool will automatically provide matching components. This behavior will be extended to other tools over time.
+* **[Platform selector](https://lunacy.docs.icons8.com/raw/tools.md#gui-tool)**. You can choose the target platform, and the GUI tool will automatically provide matching components. This behavior will be extended to other tools over time.
 * **Stack layout support**. Lunacy now correctly reads and writes Sketch's stack layouts.
 
 

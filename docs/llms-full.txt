@@ -4,11 +4,7 @@ Source: https://lunacy.docs.icons8.com/raw/about.md
 Introduction to Lunacy
 
 
-Lunacy is a next-gen vector graphic design software for UI/UX and web design. 
-
-#### Faster than Figma, smarter than Sketch
-
-Created by designers for designers, Lunacy optimizes your workflow and minimizes distractions. No more wasting time googling suitable icons and photos, switching apps to remove backgrounds, or thinking of placeholder texts. Lunacy takes care of all that, and more.
+Lunacy is a vector design app for interfaces, graphics, and interactive prototypes. [Open Lunacy in your browser](https://lunacyapp.com) or [download the desktop app](https://icons8.com/lunacy) to work offline.
 
 #### Free
 
@@ -34,11 +30,13 @@ Lunacy includes **[icons](https://lunacy.docs.icons8.com/libraries/#icons)**, **
 
 You can use these graphics for free as long as you include a link to Icons8 in your final work. Or you can subscribe to <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">one of our paid plans</a> and forget about link attribution.
 
-Lunacy also has **built-in UI kits** to help you design interfaces faster and more efficiently.
+Start with a [template](https://lunacy.docs.icons8.com/libraries/#templates) or use the [GUI tool](https://lunacy.docs.icons8.com/tools/#gui-tool) to place platform-specific controls.
 
 #### AI-powered tools 
 
 Lunacy has a wide range of AI-powered tools that will save you valuable time during the design process:
+
+[AI Chat](https://lunacy.docs.icons8.com/ai-chat/) — connect an OpenAI-compatible provider, choose a model, and ask it to inspect or edit your document. For external clients, see [MCP](https://lunacy.docs.icons8.com/mcp/).
 
 **Background remover** — get rid of photo backgrounds in one click.
 
@@ -54,13 +52,13 @@ You can work both with cloud and local documents. Switch between the cloud and l
 
 **Local documents**:
 
-* Privacy — whatever you save to a local file stays local.
+* Local files stay on your device unless you share them or use a feature that sends data to an external service.
 * Your designs are always available, even on low-bandwidth connections or with no internet at all.
 
 **Cloud documents**:
 
 * Accessible from any device.
-* Up to 10 simultaneous editors.
+* Editor limits depend on your [personal or team plan](https://lunacy.docs.icons8.com/subscriptions/).
 * <a href="https://lunacy.docs.icons8.com/clouddocs/#observer-mode" target="_blank">Observer mode</a>, <a href="https://lunacy.docs.icons8.com/comments/" target="_blank">comments</a>, and other collaboration perks.
 
 **Private Cloud**
@@ -75,15 +73,7 @@ If you have experience with Sketch or Figma, you'll feel right at home in Lunacy
 
 The default file format in Lunacy is [.free](https://github.com/icons8/free).
 
-Lunacy works natively with `.sketch` files. You can open, edit, and save them back in the same format without extra steps. It handles everything from dusty kits from Sketchappsources to the latest versions.
-
-You can also keep working on your Figma designs. Lunacy opens `.fig` files just as easily.
-
-#### No limitations
-
-Thanks to native support for the Sketch format, you can use Lunacy with all the major handoff and version control tools like Avocode, Zeplin, Abstract, Simpli.
-
-If you need to, you can easily import `.sketch` files to Figma or XD.
+Open, edit, and save `.sketch` documents, including Sketch 2025 files with stack layouts. To bring in a Figma design, [open a local `.fig` copy](https://lunacy.docs.icons8.com/interface/#opening-documents). Save your work as `.free` to keep editing it in Lunacy.
 
 
 # AI Chat
@@ -95,7 +85,7 @@ Use an AI assistant inside Lunacy to inspect and edit your designs
 
 AI Chat is Lunacy's built-in conversation panel. In a build with the grouped automation update, it uses the same 11 domain tools as [MCP](https://lunacy.docs.icons8.com/mcp/): components, styles, variables, documents, pages, libraries, layers, images, history, session, and documentation. The model can inspect existing designs, propose changes, execute native operations, and read the results.
 
-The grouped catalog requires a matching build. Older releases can expose a smaller set of chat functions. The public references on this site describe the current development API, checked on November 5, 2026; do not assume every released build includes it.
+Lunacy 15 introduced support for your own OpenAI-compatible provider. Available tools depend on your build and model. Check the provider settings below before starting a task.
 
 Chat also has its own web-fetch, question, and todo tools, plus optional skills. Those helpers are separate from the 11 shared automation groups.
 
@@ -221,7 +211,7 @@ If you need more info, all the details about auto layouts are in this section.
 
 ### The basics
 
-The option to enable auto layout appears in the <a href="https://lunacy.docs.icons8.com/basics/#working_with_the_right-panel" target="_blank">right panel</a> whenever you select a frame:
+The option to enable auto layout appears in the <a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">right panel</a> whenever you select a frame:
 
 <embed type="image/svg+xml" alt="autolayout_inactive" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/YA58uerpykS3l4kmQ2iPmQ.svg" width="844" /> 
 
@@ -256,9 +246,9 @@ In Lunacy, you can apply auto layout to:
 
     Nothing unfixable by `Ctrl + Z`, but still an inconvenience.
 
-3. You can add auto layouts to any frame with any kind of content: the frame can include just layers or a mix of <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> and <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">frames</a>. All the elements will be affected by auto layout settings unless you exclude them (for example, using absolute position, which we will go over below).
+3. You can add auto layouts to any frame with any kind of content: the frame can include just layers or a mix of <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> and <a href="https://lunacy.docs.icons8.com/layers/#frames" target="_blank">frames</a>. All the elements will be affected by auto layout settings unless you exclude them (for example, using absolute position, which we will go over below).
 
-## [Creating an auto layout frame](#creating-auto-layout)
+## [Creating an auto layout frame](#creating-an-auto-layout-frame)
 
 To **add auto layout** to a frame:
 
@@ -307,6 +297,12 @@ Set a **vertical** or **horizontal orientation** for elements in an auto layout.
 To combine both these options, you’ll need to nest auto layout frames in a larger frame.
 
 
+#### Wrap and reorder
+
+Choose **Wrap** to move items onto a new row when they no longer fit. Try it on a row of tags. Set a width for the frame, adjust the gaps, then drag the edge inward to check where the tags wrap.
+
+Drag an item within the frame to change its position in the layout. Watch the insertion point before releasing it. Snapping helps align items to frame bounds, padding, and wrapped rows.
+
 #### Alignment controls
 
 Align your layers within the auto layout. Since alignment options will be determined by auto layout settings, this section of the right panel will be unavailable:
@@ -349,7 +345,7 @@ Control the way elements are distributed within the auto layout:
 
 #### Stacking behavior
 
-Determine how elements are stacked when spacing between them is negative. This is useful for designing elements that may overlap in a layout: avatar pictures, images, slides, cards, and so on. The default stacking option is **First on top**, meaning that the top layer in the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a> will be placed first in a stack. To reverse the order, set this option to **Last on top**:
+Determine how elements are stacked when spacing between them is negative. This is useful for designing elements that may overlap in a layout: avatar pictures, images, slides, cards, and so on. The default stacking option is **First on top**, meaning that the top layer in the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a> will be placed first in a stack. To reverse the order, set this option to **Last on top**:
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/autolayout_stacking.png" height="auto"><source src="/public/autolayout_stacking.mp4" type="video/mp4"></video>
 
@@ -387,7 +383,7 @@ Here, you can:
     Once a layer has an absolute position, you’ll be able to set constraint options for it. Read in detail about those [below](#constraint-options).
 
 
-## [Removing elements from an auto layout](#removing-elements-from-auto-layout)
+## [Removing elements from an auto layout](#removing-elements-from-an-auto-layout)
 
 To **remove an individual element from an auto layout** frame:
 
@@ -396,7 +392,7 @@ To **remove an individual element from an auto layout** frame:
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/autolayout_remove.png" height="auto"><source src="/public/autolayout_remove.mp4" type="video/mp4"></video>
 
-## [Changing elements in auto layouts](#changing-elements-in-auto-layout)
+## [Changing elements in auto layouts](#changing-elements-in-auto-layouts)
 
 This section goes over:
 
@@ -405,7 +401,7 @@ This section goes over:
 - Constraint options and how they influence the behavior of elements in an auto layout.
 - Adding and resetting component overrides in an auto layout.
 
-### [Resizing auto layout elements](#changing-auto-layout-elements)
+### [Resizing auto layout elements](#resizing-auto-layout-elements)
 
 Auto layout frames will adapt to changes in child element size based on your settings. 
 
@@ -509,7 +505,7 @@ Changing the original, or main, component (either its element properties or its 
 
 <embed type="image/svg+xml" alt="auto_layout_components_edit" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/fNthiKa0dUaYZjEjSuP_Hw.svg" width="844" /> 
 
-Read in detail about <a href="https://lunacy.docs.icons8.com/components/#components-and-auto-layouts" target="_blank">using auto layouts with components</a>.
+To expose editable labels or icons in an auto layout, use [component properties](https://lunacy.docs.icons8.com/components/#component-properties).
 
 
 
@@ -524,13 +520,13 @@ Learn more about Lunacy's features, interface capabilities, and useful tips and 
 
 #### Navigation
 
-If your design is taking up too much space on the canvas, use the mouse wheel to scroll vertically. To scroll horizontally, additionally hold down `Shift`.
+By default, use the mouse wheel to scroll vertically. To scroll horizontally, additionally hold down `Shift`.
 
 Another way to navigate the canvas is to hold down `Space` to activate the **Hand** tool and drag the canvas to wherever you need.
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/moving_around_canvas.png" height="auto"><source src="/public/moving_around_canvas.mp4" type="video/mp4"></video>
 
-You can always use the scroll bars on the right and bottom of the workspace, but it's not as convenient as the other options.
+Open the zoom control at the top right to enable **Pan with Right Click** or **Zoom with Scroll Wheel**. The first lets you drag with the right mouse button. The second makes the wheel zoom without holding `Ctrl` or `⌘`.
 
 
 #### Zooming in and out
@@ -581,7 +577,7 @@ Using the Layer list, you can:
 |  Hide layers                    |   To hide layers, layer groups, or individual items inside layer groups, select a layer and click the eye icon next to its name. You can also hide layers by using the `Ctrl + H` / `⌘ + H` shortcut or the corresponding option on the context menu.     |
 |    Lock layers            |     Lock layers, grouped layers, or individual layers within a group to protect them from accidental edits. To do this, select a layer in the Layer list and click the lock icon, press `Ctrl + L` / `⌘ + L`, or use the corresponding option on the context menu. To select locked layers and edit their properties in the right panel, right-click them on the canvas or select them in the Layer list. |
 
-Other basic operations with layers are available on the <a href="https://lunacy.docs.icons8.com/basics/#the-context-menu" target="_blank">context menu</a>.
+Other basic operations with layers are available on the <a href="https://lunacy.docs.icons8.com/basics/#context-menu" target="_blank">context menu</a>.
 
 #### Useful tips
 
@@ -607,7 +603,7 @@ The **Design** tab is the one you'll interact with the most when working on your
 |  <embed type="image/svg+xml" alt="layer_position_size" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/s3beB96toEGEkauAALbBGA.svg" width="500" />  |  **Layer size and position.** Change the size of your layers and their position on the canvas. Use the buttons next to the position controls to flip your images and toggle the lock button on and off to preserve aspect ratio when resizing.  Controls vary depending on the selected layer.   |
 | <embed type="image/svg+xml" alt="rotate_corner" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/EWKB-3JAmEWF1tsSA8CWHw.svg" width="500" />  | **Rotation and corner radius.** Rotate your layers and change their corner radius properties. |
 | <embed type="image/svg+xml" alt="component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kv1070nxoEG0xJn6p3EqCQ.svg" width="500" /> |   **Component options.** Use this section to manage <a href="https://lunacy.docs.icons8.com/components/">components</a>. Create new component states, switch between them, and detach instances from main components.  |
-|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits">UI kits</a>, create your own, and detach layers from applied styles. |
+|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/sharedlibraries/">shared libraries</a>, create your own, and detach layers from applied styles. |
 |  <embed type="image/svg+xml" alt="opacity_blend" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/jU4eHkw6H0aRu54WtjdtlQ.svg" width="500" />   |   **Opacity and blend mode settings.** Set the overall opacity of a layer and its blending mode.   |
 |  <embed type="image/svg+xml" alt="fills" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/fIXEmqXID02zbOWgEcQtOA.svg" width="500" />   |   **Fills.**  Change the color of your layer.  |
 |  <embed type="image/svg+xml" alt="borders" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/hCg84E6xQ02xJxqoFK17hg.svg" width="500" />   |   **Borders.**  Add borders to your layers. |
@@ -617,11 +613,11 @@ The **Design** tab is the one you'll interact with the most when working on your
 
 #### Export tab
 
-Click on the **Export** tab to open up export settings for your entire project or select individual/multiple layers to export just them.  Read in detail about <a href="https://lunacy.docs.icons8.com/export_new/#export-settings" target="_blank">export settings</a>. 
+Click on the **Export** tab to open up export settings for your entire project or select individual/multiple layers to export just them.  Read in detail about <a href="https://lunacy.docs.icons8.com/export/#export-settings" target="_blank">export settings</a>.
 
 Use the **Linked Design** option to include embed links to your designs directly into website code: when you update them in Lunacy, they'll be automatically updated on your website. Learn more about linked design <a href="https://lunacy.docs.icons8.com/linked_design/" target="_blank">in this section</a>.
 
-Also, on the **Export** tab, you can see the <a href="https://lunacy.docs.icons8.com/export/#code-preview-and-linked-design" target="_blank">displays the code corresponding</a> to selected layers.
+Also, on the **Export** tab, you can see the <a href="https://lunacy.docs.icons8.com/export/#code-preview" target="_blank">displays the code corresponding</a> to selected layers.
 
 #### Right panel properties with no selected layers
 
@@ -655,9 +651,11 @@ To **change values in the right panel** input fields:
 
 Rulers are enabled by default and use pixels as a measurement unit. They appear at the top and on the left side of the canvas. 
 
-To toggle rulers on and off, use the `Ctrl + R` / `⌘ + R` shortcut or select **View → Rulers** on the menu bar.
+To toggle rulers on and off, use the `Ctrl + R` / `⌃ + R` shortcut or select **View → Rulers** on the menu bar.
 
 #### [Guides](#guides)
+
+In Lunacy 16, centering and snapping to a guide can place a layer between pixels. If an aligned object has a fractional coordinate, rounding it can move it off the guide.
 
 To create a guide, click anywhere on a ruler and drag the guide onto the canvas. You can now position layers along the guide. Moving a layer close to it snaps the layer to the guide.
 
@@ -675,7 +673,7 @@ Lunacy has **square** and **layout grids**. If needed, you can display both of t
 
 #### [Square grid](#square-grid)
 
-If there are no frames on the canvas, Lunacy displays a square grid. Toggle it on and off by clicking the **Show/Hide grid** button on the right panel or pressing `Ctrl + '` / `⌘ + '`.
+If there are no frames on the canvas, Lunacy displays a square grid. Toggle it on and off by clicking the **Show/Hide grid** button on the right panel.
 
 If you have frames on the canvas, use the same button to toggle grids on and off:
 
@@ -688,7 +686,7 @@ To set the size of grid cells, enter the desired value in the **Grid size** fiel
 
 #### [Layout grid](#layout-grid)
 
-Layout grids are useful for positioning design elements within your [frame](#frames). If you have several frames on a page, you can toggle layout grids on and off for them just like with sqaure grids, using the corresponding button in the right panel.
+Use `Shift + G` / `⌃ + G` to toggle layout guides. Layout grids are useful for positioning design elements within your [frame](https://lunacy.docs.icons8.com/layers/#frames). If you have several frames on a page, you can toggle layout grids on and off for them just like with square grids, using the corresponding button in the right panel.
 
 Each frame can have its own layout grid settings:
 
@@ -818,7 +816,7 @@ Here is the same layer with the feature disabled (left) and enabled (right):
 
 You can also toggle this feature on and off in the menu bar by selecting **View → Pixels on Zoom**.
 
-## [Context menu](#the-context-menu)
+## [Context menu](#context-menu)
 
 The **context menu** appears when you right-click on a layer. The items on the menu vary depending on the layer you select. Almost all context menu options have shortcuts you can use to speed up your workflow.
 
@@ -862,6 +860,8 @@ To quickly find the required menu option, you can use the search field at the to
 
 
 ## Document pages
+
+To separate groups of pages, right-click a page and choose **Add Separator**, or create an empty page named `-`.
 
 There can be any number of **pages** in a document. 
 
@@ -919,19 +919,19 @@ In Lunacy, you can work with **local** and **cloud** documents. You can tell the
 
 **Local documents** live on your computer. You can access and edit them even when offline.
 
-**Cloud documents** are stored on Icons8 servers. They’re accessible and editable from any computer that has Lunacy installed and is connected to the internet.
+**Cloud documents** are stored on Icons8 servers. Sign in to the desktop app or [Lunacy on the web](https://lunacyapp.com) to work on them online.
 
 Other advantages of cloud documents include:
 
-- **Collaboration and file sharing.** [Collaborate](#sharing-cloud-documents) with other designers over the same project in real time or demonstrate your work to clients. Also, in [observer mode](#observer-mode), you can watch what other users are doing in real time.
+- **Collaboration and file sharing.** [Collaborate](#sharing-a-cloud-document) with other designers over the same project in real time or demonstrate your work to clients. Also, in [observer mode](#observer-mode), you can watch what other users are doing in real time.
 - **Version history.** Track the [different versions](#version-history) of your document. You can save versions manually or use the ones Lunacy saves automatically after every 100 actions. This isn’t available for local documents.
-- You can always [save them as local documents](#saving-cloud-as-local) if you need to.
+- You can always [save them as local documents](#saving-a-local-copy) if you need to.
 
 
 <div class="callout callout--info">
 <p><strong>Note:</strong> If your team is concerned about the security of their design assets, consider the <a href="https://lunacy.docs.icons8.com/private_cloud/" target="_blank">Private Cloud</a> option.</p></div>
 
-## [Creating a cloud document](#creating-cloud-documents)
+## [Creating a cloud document](#creating-a-cloud-document)
 
 To **create a new cloud document**:
 
@@ -941,14 +941,14 @@ To **create a new cloud document**:
 
 <embed type="image/svg+xml" alt="create-new-cloud-doc" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/VFrq8Z9GGUakaUWIP7vu-g.svg" width="844" /> 
 
-## [Opening a cloud document](#opening-cloud-documents)
+## [Opening a cloud document](#opening-a-cloud-document)
 
 To **open a cloud document**:
 
 1. Go to the **Home tab**.
 2. Find your document in the **Recent** or **My Cloud** sections and click it.
 
-## [Sharing a cloud document](#sharing-cloud-documents)
+## [Sharing a cloud document](#sharing-a-cloud-document)
 
 You can share cloud documents using both public and private links:
 
@@ -971,7 +971,7 @@ When invited users access your document, their avatars show up next to the **Sha
 
 Personal settings override the **Anyone with the link** setting.
 
-## [Joining a document shared with you](#joining-shared-documents)
+## [Joining a document shared with you](#joining-a-document-shared-with-you)
 
 Once you’re invited to the document, open it by copying its link and pressing `Ctrl + V` / `⌘ + V` anywhere in Lunacy. 
 
@@ -985,16 +985,16 @@ If you don't need it anymore, you can remove it from the **Recent** section or l
 
 You can also remove yourself from the document in the **Share** panel.
 
-## [Saving cloud documents as local .sketch files](#saving-cloud-as-local)
+## [Saving a local copy](#saving-a-local-copy)
 
 To **save a local version** of a cloud document:
 
 1. In the menu bar, select **File → Save as**.
-2. Choose the destination folder and click **Save**.
+2. Select `.free` for a Lunacy document or `.sketch` for Sketch. Choose the destination folder and click **Save**.
 
 <embed type="image/svg+xml" alt="save-cloud-docs-as-local" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/ifotwEoBBkG8xdA5RB9fsQ.svg" width="844" /> 
 
-## [Deleting a cloud document](#deleting-cloud-document)
+## [Deleting a cloud document](#deleting-a-cloud-document)
 
 To **delete a cloud document**:
 
@@ -1011,7 +1011,7 @@ Deleted documents migrate over to the **Deleted** section of the **Home tab**, w
 <embed type="image/svg+xml" alt="clouddoc_delete_permanently" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Ajz4y9jAhE-J8vLncNDzPg.svg" width="844" >
 
 <div class="callout callout--warning">
-    <p><strong>Note:</strong> On the free plan, deleted documents are stored for <b>30 days</b>. Older documents get archived and cannot be restored. If you need a longer storage period, consider our paid plan options.</p>
+    <p><strong>Note:</strong> On the free plan, deleted documents are stored for <b>30 days</b>. After 30 days, you can no longer restore them. If you need a longer storage period, consider our paid plan options.</p>
 </div>
 
 ## [Observer mode](#observer-mode)
@@ -1037,7 +1037,7 @@ You can also **save versions manually**:
 - In the menu bar, select **File → Save to version history**. 
 - Press `Ctrl + Alt + S` / `⌘ + ⌥ + S`.
 
-There several ways to **view a document’s version history**:
+There are several ways to **view a document’s version history**:
 
 - With the document open, select **File → Show version history** in the menu bar.
 - With the document open, right-click the **document tab** in the top bar, then select **Show version history** on the context menu.
@@ -1124,7 +1124,7 @@ To **comment with a sticker**:
     <p><strong>Note:</strong> Stickers that you use in replies to comments will only show up inside the chat.</p>
 </div>
 
-## [Viewing and managing comments](#viewing-and-resolving-comments)
+## [Viewing and managing comments](#viewing-and-managing-comments)
 
 By default, comments are always visible on the canvas.
 
@@ -1166,9 +1166,9 @@ The main advantage of using components is that you can edit multiple instances o
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_basics.png" height="auto"><source src="/public/component_basics.mp4" type="video/mp4"></video>
 
-<div class="callout callout--info"> <p><strong>Note:</strong> If a component has multiple states, any changes you make apply only to instances of the same state. Instances of other states will not be affected.</p> </div>
+<div class="callout callout--info"> <p><strong>Note:</strong> Editing one state updates instances of that state. Use Multi-Edit States to change several states together.</p> </div>
 
-## [Component basics](component-basics)
+## [Component basics](#component-basics)
 
 These are the basic terms related to components and their functions:
 
@@ -1176,23 +1176,15 @@ These are the basic terms related to components and their functions:
 
 * **Component instance**. You create a component **instance** any time you duplicate a main component. When you edit a main component, the changes apply to all of its instances at once.
 
-* **Override**. When you modify an instance, you create an **override**. The main component won't be affected, and if you edit it later, the changes won't apply to instances with overrides.
+* **Override**. A change to one instance. If you override a button’s label, changing the main component’s fill still updates the button. The label stays as you set it.
 
-* **Component page**. A dedicated document page used for storing main components. Lunacy adds it automatically.
-
-    <div class="callout callout--info">
-    <p><strong>Note:</strong> Starting from v.12, the Component page appears only in two cases:</p>
-        <ul>
-            <li>When you copy a component from another file to a local file</li>
-            <li>When you drop on the canvas an element from the GUI tool (button, checkbox, etc.)</li>
-        </ul>
-    </div>
+* **Components page**. You can create main components on any page. Lunacy creates a dedicated page when you copy a component into a local file from another document or place a GUI tool element on the canvas.
 
 * **Component state**. A component can have different variants (Default, Hovered, Pressed, etc.). These variants are called [component states](#component-states).
 
 * **Nested components**. You can nest several components in a more complex component. This gives you the most freedom and flexibility in editing your designs, and it’s an even more powerful feature when coupled with <a href="https://lunacy.docs.icons8.com/autolayout/#nested-auto-layouts" target="_blank">nested auto layouts</a>. 
 
-## [Creating components](creating-components)
+## [Creating components](#creating-components)
 
 To **create a component**:
 
@@ -1201,34 +1193,18 @@ To **create a component**:
 
 <embed type="image/svg+xml" alt="creating_component" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/hRtUIR33v0uSHlyfeTDbqA.svg" /> 
 
-<!--
-
-#### Layers vs. Frames
-
-When you create a component from a <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layer or layer group</a>, Lunacy automatically frames it and transfers it to a separate Components page where it’s stored as a main component. An instance of the newly created component remains on the canvas.
-
-If you create a component out of a <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">frame</a>, it will stay on the canvas as a main component, which you can then copy to create instances.
-
-The difference is shown here:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_frame_layer_difference.png" height="auto"><source src="/public/component_frame_layer_difference.mp4" type="video/mp4"></video>
-
-Find out more about [component pages](#components-page).
-
--->
-
 #### Components and instances in the Layer list
 
 <embed type="image/svg+xml" alt="Components_in_layer_list" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/-kkur9FADkmKjIa6O0cOBg.svg" /> 
 
 
-Main components are bold and colored pink in the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a>, and there’s a component symbol (<embed type="image/svg+xml" alt="main_component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/JApz_Mo2XE6YIoPMoYA3ow.svg" width="16" />) in front of their name.
+Main components are bold and colored pink in the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a>, and there’s a component symbol (<embed type="image/svg+xml" alt="main_component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/JApz_Mo2XE6YIoPMoYA3ow.svg" width="16" />) in front of their name.
 
 Сomponents with more than one [state](#component-states) come with a dashed border around the symbol.
 
 Component instance names aren’t bold but have the instance symbol (<embed type="image/svg+xml" alt="instance_icon" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/7zBFwNg0JEKWT8fAiIVn9A.svg" width="16" />) and the same pink color. When they’re selected, their properties and options appear in the **Component** section of the right panel.
 
-## [Reusing components](reusing-components)
+## [Reusing components](#reusing-components)
 
 All the components in your document appear in the **Components tab** in the left panel.
 
@@ -1252,51 +1228,18 @@ Right-click a component in the **Components tab** to bring up the context menu w
 <embed type="image/svg+xml" alt="components_conext_menu" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/eML-tlBOk0aTrB6E2O7xiA.svg" /> 
 
 
-<div class="callout callout--info"> <p><strong>Note:</strong> If you created any elements using the <a href="https://lunacy.docs.icons8.com/tools/#gui-tool" target="_blank">GUI tool</a>, they will also appear in the <b>Components tab</b> in the group named <b>Web</b>.</p> </div>
+Controls placed with the [GUI tool](https://lunacy.docs.icons8.com/tools/#gui-tool) also appear in **Components**.
 
 
-<!--
+## Component properties
 
-## [Managing components](managing-components)
+Use properties to make common changes available directly on an instance. For a button, you might expose the label, whether an icon is visible, and which icon to use.
 
-#### [Main component properties](#main-component-properties)
+1. Select the main component and click **+** (**Add Property**) beside **Properties** in the right panel. Choose a type, give the property a clear name, and set its default.
+2. Select the relevant layer inside the component and bind the matching field to the property. Use **Text** for the label, **Bool** for visibility, and **Instance Swap** for a nested icon instance.
+3. Place two instances of the button. Select one and change the exposed values in the right panel. The other instance keeps the defaults.
 
-When you select a main component, the **Component** section in the right panel displays these properties:
-
-<embed type="image/svg+xml" alt="component_main_properties" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/NcGkZHpkfUadWBBYQjj0QA.svg" width="844" /> 
-
-#### Component type
-
-Select one of the presets to organize your components by type. 
-
-<div class="callout callout--info"> <p><strong>Note:</strong> This setting currently has no visible effect. It’s reserved for future use in upcoming releases.</p> </div>
-
-#### Resizing behavior
-
-Choose whether to adjust the content of the component when it’s resized.
-
-#### Color picker, opacity, and visibility
-
-Set the component’s background color and show/hide it by pressing the <embed type="image/svg+xml" alt="eye_hide" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/Aa8CJl234kaxZXUTplkR4g.svg" width="24" /> / <embed type="image/svg+xml" alt="eye_show" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/y6Qj385WoUu0be9H0CO3lA.svg" width="20" /> icons.
-
-#### Include background in export
-
-Include/exclude the component’s background when exporting it.
-
-#### Include in instances
-
-Include/exclude the component’s background in its instances.
-
-#### [Components page](components-page)
-
-You can use **Components page** that Lunacy generates automatically to store all of your main components. Alternatively, you can turn any page into a **Components page**:
-
-1. Right-click the page in the **Page list**.
-2. Select **Set as Components Page**.
-
-<div class="callout callout--info"> <p><strong>Note:</strong> If you set one of your pages as a Components page, make sure its primary purpose is to store components. You’ll avoid confusion, and it will be easier to organize all of your design elements.</p> </div>
-
--->
+Use [states](#component-states) for coordinated variants such as a pressed button. Use [variables](https://lunacy.docs.icons8.com/variables/) when the same value should change across different components.
 
 ## [Component states](#component-states)
 
@@ -1311,6 +1254,8 @@ To **create a component state**:
 
 
 Lunacy automatically assigns names to states (Default, Hover, Pressed, etc.). 
+
+Use **Multi-Edit States** (`Q`) to edit matching elements across several states together.
 
 To **rename a state**:
 
@@ -1334,39 +1279,13 @@ To **switch through component states**:
 
 <div class="callout callout--info"> <p><strong>Note:</strong> Switching component states doesn’t affect overrides.</p> </div>
 
-<!--
-
-## Organizing components
-
-As your document grows along with the number of components in it, you'll probably want to organize them so you can quickly find the necessary component when you need it. 
-
-This is how component categories and subcategories appear in the **Components tab**:
-
-<embed type="image/svg+xml" alt="categories_components" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/TDamndg4PkCuDPWyD2wrEQ.svg" width="844" /> 
-
-They also appear in the **Component state** dropdown menu in the right panel.
-
-You can manually place your components in categories in the left panel (the **Group** option on the context menu) or use `/` in component names, like this: 
-
-`Category name / Subcategory name /Component name`. 
-
-Here's an example with just the category name and component name:
-
-<embed type="image/svg+xml" alt="button_components" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/VItNofN-PkGFXHrOt_lQIA.svg" width="844" /> 
-
-Still, the quickest way to categorize your components is to create [component states](#component-states).
-
--->
-
-
-
 ## [Editing components](#editing-components)
 
 You can **edit a component**:
 
 - Right on the canvas like any other design element. This is the most straightforward and convenient way to edit components.
 - In the **Component editor**.
-- On the **Components page**.
+- On the page containing the main component, using **Go to Component**.
 
 #### Making edits in the Component editor
 
@@ -1377,21 +1296,9 @@ You can **edit a component**:
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_editor_ph.png" height="auto"><source src="/public/copmonent_editor.mp4" type="video/mp4"></video>
 
-#### Making edits on the Components page
+#### Finding the main component
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Starting from v.12, the Component page appears only in two cases:</p>
-    <ul>
-      <li>When you copy a component from another file to a local file</li>
-      <li>When you drop on the canvas an element from the GUI tool (button, checkbox, etc.)</li>
-    </ul>
-</div>
-
-1. Right-click on an instance and select **Go to Component** in the **right panel** or manually switch to the **Components page**.
-2. Edit the required component.
-3. Once you’re done:
-    - If you used the **Go to Component** option, click the **Back to instance** button at the top left corner of the canvas.
-    - If you manually opened the Components page, simply switch back to the previous page to continue working with the document.
+Select an instance and choose **Go to Component** in the right panel. Edit the main component on its page, then click **Back to instance** to return.
 
 ## [Swapping components](#swapping-components)
 
@@ -1409,7 +1316,7 @@ next to it:
 1. In the right panel, open the Component list.
 2. Select the required component (and its state).
     
-The video below shows both these merthods.
+The video below shows both these methods.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_switching_ph.png" height="auto"><source src="/public/copmonent_switching.mp4" type="video/mp4"></video>
 
@@ -1417,7 +1324,7 @@ The video below shows both these merthods.
 
 #### Deleting components
 
-Delete components from the **Components tab** (using the [context menu](#components-tab-context-menu)) or the **Components page** (simply delete the component frame). 
+Right-click the main component in the **Components** tab and choose **Delete**, or delete its frame on the canvas.
 
 When you delete a component, all of its instances turn into frames.
 
@@ -1442,15 +1349,17 @@ When you select a component instance, the right panel shows an additional sectio
 
 
 - **Component list**. A dropdown menu displaying the name of the component. When open, it shows all other components available in the document. By choosing items in the list you can [swap components](#swapping-components).
-- **Component states**. Previews of all availalable [component states](#component-states). 
+- **Component states**. Previews of all available [component states](#component-states).
 - **Detach from component**. Use this button (or `Ctrl + Alt + D` / `⌘ + ⌥ + B`) to detach an instance from its component. Once detached, the instance will no longer reflect changes made to the original component.
 - **Go to Component**. This button will bring you to the instance's main component.
 - **Reset overrides**. Use this button to remove all [overrides](#overrides) and restore the instance to the component’s original appearance.
-- **Component type**. This setting currently has no visible effect.
+
+
+To detach an instance and its nested instances together, choose **Deep Detach Instances** from the context menu (`Ctrl + Alt + Shift + B` / `⌘ + ⌥ + Shift + B`). Detached layers stop receiving component updates.
 
 ## Overrides
 
-To reiterate, an override is any edit you make to a component instance. Let's go over them in detail.
+Select an instance with local changes to see the **Overrides** inspector in the right panel. Review the changed properties before resetting them. **Reset overrides** restores the main component’s values for the instance.
 
 Click `▾` next to the title of a component instance in the Layer list to expand its contents. You can modify all the layers inside it to apply the changes to **this component instance only**, creating an override:
 
@@ -1464,7 +1373,7 @@ Here’s a simple example of a card component made up of an image (an oval with 
 
 You can easily reset all of these overrides by pressing <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg"  width="16" > in the instance properties. 
 
-Here’s a full list of layers and properties you can create overrides for:
+Here are some examples of properties you can create overrides for:
 
 - Fills and images
 - Text content and properties
@@ -1472,121 +1381,6 @@ Here’s a full list of layers and properties you can create overrides for:
 - Auto layouts
 - Tints
 - Hotspots
-
-<!--
-
-#### Understanding overrides
-
-To understand how all of them work, we'll use more complex examples. Also, instead of making some overrides (like text and image edits) manually, we'll use some of Lunacy's handy time-saving features like <a href="https://lunacy.docs.icons8.com/text/#text-generation-and-text-snippets" target="_blank">text generation</a> and the <a href="https://lunacy.docs.icons8.com/tools/#avatar-tool" target="_blank">Avatar tool</a>.
-
-One of the examples we'll use is this profile card UI:
-
-<embed type="image/svg+xml" alt="component_card_ui_elements" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/6BMwQzFTN0iOtpjr70XqOw.svg" width="844"/> 
-
-All the components used in the layout are on the left, and their instances are nested in the profile card frame, which is a component itself.
-
-When using complex components such as this one, you can easily change the states of the nested components, manually edit them, or modify all instances by adjusting the component. 
-
-#### Fills and images
-
-The two images in the card are easily editable. The background behind the profile photo is a simple shape with an **Image** fill.
-
-To change it in an instance, you only need to click it, then select the **color icon** in the **Fill** section and choose an image:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_fill_image.png" height="auto"><source src="/public/component_fill_image.mp4" type="video/mp4"></video>
-
-You can do the same with the profile picture, provided it's a circle with an **Image** fill. To speed up the process, we recommend using Lunacy’s **Avatar tool** for placeholder profile pictures: simply press `Q` to place a randomly generated avatar picture directly onto the canvas. 
-
-Now, when you make a component instance, a new avatar is generated automatically:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_copying_cards.png" height="auto"><source src="/public/component_copying_cards.mp4" type="video/mp4"></video>
-
-
-#### Text content and properties
-
-You can easily change the text and/or its properties in the component instance text layers. 
-
-Use the **Text** section in the right panel to:
-
-- Change the **content** of the text layer.
-- Set new **fonts** and **text colors**.
-- Edit **typographic properties**.
-- Alter the text’s **advanced settings**.
-
-##### Using generated texts
-In the demo above, along with the avatar, nearly all of the texts changed to randomized placeholders as well. This is because most of the texts in the layout were generated by Lunacy’s text generation feature.
-
-An extensive list of text generation options appears whenever you add a layer using the text tool (`T`). It creates randomized texts for your layouts so you don’t have to do the work yourself. Find out more about <a href="https://lunacy.docs.icons8.com/tips/#text-generation" target="_blank">text generation</a>.
-
-So, when we were creating component instances in the demo above, new texts appeared automatically.  
-
-#### Layer and text styles
-
-In the component, we used text and color styles to design our layouts. This is a convenient feature for keeping your designs consistent and easily editable. 
-
-Simply switch styles, create new ones, or edit and delete existing styles in the **Style** section of the right panel:
-
-<embed type="image/svg+xml" alt="style_dropdown_menu" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/_1_XLrY8B0WTqyjneVrQaw.svg" width="844" /> 
-
-
-#### Auto layout overrides
-
-When you modify auto layout settings in instances, a **Reset overrides** button appears in the **Auto layout** section of the right panel:
-
-<embed type="image/svg+xml" alt="component_auto_layout_reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/nfoh4DzycUK4PGMjgu8Xrg.svg" width="844" /> 
-
-Use it to reset **only the auto layout overrides** in an instance:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_auto_layout_instance.png" height="auto"><source src="/public/component_auto_layout_instance.mp4" type="video/mp4"></video>
-
-Press the same button in the **Components** section to **reset all overrides** in the instance, **including** overrides made to the auto layout. Read in more detail about <a href="https://lunacy.docs.icons8.com/autolayout/#auto-layout-overrides" target="_blank">auto layout overrides</a>.
-
-#### Tint overrides
-
-A <a href="https://lunacy.docs.icons8.com/styling/#tints" target="_blank">tint</a> is a property you can add to a layer group or component instance. It’s useful for adding color to elements with semi-transparent parts or complex icons.
-
-Tint overrides are useful for designing tabs or panels with elements that can have different states expressed through different colors.
-
-<div class="callout callout--info"> <p><strong>Note:</strong> You'll need to add default tints before you can create tint overrides.</p> </div>
-
-The demo below shows three instances of the same component. We applied a tint override to one of them, then moved to the main component and modified the default tint. The change applied only to the instances without the override:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_tint_overrides.png" height="auto"><source src="/public/component_tint_overrides.mp4" type="video/mp4"></video>
-
-When you apply an override, the <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg"  width="16" > button appears in the **Tint** section of the right panel. Use it to remove only the tint override.
-
-#### Hotspot overrides
-
-If there’s a <a href="https://lunacy.docs.icons8.com/prototyping/#hotspots" target="_blank">hotspot</a> in your layout, you can override its target frame.
-
-#### None override
-
-You can **hide a nested component** using the **None override** option.
-
-To do this:
-
-1. Select a nested component.
-2. Open the component state menu in the **Component** section of the right panel. 
-3. Choose **No Component**.
-
-<embed type="image/svg+xml" alt="override_no_component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/1rNKrYADVkKFezruOa3PvA.svg" width="844" /> 
-
-Lunacy will override the component with the so-called **none component**. Later on, you can always override the none component with any other component.
-
-## [Components and auto layouts](#combining-auto-layouts-and-components)
-
-You’ve seen how using components makes the design process faster and much easier. Adding auto layouts to the mix speeds things up even more. 
-
-Creating components with auto layout, then nesting those in larger auto layout frames makes it easy to manage complex designs and quickly update them when needed. 
-
-If any spacing or padding distances seem off or you’re still in drafting mode, using components and auto layouts is the fastest way to test different versions of your designs.
-
-For example, there’s quite a few auto layouts in our profile card examples:
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/component_auto_layout_main.png" height="auto"><source src="/public/component_auto_layout_main.mp4" type="video/mp4"></video>
-
-
--->
 
 ## Component-related shortcuts and menu options 
 
@@ -1604,13 +1398,13 @@ To recap, here’s a list of context menu options and shortcuts you can use to w
 
 | Option     | Description    | Windows and Linux Shortcut / Menu Option | MacOS Shortcut / Menu Option  |
 | -- | -- | ----------------------------- | ----------------------- |
-| Create New Component State | Add a new state for the component.                  | `Ctrl + Alt + S`      | `⌘ + ⌥ + S`  |
+| Create New Component State | Add a new state for the component.                  | `Ctrl + Alt + P`      | `⌘ + ⌥ + P`  |
 | Go to Main Component     | Brings you to the main component of the selected instance. To return to the instance from the main component, click the **Back to instance** button that appears at the top-left corner of the canvas.   | `Ctrl + Alt + E`       | `⌘ + ⌥ + E`     |
-| Detach from Components     | When you detach an instance from its main component, it becomes a group. All further changes to the main component will no longer apply to the detached instance.  | `Ctrl + Alt + D`            | `⌘ + ⌥ + B`     |
-| Detach from Library      | This command only applies to components from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits" target="_blank">UI kits</a>. Detached components become native to the document and appear on the **Components tab** and the **Components page**. | `-`      | `-`|
+| Detach from Components     | When you detach an instance from its main component, it stops receiving changes from the main component.  | `Ctrl + Alt + D`            | `⌘ + ⌥ + B`     |
+| Detach from Library | Make a library component local to this document. | — | — |
 | Reset Instance Size        | Restore the original size of any component instance.     | `Ctrl + Alt + R`  | `⌘ + ⌥ + R`        |
 | Reset Overrides  | Use this command to undo all overrides and revert the instance to the style of its main component. You can also use the Reset overrides button in the **Component** section of the right panel.   | `-`   | `-`  |
-| Send to Component page     | This command only applies to main components and becomes available when a component isn't on the dedicated **Components page**.    | `-`   | `-`         |
+| Send to Components Page | Move a main component to the dedicated page. | `Ctrl + Alt + M` | `⌘ + ⌥ + M` |
 
 
 
@@ -1762,10 +1556,10 @@ Use **Boolean operations** to combine shapes into more complex forms:
 1. Select two or more overlapping shapes.
 2. On the **context toolbar**, select the Boolean operation you need.
 
-- **Union.** Creates a shape from the sum of the areas of the selected shapes (`Ctrl + Shift + U` / `Ctrl + Shift + U`).
-- **Subtract.** The opposite of Union. Removes the overlapping area(s) from the shape layer at the bottom of the selection (`Ctrl + Shift + P` / `Ctrl + Shift + P`).
-- **Intersect.** The resulting shape only includes the area where all selected shapes overlap (`Ctrl + Shift + I` / `Ctrl + Shift + I`).
-- **Difference.** The opposite of Intersect. Creates a shape from the areas where the selected shapes do not overlap (`Ctrl + Shift + X` / `Ctrl + Shift + X`).
+- **Union.** Creates a shape from the sum of the areas of the selected shapes (`Ctrl + Shift + U` / `⌘ + Shift + U`).
+- **Subtract.** The opposite of Union. Removes the overlapping area(s) from the shape layer at the bottom of the selection (`Ctrl + Shift + P` / `⌘ + Shift + P`).
+- **Intersect.** The resulting shape only includes the area where all selected shapes overlap (`Ctrl + Shift + I` / `⌘ + Shift + I`).
+- **Difference.** The opposite of Intersect. Creates a shape from the areas where the selected shapes do not overlap (`Ctrl + Shift + X` / `⌘ + Shift + X`).
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/editing_shapes_boolean.png" height="auto"><source src="/public/editing_shapes_boolean.mp4" type="video/mp4"></video>
 
@@ -1781,6 +1575,10 @@ You can select individual shapes within the group through the Layer list or on t
      <p><strong>Tip:</strong> There is no button or shortcut to disassemble a Boolean group, but you can drag shapes out of the group in the Layer list. Read the full list of useful Lunacy tips and tricks.</p>
 </div>
 
+## Divide selection
+
+Select overlapping shapes and choose **Divide Selection** or press `Ctrl + Shift + D` / `⌘ + Shift + D`. Lunacy splits the shapes at their intersections. For example, divide two overlapping circles to get two outer pieces and a lens in the middle. Select the middle piece to recolor or remove it.
+
 ## Flatten selection
 
 The **Flatten selection** operation is another method of creating complex forms by combining two or more primitive shapes. It’s similar to the Boolean Union operation, the difference being that the result of flattening is a single layer that cannot be disconnected.
@@ -1792,6 +1590,8 @@ The **Flatten selection** option appears on the **context toolbar** and is also 
 <embed type="image/svg+xml" alt="flatten" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/2kTVePjMxUW4h91CwQ6mww.svg" width="844" /> 
 
 ## Masks
+
+Choose **Vector** to clip to the mask’s shape, **Alpha** to use opacity, or **Luminance** to use brightness. For example, a black-to-white gradient in a luminance mask gradually reveals the masked content.
 
 Use **masks** to display parts of layers and hide the rest.
 
@@ -1862,9 +1662,9 @@ Export your designs from Lunacy using the **Export** tab in the **right panel**:
 You can export nearly any element from Lunacy, including:
 
 - Individual or multiple <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> and layer groups (separately or as a single image)
-- <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">Frames</a> (with and without the frame background)
+- <a href="https://lunacy.docs.icons8.com/layers/#frames" target="_blank">Frames</a> (with and without the frame background)
 - Content within <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">slices</a>
-- <a href="https://lunacy.docs.icons8.com/interface/#document-pages" target="_blank">Document pages</a>
+- <a href="https://lunacy.docs.icons8.com/basics/#document-pages" target="_blank">Document pages</a>
 - Entire documents
 
 With a single export operation, you can get multiple files of different formats and sizes. 
@@ -1892,6 +1692,10 @@ You can save exported files **to your computer** and also [upload your layers](#
 2.  If there is **at least one frame** in your document, when you use the **Export Document** option, Lunacy will ignore all **layers located outside of frames**, as well as **main components**.
 3. The **maximum height and width** of resulting raster files is **16,000 pixels**.
 
+## Review a batch before export
+
+Select the layers or frames to export and press `Ctrl + Shift + E` on Windows or Linux, or `⌘ + Shift + E` on macOS. The export popup lists the presets for the selection. Include the outputs you need and start the export. For example, you can export just the SVG versions of a set of icons without deleting their PNG presets.
+
 ## Export settings
 
 Open the **Export** tab to export a layer or the entire document: 
@@ -1913,7 +1717,7 @@ By default, Lunacy exports layers at their original size (**1x**). You can chang
 
 #### Prefix/Suffix
 
-Defines the suffix or prefix of the export's file name. For any export size larger than 1x, Lunacy generates a default a default `@<size>` suffix, but you can enter your own in the input field (use only letters and numbers).
+Enter a prefix or suffix to distinguish exported files. A suffix such as `@2x` goes after the layer name. Use `/` in a prefix to create folders. For example, the prefix `icons/navigation/` exports a layer named `back` in SVG format as `icons/navigation/back.svg`.
 
 #### Format
 
@@ -2084,6 +1888,10 @@ To **delete all cloud uploads**, click <embed type="image/svg+xml" alt="delete_b
 
 <div class="callout callout--info"> <p><strong>Note:</strong> We do not read or analyze the files that you upload to cloud. The guaranteed storage period of uploaded files is <bold>60 days</bold>. After that, they can be deleted from our servers without prior notice. Deleted files cannot be restored.</p> </div>
 
+## Custom properties
+
+Select an imported layer and open **Export** to inspect custom data stored by plugins. Use context menu search for **Add Custom Property** or **Clear Custom Properties**. **Deep Clear Custom Properties** also clears nested layers. Save a copy first if another tool needs this data.
+
 ## Code preview
 
 The **Export** tab already displays the basic properties of your selection at the top, as well as its **Linked Design** code. 
@@ -2127,7 +1935,7 @@ You can also:
 
 ### Is Lunacy really free?
 
-Yes. Lunacy is absolutely free: there’s no hidden charges, ads, or locked features. 
+Yes. You can design for personal or commercial projects for free.
 
 Our built-in <a href="https://icons8.com/" target="_blank">graphics</a> (icons, photos, and illustrations) are also free for use in personal and commercial projects, as long you include a link to Icons8. You can purchase a <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">paid subscription</a> to use them without link attribution and get access to higher resolution icons and pictures.
 
@@ -2135,9 +1943,7 @@ We also have <a href="https://lunacy.docs.icons8.com/subscriptions/#personal-clo
 
 ### Do I need an internet connection to use Lunacy?
 
-Not always. You can work on local `.sketch` documents on your computer without an internet connection.
-
-However, you’ll need to be online to access your cloud documents or work with the content in our built-in <a href="https://lunacy.docs.icons8.com/libraries/" target="_blank">Libraries</a>.
+The desktop app works offline with local `.free` and `.sketch` files. You can also use [offline icons](https://lunacy.docs.icons8.com/libraries/#icons) and, in Lunacy 16, [local libraries](https://lunacy.docs.icons8.com/sharedlibraries/#local-libraries-in-lunacy-16). Cloud collaboration, web access, and remote AI providers require a connection.
 
 ### Can I downgrade Lunacy to a previous version?
 
@@ -2148,17 +1954,11 @@ Yes. To do this:
 
 ### How can I be sure that I won’t lose my work if Lunacy crashes?
 
-Lunacy has a mechanism that auto-saves all of your actions, both for local and cloud documents. If Lunacy suddenly crashes, it will re-open the document right where you stopped. 
+Reopen Lunacy after a crash to check for recovered documents. Save recovered work under a new name. For a cloud document, you can also open [version history](https://lunacy.docs.icons8.com/clouddocs/#version-history).
 
 ### Why does my antivirus flag Lunacy as suspicious?
 
-There are no viruses or spyware in Lunacy. In some rare cases, false positives might occur.
-
-If you installed Lunacy from the Microsoft Store, keep in mind that apps can’t appear in the Store until they’re thoroughly checked for malicious code.
-
-If you downloaded Lunacy from our website and want to make sure everything’s OK, you can upload and scan the installer at <a href="https://www.virustotal.com/gui/home/upload" target="_blank">VirusTotal</a>. It is a free, reliable online antivirus service.
-
-After that, make an exception for the Lunacy installer and/or the app in your antivirus so that it runs smoothly.
+Check that the installer came from the [official download page](https://icons8.com/lunacy) or your platform’s store. If a warning persists, leave protection enabled and send the detection name, app version, and download source to [support](https://lunacy.docs.icons8.com/contact/).
 
 ### How do I report a bug?
 
@@ -2167,63 +1967,19 @@ Contact us via our feedback form:
 1. Select **Help** → **Report a Problem** in the menu bar. 
 2. Describe the problem in detail so we can reproduce it and determine the cause.
 
-**Memory dump files** contain useful information about bugs and malfunctions such as crashing and freezing events. Here's how you can <a href="https://lunacy.docs.icons8.com/troubleshooting/" target="_blank">find them on your OS</a>. Attaching them to your report helps our team determine and fix the issue much faster.
+For a crash or freeze, see [Troubleshooting](https://lunacy.docs.icons8.com/troubleshooting/) for log and dump locations. Share only files you’re authorized to send. If the issue affects one document, try to reproduce it in a copy with confidential content removed.
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> If a problem appears only in one specific document, please attach it to the report. Your content is safe: we will delete the file from our system after investigation.</p>
-</div>
+### How can I install Lunacy Beta on Flatpak?
 
-
-### Are you planning to go open source?
-
-**Short answer:** Not at the moment.
-
-**Long answer:** We realize this would speed up the development process, however, it would also slow us down in some ways, too. Sometimes, a small team can advance faster than a large community. We may reconsider in the future.
-
-
-### How can I install Lunacy Beta on Flatpack
-
-You can install Lunacy either as a stable release or as a beta version via Flatpak. The beta version lets you try new features earlier, but only one version (stable or beta) can be installed at a time.
-
-Both versions share the same application ID: `com.icons8.Lunacy`.
-
-#### Installing Lunacy Beta (from scratch)
-
-1. Add the Flathub Beta repository (if not already added):
-
-    ```bash
-    flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
-    ```
-2. Install Lunacy Beta:
-
-    ```bash
-    flatpak install flathub-beta com.icons8.Lunacy
-    ```
-#### Switching from Stable to Beta
-
-1. Uninstall the stable version:
-
-    ```bash
-    flatpak uninstall com.icons8.Lunacy
-    ```
-2. Add the Flathub Beta repository (if not already added):
-
-    ```bash
-    flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
-    ```
-3. Install the beta version:
-
-    ```bash
-    flatpak install flathub-beta com.icons8.Lunacy
-    ```    
-    
-#### Running Lunacy
-
-To run Lunacy (both stable and beta), use the same command:
+Add the Flathub Beta remote, install the beta branch, and launch it explicitly. Stable and beta share an application ID, so specifying the branch lets you choose which one to run.
 
 ```bash
-flatpak run com.icons8.Lunacy
+flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
+flatpak install flathub-beta com.icons8.Lunacy//beta
+flatpak run --branch=beta com.icons8.Lunacy
 ```
+
+If you also have the stable branch installed, launch it with `flatpak run --branch=stable com.icons8.Lunacy`.
 
 ## Questions about features
 
@@ -2231,9 +1987,7 @@ Questions about existing or upcoming Lunacy features.
 
 ### Where can I get plugins?
 
-We removed support for external plugins in <a href="https://lunacy.docs.icons8.com/release-notes/#version-8" target="_blank">version 8.0</a>. That was a trade-off we had to make to release Mac and Linux versions. 
-
-We’re going to restore the feature in an upcoming release.
+See the [example plugins](https://github.com/icons8/lunacy-plugins) and [installation instructions](https://lunacy.docs.icons8.com/plugins/#install-a-plugin). Install plugins only from sources you trust. They run with your operating system permissions.
 
 ### Can I enhance Lunacy’s performance by adjusting video card settings?
 
@@ -2245,11 +1999,11 @@ These steps will work for the majority of Windows 10/11 computers:
 2. Click **Browse** and find the `Lunacy.exe` file (default path: `C:\Program Files\Lunacy\Lunacy.exe`).
 3. Click **Options** and set the **Graphics preference** to **High performance**.
 
-![nvidia_settings](public/nvidia_faq_2@2x.png) 
+![nvidia_settings](/public/nvidia_faq_2@2x.png)
 
 If you are running an older Windows version, you can try to do the same using your video card control panel. Here are the required settings for an NVidia card:
 
-![nvidia_settings](public/nvidia_faq_1@2x.png) 
+![nvidia_settings](/public/nvidia_faq_1@2x.png)
 
 
 <div class="callout callout--info">
@@ -2257,10 +2011,7 @@ If you are running an older Windows version, you can try to do the same using yo
 </div>
 
 ### Can I change the radius of a specific corner in a shape?
-One of our most popular questions😉 Check out the demos <a href="https://lunacy.docs.icons8.com/editing/#vector-editing" target="_blank">here</a>, <a href="https://lunacy.docs.icons8.com/editing/#adjusting-the-corner-radius-setting-for-rectangles" target="_blank">here</a>, and <a href="https://community.icons8.com/uploads/default/original/1X/718c05c97ebb1fdbd09cd4e9579178e65f2e8afc.mp4" target="_blank">here</a>.
-
-### Where is the suggestions panel?
-We decided to revamp the suggestions panel. We’ll add the new version to an upcoming release.
+Yes. See [Corner radius](https://lunacy.docs.icons8.com/editing_shapes/#corner-radius) for on-canvas controls and individual corner settings.
 
 ## Questions about possible issues
 
@@ -2271,11 +2022,10 @@ If you run into a problem with Lunacy, chances are, you’ll be able to fix it b
 There may be several reasons for this. Make sure that:
 
 - Your operating system is up-to-date. 
-- The OS you are using is compatible with Lunacy. The app is intended to run on Windows 10 and 11, Mac OS, and Linux. You can try to run it on Windows 7 and 8, but we don’t guarantee Lunacy operating smoothly on these versions.
+- Your system meets the [desktop requirements](https://lunacy.docs.icons8.com/sysreq/).
 - You are not using an <a href="https://support.microsoft.com/en-us/windows/stop-receiving-insider-builds-for-windows-10-be2c37cf-ae6e-c654-a6df-b3ebbcdc3404" target="_blank">insider build</a>.
 - The latest stable version of your video card driver is installed.
-- Your user account has enough rights to run applications. Try to run Lunacy as an administrator.
-- Lunacy isn’t being blocked by your antivirus. Disable virus protection and try to launch Lunacy.
+- Your account can run the app. On a managed computer, ask your administrator to check application restrictions.
 
 ### Lunacy is slow. How do I speed it up?
 
@@ -2292,7 +2042,7 @@ These are the most common reasons for Lunacy running slow:
     
 - **Too much heavy content on one page.**
 
-    *Workaround:* Split up your project into several <a href="https://lunacy.docs.icons8.com/interface/#document-pages" target="_blank">document pages</a>. This isn’t only useful for optimization, but for organizing distinct parts of your designs as well.
+    *Workaround:* Split up your project into several <a href="https://lunacy.docs.icons8.com/basics/#document-pages" target="_blank">document pages</a>. This isn’t only useful for optimization, but for organizing distinct parts of your designs as well.
     
 - **Large amount of text converted to outlines.**
 
@@ -2300,70 +2050,21 @@ These are the most common reasons for Lunacy running slow:
 
 ### Why is the content in Lunacy Libraries not loading?
 
-It might just be a problem with your internet connection. First, check it to make sure it's stable.
+Check whether you can browse [offline icons](https://lunacy.docs.icons8.com/libraries/#icons) in the desktop app. For online assets, check your connection. If the problem persists, report the asset type, search term, operating system, and Lunacy version through **Help → Report a Problem**.
 
-If it is, contact us via our feedback form and we’ll quickly fix the issue with the Libraries (**Help** → **Report a Problem**).
+### How can I recover a damaged or unsaved document?
 
-### A document I was working on is broken and/or won't open. How do I fix it?
+Keep the original file and work on a copy. Try the latest stable version first. [Lunacy 16](https://lunacy.docs.icons8.com/release-notes/#version-16) fixes an issue opening some Lunacy 14.1 `.free` files with color variables.
 
-To fix this:
+**Cloud documents.** Right-click the document on the Home tab, choose **Show Version History**, and open an earlier version. Save a local `.free` copy and check it before uploading it back to the cloud.
 
-1. Make sure you have the <a href="https://lunacy.docs.icons8.com/release-notes/" target="_blank">latest version of the app</a> installed.
-2. Select **Help** → **Open App Data Folder** in the menu bar. This will open up a folder with Lunacy files.
-3. Open the **Documents** folder. It contains subfolders with all of the documents you previously worked on. For convenience, you can sort them by the **Date modified** column.
-4. Try to remember the date when you last modified the document, then drag and drop the subfolders with that modification date onto the canvas. Lunacy will restore the document.
+**Local or unsaved documents.** Choose **Help → Open App Data Folder**, open **Documents**, and sort the subfolders by modification date. Copy the likely folders to a separate location. Try dragging a copy into Lunacy. If it opens, use **File → Save As** to save the recovered document under a new name.
 
-
-If it’s a **local** document, its temp file `.lunTempFileSave` may not have been saved as a proper document. To restore it:
-1. Follow the steps above to find it in the **Documents** folder. 
-2. Change its extension to `.sketch` and <a href="https://lunacy.docs.icons8.com/interface/#opening-documents" target="_blank">open it</a> in Lunacy.
-
-If it’s a **cloud** document, you can also open up its <a href="https://lunacy.docs.icons8.com/clouddocs/#version-history" target="_blank">version history</a> and restore one of the saved versions:
-
-1. On the **Home Tab**, right-click the document’s preview to open up the context menu.
-2. Click **Show Version History**.
-3. Click <embed type="image/svg+xml" alt="version_history_open" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/Hgz3YLF-okWyUSUU5QNtIA.svg" width="16" /> to open the previous versions of the document.
-4. Choose the required version and click **FIle → Save** in the menu bar to save it as a local `.sketch` file on your device.
-5. <a href="https://lunacy.docs.icons8.com/interface/#importing-local-sketch-files-to-cloud" target="_blank">Import it</a> back into Lunacy Cloud.
-
-If the problem persists, contact our support team (**Help** → **Report a Problem**) and attach an archive with the **Documents** folder to the report. If Lunacy crashed when you tried opening the document, attach an archive of the **Logs** folder as well.
-
-### I lost a local temp file that was never saved as a `.sketch` document. Where is it?
-
-1. Select **Help** → **Open App Data Folder** in the menu bar.
-2. Open the **Documents** folder and sort the folders there by the **Date modified** column.
-3. Drag and drop the top folders in the list into Lunacy. One of these is your unsaved temp file.
-
-### Why is there a ‘No connection’ message in the left panel instead of icons?
-
-An issue in **version 8.7.2** that we fixed in our latest beta build. Install it using one of these links:
-
-* <a href="https://lcdn.icons8.com/setup/beta/LunacySetup_x86.exe">Windows 32bit</a>
-* <a href="https://lcdn.icons8.com/setup/beta/LunacySetup.exe">Windows 64bit</a>
-* <a href="https://lcdn.icons8.com/setup/beta/Lunacy.pkg">MacOS .pkg</a>
-* <a href="https://lcdn.icons8.com/setup/beta/Lunacy.dmg">MacOS .dmg</a>
-* <a href="https://lcdn.icons8.com/setup/beta/Lunacy.deb">Linux deb64beta</a>
-* <a href="https://lcdn.icons8.com/setup/beta/Lunacy.ARM.deb">Linux debARMbeta</a>
-
-Later on, if you decide not to update to further beta versions, select **Help** → **About**, then clear the **Check for Beta Updates** checkbox.
+If recovery fails, contact [support](https://lunacy.docs.icons8.com/contact/). Review any files you share for confidential content and include only material relevant to this document.
 
 ### Why are layers and images on the canvas stretching and flickering when I scroll and zoom?
 
-This is a known issue that usually occurs on Windows 10 computers with Intel CPUs and specific video card models (for example, the GeForce RTX 20 Series).
-
-To fix this:
-
-1. Install the latest stable version of your **video card drivers** from the manufacturer’s website.
-2. Install the latest update of the **Intel chipset driver** from the manufacturer’s website.
-3. Make sure that your operating system is up-to-date.
-
-If that doesn’t help:
-
-1. Open the **Task Manager** and select the Services tab.
-2. Stop the `Nahimic` service (an audio service).
-3. Restart Lunacy.
-
-If this works, report the problem to the manufacturers of your video card and motherboard. If not, contact our support team (**Help** → **Report a Problem**).
+Check for updates to your operating system and graphics driver. If the problem persists, report your GPU model, driver version, and whether it happens in a new document. Include a short recording if you can reproduce the issue without exposing sensitive work.
 
 ### Advanced troubleshooting
 
@@ -2416,7 +2117,7 @@ To use **images from the Lunacy Photos library**:
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/images_photo_library.png" height="auto"><source src="/public/images_photo_library.mp4" type="video/mp4"></video>
 
 <div class="callout callout--info">
-    <p><strong>Tip:</strong> Use low-res photos, PNG icons, and illustrations for free as long as you include a link to <a href="www.icons8.com" target="_blank">icons8.com</a> in your final work.<br><br>To access <b>high-res photos and editable SVGs</b> without mandatory attribution use our graphics without mandatory attribution, consider our <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">graphics subscription</a>. By subscribing, you'll be supporting our artists and contributing to Lunacy's further development.</p>
+    <p><strong>Tip:</strong> Use low-res photos, PNG icons, and illustrations for free as long as you include a link to <a href="https://icons8.com/" target="_blank">icons8.com</a> in your final work.<br><br>To access <b>high-res photos and editable SVGs</b> without mandatory attribution use our graphics without mandatory attribution, consider our <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">graphics subscription</a>. By subscribing, you'll be supporting our artists and contributing to Lunacy's further development.</p>
 </div>
 
 #### Importing images from the browser
@@ -2534,21 +2235,8 @@ Change the hue, saturation, contrast, and other properties of your images.
 
 To do this:
 
-1. Select one or several image layers.
-2. Click `+` next to **Image filters** in the right panel.
-3. Drag the sliders to adjust the image.
-
-
-<embed type="image/svg+xml" alt="image_filters1" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/g1bNFusqNUyU5XqLxLHBzA.svg" /> 
-
-
-
-<!--
-
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/images_adjustments.png" height="auto"><source src="/public/images_adjustments.mp4" type="video/mp4"></video>
-
--->
+1. Select the layer and click its image swatch in **Fill** to open the color picker.
+2. Open the image filters and adjust the sliders. If the layer has several fills, check that you’re editing the right one.
 
 These adjustments are all reversible. You can discard all changes and restore the original image by clicking the Reset values (<embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg"  width="20" >) button next to the section header.
 
@@ -2567,18 +2255,15 @@ These are the main elements of the interface:
 
 <embed type="image/svg+xml" alt="interface_overview" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/1jBfi42THUuARoHsnZnpLQ.svg" width="844" /> 
 
-* **Сontent tabs**. Use them to switch between:
+* **Content tabs**. Switch between Layers, Components, Styles, Variables, Icons, Photos, Illustrations, and Templates.
+* **Left panel**. Press `Alt + 1` through `Alt + 8` (`⌥ + 1` through `⌥ + 8` on macOS) to switch tabs. Press the active tab’s shortcut again to hide it.
 
-  * The Layer list
-  * Document assets (<a href="https://lunacy.docs.icons8.com/components" target="_blank">components</a>, layer and text <a href="https://lunacy.docs.icons8.com/layerstyles/" target="_blank">styles</a>)
-  * Built-in collections of icons, photos, illustrations
-* **Left panel**. Displays the contents of the selected tab. Toggle the display of the panel on and off by pressing the shortcut corresponding to each of the 7 tabs: `Alt + 1` / `⌥ + 1` ...  `Alt + 7` / `⌥ + 7`. You can also use `Shift + F1` or **View → Left Panel** in the menu bar.
 * **Toolbar**. Features all the primary design tools you'll need. Read more <a href="https://lunacy.docs.icons8.com/tools/" target="_blank">about each tool</a>. If you need more space or prefer to use shortcuts, you can hide the toolbar by clicking (**View → Toolbar**) in the menu bar.
 * **Canvas**. This is your working area. Read in detail about <a href="https://lunacy.docs.icons8.com/basics/#working-with-the-canvas" target="_blank">working with the canvas</a>.
-* **Right panel**. This panel lets you see and adjust the properties of the selected layer. The view of the right panel varies depends on the layer type. Here you can also choose frame presets, choose color palettes, read comments and export your designs. Read more about <a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">working with the right panel</a>. 
+* **Right panel**. This panel lets you see and adjust the properties of the selected layer. Drag its edge to resize it. The controls depend on the layer type. Here you can also choose frame presets, choose color palettes, read comments while the Comment tool is active and export your designs. Read more about <a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">working with the right panel</a>.
 * **Menu bar**. Displays the options and commands related to files, layers, editing, etc. It also features the <embed type="image/svg+xml" alt="home" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/U0XDSMpAf0a3pPx08RsYUA.svg" width="16" /> button, which opens up the [Home tab](#home-tab).
 * **Context toolbar**. The set of controls displayed on the context toolbar depends on the type of the currently selected layer. Hover the cursor over a tool icon to see a pop-up explaining what it does.
-* **Document tabs**. The tabs of currently open files are displayed on the right of the Home button. Click on the tabs to switch between documents or press `Ctrl + Tab` / `⌘ + Tab` and `Ctrl + Shift + Tab` / `⌘ + Shift + Tab`.
+* **Document tabs**. The tabs of currently open files are displayed on the right of the Home button. Click on the tabs to switch between documents or press `Ctrl + Tab` / `Ctrl + Tab` and `Ctrl + Shift + Tab` / `Ctrl + Shift + Tab`.
 * **Play button**. Starts the prototype previewer. Read more about <a href="https://lunacy.docs.icons8.com/prototyping" target="_blank">prototyping in Lunacy</a>.
 * **Zoom control**. Use it to adjust the zoom value. Read in more detail <a href="https://lunacy.docs.icons8.com/basics/#zooming-options" target="_blank">about zooming options</a>.
 * **Theme switch**. Use it to switch between the light and dark themes.
@@ -2586,16 +2271,17 @@ These are the main elements of the interface:
 
   | Button | Description | Windows and Linux Shortcut / Menu Option  |  MacOS Shortcut / Menu Option |
   |---|---|---|---|
-  | <embed type="image/svg+xml" alt="ruler_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/bkTBcjYY-kyIXxUN9M74Bg.svg" width="24" />  | The **Show/Hide rulers** button toggles <a href="https://lunacy.docs.icons8.com/basics/#rulers-and-guides" target="_blank">rulers</a> on and off. | `Ctrl + R`  | `⌘ + R` |
-  | <embed type="image/svg+xml" alt="square_grid" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/VeNN3bHygkW709kYJw0WBQ.svg" width="24" />  | The **Show grid** button enables the display of the <a href="https://lunacy.docs.icons8.com/basics/#square-grid" target="_blank">square grid</a>. | `Ctrl + '` | `⌘ + '` |
-  | <embed type="image/svg+xml" alt="layout" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/i0isEF3sxUyjktCmMDT4Jw.svg" width="24" />  | The **Layout grid** button controls the display of the <a href="https://lunacy.docs.icons8.com/basics/#layout-grid" target="_blank">layout grid</a> and is available only when there is a frame on the canvas. | `Ctrl + \`  | `⌘ + \` |
-  | <embed type="image/svg+xml" alt="prototyping" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/eutHauiFwUuQ4jRcv6LFVQ.svg" width="24" /> | The **Show prototyping** button controls the display of hotspots and <a href="https://lunacy.docs.icons8.com/prototyping/" target="_blank">prototyping</a> arrows. | **View → Prototyping**   |
-  | <embed type="image/svg+xml" alt="slices" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/5tkaoATGgUK2NjnzbPlsTg.svg" width="24" /> | With the <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">Slice</a> tool, you can to select a specific area on your design and export it.| **View → Slices**  |
-  | <embed type="image/svg+xml" alt="zoom_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/X_2I4Sz63kOqcKi5fQ5Hmw.svg" width="24" />  | The **Pixels on Zoom** option shows pixels when the zoom value exceeds 100. | **View → Pixels on Zoom** |
-  | <embed type="image/svg+xml" alt="comment" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/LZSDhkDI6EWCctCje5pfpQ.svg" width="24" />  | Toggle the display of document comments in the [right panel](#the-right-panel) on and off. | `-` |
+  | <embed type="image/svg+xml" alt="ruler_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/bkTBcjYY-kyIXxUN9M74Bg.svg" width="24" />  | The **Show/Hide rulers** button toggles <a href="https://lunacy.docs.icons8.com/basics/#rulers-and-guides" target="_blank">rulers</a> on and off. | `Ctrl + R`  | `⌃ + R` |
+  | <embed type="image/svg+xml" alt="square_grid" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/VeNN3bHygkW709kYJw0WBQ.svg" width="24" />  | The **Show grid** button enables the display of the <a href="https://lunacy.docs.icons8.com/basics/#square-grid" target="_blank">square grid</a>. | — | — |
+  | <embed type="image/svg+xml" alt="layout" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/i0isEF3sxUyjktCmMDT4Jw.svg" width="24" />  | The **Layout grid** button controls the display of the <a href="https://lunacy.docs.icons8.com/basics/#layout-grid" target="_blank">layout grid</a> and is available only when there is a frame on the canvas. | `Shift + G` | `⌃ + G` |
+  | <embed type="image/svg+xml" alt="prototyping" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/eutHauiFwUuQ4jRcv6LFVQ.svg" width="24" /> | The **Show prototyping** button controls the display of hotspots and <a href="https://lunacy.docs.icons8.com/prototyping/" target="_blank">prototyping</a> arrows. | **View → Prototyping** | **View → Prototyping** |
+  | <embed type="image/svg+xml" alt="slices" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/5tkaoATGgUK2NjnzbPlsTg.svg" width="24" /> | With the <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">Slice</a> tool, you can select a specific area on your design and export it.| **View → Slices** | **View → Slices** |
+  | <embed type="image/svg+xml" alt="zoom_options" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/X_2I4Sz63kOqcKi5fQ5Hmw.svg" width="24" />  | The **Pixels on Zoom** option shows pixels when the zoom value exceeds 100. | **View → Pixels on Zoom** | **View → Pixels on Zoom** |
 
 
 ### Adjusting Lunacy's interface
+
+Choose **Help → Language** to change the interface language. [Lunacy 16](https://lunacy.docs.icons8.com/release-notes/#version-16) adds 46 language options.
 
 If you need more space, you can adjust the size of the panels or hide the interface elements that you don't need through the **View** menu:
 
@@ -2633,7 +2319,7 @@ These are the **main sections** of the Home tab:
 
 
 1. **The Sidebar.** Access your account page, navigate through documents, and manage your team projects. At the bottom of the sidebar, you will find links to the onboarding tutorial, Lunacy documentation, and social media.
-2. **Action Bar.** Use it to create, open, and import documents. Switch between grid and list views, and sort documents as you like. Use the Search field to find documents.
+2. **Action Bar.** Use it to create, open, and import documents. Sort document tiles in ascending or descending order. Use the Search field to find documents.
 3. **Document Viewer.** This section of the Home tab displays previews of your documents and team projects.
 
 ### Working with documents
@@ -2663,8 +2349,7 @@ To **open a cloud document**, click on its thumbnail on the Home tab.
 
 To **open a cloud document shared with you**:
 1. Copy the link to the document.
-2. Press `Ctrl + V` / `⌘ + V` anywhere in the app.
-3. Click **File → Open URL From Clipboard**.
+2. Press `Ctrl + V` / `⌘ + V` in Lunacy or choose **File → Open URL From Clipboard**.
 
 To **open local documents**, use any of the following options:
 
@@ -2672,7 +2357,9 @@ To **open local documents**, use any of the following options:
 * Click the **Open** button on the action bar.
 * Click **File → Open** on the menu bar.
 
-Supported formats include `fig`, `sketch`, `svg`, `png`, `jpg`, `jpeg`, `bmp`, `webp`, `ico`, and `gif`.
+Open `.free` documents or `.sketch` files directly. To import a Figma design, save a local `.fig` copy in Figma and open that file in Lunacy. The older Figma API import is deprecated. After import, check variable fonts, component properties, and layout guides, then save a `.free` copy.
+
+You can also import PDF, Adobe Illustrator (`.ai`), SVG, PNG, JPG, JPEG, BMP, WebP, ICO, and GIF files.
 
 
 #### Browsing documents
@@ -2685,7 +2372,7 @@ In the sidebar, your documents are divided into three categories:
 
 
 <div class="callout callout--info">
-    <p><strong>Note:</strong> If you’re on the <a href="https://lunacy.docs.icons8.com/subscriptions/#personal-cloud-plan" target="_blank">free plan</a>, deleted documents are stored for 30 days, then they are deleted permanently.</p>
+    <p><strong>Note:</strong> If you’re on the <a href="https://lunacy.docs.icons8.com/subscriptions/#personal-cloud-plan" target="_blank">free plan</a>, deleted documents are stored for 30 days, after which you can no longer restore them.</p>
 </div>
 
 In any of these sections, you can right-click on a document preview to open the context menu:
@@ -2698,7 +2385,7 @@ To **search for documents** by keyword, use the search field in the action bar:
 <embed type="image/svg+xml" alt="search_home" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/bALioCg9eEaKUJr28zHwgg.svg" width="844" /> 
 
 
-Use the buttons on the right of the search bar to **sort documents** and **switch views**.
+Use the sort controls beside the search field to change the order of the tiles. Select a team or project before searching to limit results to that location.
 
 #### Managing teams and projects
 
@@ -2758,7 +2445,7 @@ Use it as a portfolio of your works:
 
 Icons8 graphics are free for personal and commercial use as long as you include an attribution link to us. 
 
-SVG files and high-resolution photos are unavailable on the free plan. To get these options and use our graphics without mandatory attribution, consider a paid graphics subscription. 
+The desktop catalog includes free SVG icons. A graphics subscription provides access to additional formats and higher resolutions and removes the attribution requirement.
 
 You can also upgrade to a **cloud** or **team** plan for more freedom with cloud documents, team creation, and document management. 
 
@@ -2795,7 +2482,7 @@ There are several types of layers in Lunacy:
 * <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">Slices</a>
 * [Sections](#sections)
 
-Follow the links above to learn how to work with specific layers in detail. In this section, we’ll go over the basics: how to create, edit, and organize layers on the canvas and the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a>.
+Follow the links above to learn how to work with specific layers in detail. In this section, we’ll go over the basics: how to create, edit, and organize layers on the canvas and the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a>.
 
 ## Adding layers
 
@@ -2818,7 +2505,7 @@ Note the different icons these layers have before their titles in the Layer list
 
 ### [Layer properties](#layer-properties)
 
-The properties displayed in the <a href="https://lunacy.docs.icons8.com/interface/#the-right-panel" target="_blank">right panel</a> when a layer is selected depend on the type of layer. The ones listed below are universal for almost all layer types:
+The properties displayed in the <a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">right panel</a> when a layer is selected depend on the type of layer. The ones listed below are universal for almost all layer types:
 
 | Right panel properties &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |   
 |---------------------------------------------------|-------------------------------------------------------|
@@ -2826,7 +2513,7 @@ The properties displayed in the <a href="https://lunacy.docs.icons8.com/interfac
 |  <embed type="image/svg+xml" alt="layer_position_size" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/s3beB96toEGEkauAALbBGA.svg" width="500" />  |  **Layer size and position.** Change the size of your layers and their position on the canvas. Use the buttons next to the position controls to flip your images and toggle the lock button on and off to preserve aspect ratio when resizing.  Controls vary depending on the selected layer.   |
 | <embed type="image/svg+xml" alt="rotate_corner" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/EWKB-3JAmEWF1tsSA8CWHw.svg" width="500" />  | **Rotation and corner radius.** Rotate your layers and change their corner radius properties. Use the two buttons on the right to adjust the radius of individual corners and to enable smooth corner radius like in iOS interfaces. |
 | <embed type="image/svg+xml" alt="component" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kv1070nxoEG0xJn6p3EqCQ.svg" width="500" /> |   **Component options.** Use this section to manage <a href="https://lunacy.docs.icons8.com/components/">components</a>. Create new component states, switch between them, and detach instances from main components.  |
-|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits">UI kits</a>, create your own, and detach layers from applied styles. |
+|  <embed type="image/svg+xml" alt="style_section" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/M7sKosLblUis17slSInjjg.svg" width="500" />     |   The   **Style** section displays the styles applied to your layer (text styles, color styles, effect styles, etc.)  You can add styles from <a href="https://lunacy.docs.icons8.com/sharedlibraries/">shared libraries</a>, create your own, and detach layers from applied styles. |
 |  <embed type="image/svg+xml" alt="opacity_blend" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/jU4eHkw6H0aRu54WtjdtlQ.svg" width="500" />   |   **Opacity and blend mode settings.** Set the overall opacity of a layer and its blending mode.   |
 |  <embed type="image/svg+xml" alt="fills" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/fIXEmqXID02zbOWgEcQtOA.svg" width="500" />   |   **Fills.**  Change the color of your layer.  |
 |  <embed type="image/svg+xml" alt="borders" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/hCg84E6xQ02xJxqoFK17hg.svg" width="500" />   |   **Borders.**  Add borders to your layers. |
@@ -2835,6 +2522,8 @@ The properties displayed in the <a href="https://lunacy.docs.icons8.com/interfac
 | <embed type="image/svg+xml" alt="selection_properties" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/-zycpFIau0603lT5epFZFQ.svg" width="500" />  |     **Selection properties.**  Shows the colors and fonts used in selected layers. |
 
 ### Locking and hiding layers
+
+To unlock nested layers together, select their container and choose **Layer → Deep Unlock Selection** (`Ctrl + Alt + Shift + L` / `⌘ + ⌥ + Shift + L`).
 
 **Lock layers** to protect them from accidental edits using the `Ctrl + Shift + L` / `⌘ + Shift + L` shortcuts.
 
@@ -2926,6 +2615,8 @@ Hold down `Shift` or `Ctrl` / `⌘` to **select multiple layers**.
 <br>
 <a href="https://lunacy.docs.icons8.com/tools/#select-tool" target="_blank">Select tool</a>
 
+Select a layer and use **Select matching layers** (`Ctrl + Alt + A` / `⌘ + ⌥ + A`) to find layers with matching properties. To pick a layer underneath another, hold `Ctrl` / `⌘` and right-click to open the layer selection menu.
+
 #### [Selection fonts and colors](#selection-fonts-and-colors)
 
 When you select two or more layers, the right panel displays all of the **fonts and colors** used in those layers in the right panel. This way, you can quickly switch fonts and colors for several layers at a time.
@@ -2999,6 +2690,8 @@ Combining **Repeat grid** with the <a href="https://lunacy.docs.icons8.com/tools
 
 #### Copy/Paste style
 
+For more specific changes, open **Copy as** in the context menu to copy prototyping, auto layout, or layout grid settings. Then paste them onto the target layer.
+
 You can quickly **copy and paste styling properties** (fills, borders, effects) between layers. 
 
 To **copy the properties of a layer**:
@@ -3027,6 +2720,8 @@ Various copy/paste options are also available on the context menu:
 ### [Arranging layers](#arranging-layers)
 
 #### Auto Z-index
+
+Turn **AI → Auto Z-Index** off if you want to control stacking order yourself.
 
 Lunacy automatically determines the order of layers (the Z-index) on the canvas depending on their size. For example, if you drag a smaller layer (that’s at the bottom of the layer list) over a larger one, Lunacy places the small layer on top.
 
@@ -3130,6 +2825,10 @@ To **rotate a layer**, select it, then:
 To quickly return the layer into its initial position, type `0` in the angle rotation field of the right panel and press `Enter`. You can also hold down `Shift` when rotating the layer to rotate at 90° or 45° angles to quickly get it to its original orientation.
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/layers_rotating_resetting.png" height="auto"><source src="/public/layers_rotating_resetting.mp4" type="video/mp4"></video>
+
+#### Skewing layers
+
+Select a layer and choose **Layer → Add Skew**. Adjust the skew in the right panel. If a shape editor doesn’t work as expected, reset the skew, edit the shape, then reapply the skew.
 
 #### Flipping layers
 
@@ -3262,7 +2961,7 @@ There are two ways of creating styles.
 
 1. Select a layer with the properties you're likely to reuse.
 2. Go to the **Styles** tab and click `+` next to the type of style you're going to create.
-3. Type the new new style name and press `Enter` or click anywhere over the canvas.
+3. Type the new style name and press `Enter` or click anywhere over the canvas.
 
 **Way 2.** Click `+` in the **Styles** list and define all the required properties.
 
@@ -3353,43 +3052,27 @@ To copy styles between documents:
 4. Open the **Styles** tab.
 5. Right-click over the left panel and select **Paste style** on the displayed menu.
 
-Also, if you're working with a cloud document, you can consider <a href="https://lunacy.docs.icons8.com/sharedlibraries/" target="_blank">sharing styles</a>.
+To reuse styles across documents, connect a [cloud or local library](https://lunacy.docs.icons8.com/sharedlibraries/).
 
 
 
 # Built-in graphics
 Source: https://lunacy.docs.icons8.com/raw/libraries.md
 
-How to make use of our built-in icons, photos, images and UI kits
+Find offline icons, photos, illustrations, and templates
 
-One of the cool things in Lunacy is Libraries. Libraries are collections of visual elements that you can add onto your designs in no time. These collections are accessible through the content tabs and include the following:
-
-* [Icons](#icons)
-* [Photos](#photos-and-masked-photos)
-* [Illustrations](#illustrations)
-* [UI kits](#ui-kits)
-
-![A view of the Libraries tabs](public/libraries61.png)
-
-For your convenience, the items inside libraries (icons and vector illustrations) are organized by styles categories. Also, to find the required item, you can use the search field at the top of the left panel. Once you've found the item you like, just click it and drag onto the canvas. That's it!
+Use the left panel to browse [icons](#icons), [photos](#photos-and-masked-photos), [illustrations](#illustrations), or [templates](#templates). Search by keyword or browse by style, then drag an asset onto the canvas. For assets from your own files, see [Shared libraries](https://lunacy.docs.icons8.com/sharedlibraries/).
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/libraries-addingiconsph.png" height="auto"><source src="/public/libraries-addingicons.mp4" type="video/mp4"></video>
 
 
 Now you can work with the item in the same way as with any other similar layers.
 
-With some limitations you can use all the library items for free. Speaking in plain words, if you are using our app and content for free, please be honest. Your designs *must* include a link to the <a href="https://icons8.com" target="_blank">Icons8 website</a>, otherwise our lawyers get nervous and unhappy.
-
-To be able to edit photos in high resolution or to convert icons and illustrations to vector you should subscribe to one of our <a href="https://icons8.com/pricing" target="_blank">paid plans</a>.
-
-The sections below describe library-specific actions that you can perform with library items.
+Free Icons8 graphics require [attribution](https://icons8.com/license). See [graphics subscriptions](https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions) for higher resolutions, premium formats, and use without attribution.
 
 ## [Icons](#icons)
 
-The Lunacy icon library includes tons of icons in different styles. After installation your app will feature only free-to-use icons. To have the full library at hand, you should download it.
-
-![Downloading icons library](public/dnldicn.png)
-
+In Lunacy 15 and later, open **Icons** (`Alt + 5` / `⌥ + 5`) in the desktop app to search and browse the catalog offline. You can place PNG icons and free SVG assets without an internet connection. For recently used icons, press `N`.
 
 ## [Photos and masked photos](#photos-and-masked-photos)
 
@@ -3400,11 +3083,11 @@ When working with the photo libraries you can make use of such handy features as
 
 To **replace** an image on the canvas, drag an image from the library and hover it somewhere near the center of the current image. Wait a moment until the green mask and replacement icon appear, and then release the mouse button.
 
-![Replacing an image](public/replaceimage.gif)
+![Replacing an image](/public/replaceimage.gif)
 
 To **search** the library for images similar to the one you have on the canvas, right-click the image and select **Find similar** on the displayed menu.
 
-![Searching for a similar image](public/findsimilar.png)
+![Searching for a similar image](/public/findsimilar.png)
 
 Lunacy will run through its photo library and display the best matches on the library panel.
 
@@ -3412,10 +3095,14 @@ Lunacy will run through its photo library and display the best matches on the li
 
 Illustrations is a collection of vector images for awesome web, mobile and UI designs. But if you are on a free plan, you will only be able to use library items as rasters.
 
-![Illustrations library](public/illustrations1.png)
+![Illustrations library](/public/illustrations1.png)
 
 Like with [photos](#photos-and-masked-photos), when working with illustrations you can use the **replacement** and **find similar** features.
 
+
+## Templates
+
+Open **Templates** (`Alt + 8` / `⌥ + 8`) to browse layouts curated by Icons8. Choose a starting layout for a post or cover, then replace the text and images with your own.
 
 
 # Linked design
@@ -6988,7 +6675,7 @@ The application supplies the editing operations and their undo behavior. A plugi
 
 ### Availability
 
-This guide covers the existing plugin interface and the new typed v2 API and grouped automation catalog, checked on November 5, 2026. The v2 API and the 11-group MCP/AI Chat catalog require a build that includes them; they are not a guarantee about every released Lunacy build. Ask the running application for `GET /v2/get_session`. A missing route means that build does not expose this v2 interface.
+Lunacy 16 starts the local HTTP server automatically. Available operations depend on the build and loaded plugins. Ask the running application for `GET /v2/get_session`. A missing route means that build does not expose this v2 interface.
 
 The complete references are available on this site:
 
@@ -7166,9 +6853,7 @@ Source: https://lunacy.docs.icons8.com/raw/private_cloud.md
 
 How to collaborate in total privacy
 
-Many industries feel uneasy knowing that their data is floating somewhere in the clouds without proper control — banking, healthcare, insurance, you name it.
-
-For design teams working in such fields, Lunacy offers a **Private Cloud** solution with two deployment options: **on-premises** and **virtual private server (VPS)**.
+[Lunacy Dedicated Cloud](https://icons8.com/lunacy-dedicated) lets your organization host its own collaboration service. Teams can also deploy the web editor inside a closed network. Ask your administrator for the address of your deployment.
 
 ## Private cloud on-premises
 
@@ -7181,16 +6866,11 @@ For companies with a strong focus on security who prefer to keep all their data 
 - You take full care of the server and backups.
 - Your administrator installs the updates after all the required checks.
 
-**What you get**
-
-- Total control over your design cloud.
-- Happy design and other teams enjoying the perks that cloud collaboration brings.
-- Happy security department since no data gets outside.
-
+Your administrator controls access to the service and decides which external integrations are available. Features that contact third-party services need network access to those services.
 
 ## Private cloud on VPS
 
-This option is for the teams that don’t feel like sharing a common cloud with the rest of the world but aren’t quite ready to manage their own servers. 
+Choose a managed virtual private server if you want a separate deployment and need help maintaining it.
 
 **How it works**
 
@@ -7198,18 +6878,9 @@ This option is for the teams that don’t feel like sharing a common cloud with 
 - You configure the teams and control who can edit or view certain documents.
 - You make backups of your documents or delegate it to our engineers.
 - Our engineers assist you with any technical matters as needed.
-- Unlike users of privately hosted clouds, you can keep using built-in graphics and Lunacy’s AI tools.
 
-**What you get**
+Contact Icons8 to [discuss hosting and request a demo](https://icons8.com/lunacy-dedicated).
 
-- Efficient design team working in a modern collaborative design editor.
-- Peace of mind about the security of your design data.
-- No headache about managing your private design cloud.
-
-
-Both solutions, Private Cloud on-premises and VPS, come with *24/7 priority support*, a *dedicated customer success manager*, and *priority feature requests*.
-
-Contact us, to [request a demo](https://ic8.link/B9oI8).
 
 # Prototyping
 Source: https://lunacy.docs.icons8.com/raw/prototyping.md
@@ -7297,6 +6968,8 @@ The action determines what happens next in the prototype after a trigger.
 
 ### Destinations
 
+To send several buttons to the same screen, select them together and choose the target frame once in the **Prototyping** section of the right panel.
+
 The destinations dropdown (<embed type="image/svg+xml" alt="Icon 24" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/eADidnPOo0GeElwzqXhkFg.svg" />) lists all available frames in the document, including those on other pages. Keeping frame names clear and organized is a good practice, especially in large projects—it will save you time when selecting the right frame.
 
 <div class="callout callout--info">
@@ -7309,6 +6982,7 @@ Animations define how transitions between frames happen, adding fluidity to inte
 
 | **Animation type**  | **What it does**                                       | **Example use case**                                    | **Adjustable settings** |
 |--------------------|------------------------------------------------|------------------------------------------------|------------------|
+| **Smart Animate** | Animates changes between matching layers in two frames. | Duplicate a frame, move a card, and link the two frames to preview the movement. | Timing and easing |
 | **Instant**       | Changes the frame immediately, with no transition. | Best for quick jumps between screens without visual effects. | None |
 | **Dissolve**      | Fades the current frame into the next one.         | Smooth transitions for modals, pop-ups, or scene changes. | - Effects  <br> - Duration |
 | **Move In / Out** | Moves the new frame in or the old frame out from a specified direction. | Creating a slide-in menu or overlay effect. | - Effects  <br> - Direction  <br> - Duration |
@@ -7321,6 +6995,7 @@ You can preview how an animation will look and feel by hovering over the preview
 #### Animation effects
 
 You can choose between the following animation effects:  
+- **Spring** – adjust the spring response to control how the motion settles at its destination.
 - **Linear** – moves at a steady pace without acceleration.  
 - **Ease In** – starts slow and gradually speeds up.  
 - **Ease Out** – moves quickly at first, then slows down before stopping.  
@@ -7342,38 +7017,21 @@ These options determine how an element behaves when users scroll the prototype:
 
 ### Scrollable prototypes
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Scrollable prototypes work only with frames based on <a href="https://lunacy.docs.icons8.com/layers/#adding-frames" target="_blank">frame presets</a> (Full HD, iMac, iPhone, etc.).</p>
-    <p>If the list of preset frames does not include a frame of the required size, you can <a href="https://lunacy.docs.icons8.com/layers/#custom-presets" target="_blank">create a custom preset</a>.</p>
-</div>
+1. Size a frame to the visible area. Place content inside the frame so it extends beyond the bottom or side. Check the nesting in the Layer list.
+2. Select the frame and set its scroll overflow in **Prototyping** to **Vertical**, **Horizontal**, or **Both directions**.
+3. Preview the frame and scroll over the content. If nothing moves, check that the content exceeds the frame in the chosen direction and that **No Scrolling** is off.
 
-To **create a scrollable prototype**:
-
-1. Create a frame using a preset.
-2. Resize the frame vertically. Resized frames have the label **Resized** in the right panel:
-
-    <embed type="image/svg+xml" alt="Rezsized frame" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/GOdSpBpfskmcQGujzSMcPA.svg" /> 
-
-3. Fill the frame with content and link it with other frames.
-
-Preview the prototype as usual and scroll down to test out the interface.
+For a horizontal carousel inside a vertical feed, set horizontal overflow on the nested frame and vertical overflow on the parent. Use **Fixed** on a header that should stay in view.
 
 ## Previewing prototypes
 
 To **preview a prototype**, select the frame you want to start with and click the **Play** button (<embed type="image/svg+xml" alt="Play" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/HD-TYiNcVEy5Npo_ePOa8w.svg" width="20" />) at the top right corner of the interface.
 
-If you want to always preview your prototype from a certain frame:
+### Multiple flows
 
-1. Left-click over the frame.
-2. On the context menu, select **Set as Start Point**.
-3. Before running the prototype player, make sure that nothing is selected.
+Right-click a frame and choose **Set as Start Point**. Repeat on another frame on the same page to create a second flow. For example, start one flow at sign-in and another at checkout.
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Selected frames override start points.</p>
-</div>
-
-To exit the prototype player, click <embed type="image/svg+xml" alt="Play" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/HD-TYiNcVEy5Npo_ePOa8w.svg" width="20" /> again, or press `Esc`.
-
+Clear the selection and run the desired flow from the list in the right panel. To test a screen in isolation, select that frame and click **Play**. A selected frame takes precedence over a flow’s start point.
 
 ## Sharing prototype previews
 
@@ -7399,28 +7057,49 @@ People working with the web prototype can leave comments. Before doing this, the
 # Shared libraries
 Source: https://lunacy.docs.icons8.com/raw/sharedlibraries.md
 
-How to reuse components and styles from other files
+Reuse components, styles, and variables from cloud or local documents
 
-In Lunacy, any **cloud file** that contains components and/or layer or text styles can become a library. You can reuse those components and/or styles across other **cloud files**. This will help you speed up your workflow and keep your designs consistent.
+A library lets you reuse [components](https://lunacy.docs.icons8.com/components/), [styles](https://lunacy.docs.icons8.com/layerstyles/), and [variables](https://lunacy.docs.icons8.com/variables/) from another document. Open the document where you want to use the assets first. The type of that document determines what the book button opens.
+
+## Local libraries in Lunacy 16
+
+On the desktop, you can work offline without an account.
+
+1. Save your source document as a `.free` file.
+2. Open a different local document. In **Components**, **Styles**, or **Variables**, click the book button ![Libraries](/public/openbook.png) and choose the source file.
+3. Expand the library in the relevant panel. Drag a component onto the canvas, apply a style, or bind a variable.
+4. Save the receiving document as `.free` to keep its connections when you reopen it. Use **File → Save As** if you started in another format.
+
+If you move or rename the source, choose **Locate file…** on the unavailable library and select the original document. A different file with the same name won’t work. You can still use assets already in your design while the source is unavailable.
+
+Open the **…** menu beside a local library and choose **Sync Library** to refresh it from the source. Choose **Disconnect** to stop browsing a library, or **Remove** for an unavailable source. This keeps the source file, placed instances, overrides, applied styles, and existing variable bindings.
+
+## Cloud libraries
+
+Open a cloud document to browse other cloud documents you have access to.
 
 To connect a library to a file:
 
-1. In the left panel click **Components** or **Styles**, then click ![library_icon](public/openbook.png).
+1. In the left panel click **Components** or **Styles**, then click ![library_icon](/public/openbook.png).
 2. In the displayed window, find the file that you're going to use as a library.
-3. In the lower-left corner of the file preview, click **Add**. A list of components/styles from the file will appear in the panel.
+3. In the lower-left corner of the file preview, click **Add**. Expand the library to browse its assets.
 
 <embed type="image/svg+xml" alt="Adding_library" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/tMw9ngY2BUC_UZpTbW4m5Q.svg" /> 
 
 
 
-Now you can start using the library like any other <a href="https://lunacy.docs.icons8.com/components/" target="_blank">components</a> or <a href="https://lunacy.docs.icons8.com/layerstyles/" target="_blank">styles</a>.
-
+Drag a component into your design or select a layer and apply a library style or variable.
 
 To disconnect a library from a file:
 
-1. In the left panel, click **Components** or **Styles**, then click ![library_icon](public/openbook.png).
+1. In the left panel, click **Components** or **Styles**, then click ![library_icon](/public/openbook.png).
 2. In the displayed window, find the library file.
-3. In the lower-left corner of the file preview, click **Remove**. The lists of components/styles will disappear.
+3. In the lower-left corner of the file preview, click **Remove**. The library disappears from the panel.
+
+## Updating cloud library assets
+
+When you want to review changes before applying them, turn off **Auto Sync Libraries** and sync it manually after the source has been updated. Check an existing instance after syncing. Its local overrides should remain in place while unchanged properties follow the library.
+
 
 # Shortcuts
 Source: https://lunacy.docs.icons8.com/raw/shortcuts.md
@@ -7430,12 +7109,12 @@ Speed up your workflow with Lunacy's shortcuts
 
 Optimize and speed up your work in Lunacy with the help of keyboard shortcuts.
 
-We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If you are used to these certain combinations, in those apps they will likely match in Lunacy as well.
+These are the default desktop shortcuts. Browser and operating system shortcuts can take precedence in the web app.
 
 ## General Shortcuts
 
 
-| Action        | Windows, Linux &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    | Mac &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+| Action | Windows, Linux | Mac |
 | ------------- |-------------|---------------|
 | Open |`Ctrl + O` | `⌘ + O` |
 | New cloud document |`Ctrl + N` | `⌘ + N` |
@@ -7443,11 +7122,13 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Save |`Ctrl + S` | `⌘ + S` |
 | Save as |`Ctrl + Shift + S` | `⌘ + Shift + S` |
 | Export |`Ctrl + E` | `⌘ + E` |
-| View Docs |`F1` | `F1` |
+| Review export presets | `Ctrl + Shift + E` | `⌘ + Shift + E` |
+| Play prototype | `F5` | `F5` |
+| View Docs | `Ctrl + F1` | `⌘ + F1` |
 | Close Tab |`Ctrl + W` | `⌘ + W` |
 | Next Tab |`Ctrl + Tab` | `⌃ + Tab` |
 | Prev Tab |`Ctrl + Shift + Tab` | `⌃ + Shift + Tab`  |
-| Exit |`Alt + F4` or `Ctrl + Q` | `⌘ + Q` |
+| Exit | `Alt + F4` | `⌘ + Q` |
 | Copy |`Ctrl + C` | `⌘ + C` |
 | Cut |`Ctrl + X` | `⌘ + X` |
 | Paste |`Ctrl + V` | `⌘ + V` |
@@ -7455,33 +7136,30 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Group Selection |`Ctrl + G` | `⌘ + G` |
 | Ungroup Selection / Remove frame|`Ctrl + Shift + G` | `⌘ + Shift + G` |
 | Add auto layout | `Shift + A` | `Shift + A` |
-| Export in PNG to Icons8 Cloud, copy URL to clipboard |`Alt + C + С` | `⌥ +  C + C` |
+| Export in PNG to Icons8 Cloud, copy URL to clipboard |`Alt + C` | `⌥ + C` |
 | Copy Style |`Ctrl + Alt + C` | `⌥ +  ⌘ + C` |
-| Paste Style |`Ctrl + Alt + V` | `⌥ +  ⌘ + C` |
-| Copy link to layer | `Ctrl + L` | `⌘ + L` |
+| Paste Style | `Ctrl + Alt + V` | `⌥ + ⌘ + V` |
 | Undo |`Ctrl + Z`  | `⌘ + Z` |
 | Redo |`Ctrl + Y` or `Ctrl + Shift + Z` | `⌘ + Shift + Z` |
-| Show Rulers |`Ctrl + R` | `⌘ + R` |
-| Show Grid |`Shift + G` | `⌘ + G'` |
-| Show Layout Grid |`Ctrl + \` | `⌃ + G` |
+| Show Rulers | `Ctrl + R` | `⌃ + R` |
+| Show Layout Grid | `Shift + G` | `⌃ + G` |
 | Show Guidelines |`Ctrl + ;` | `⌃ + ;` |
 | Lock Guidelines |`Ctrl + Alt + ;` | `⌥ + ⌘ + ;` |
 | Collapse the Layer list |`Ctrl + ~` | `⌃ + ~` |
 | Switch to Layers |`Alt + 1` | `⌥ + 1` |
 | Switch to Components |`Alt + 2` | `⌥ + 2` |
 | Switch to Styles |`Alt + 3` | `⌥ + 3` |
-| Switch to Icons |`Alt + 4` | `⌥ + 4` |
-| Switch to Photos |`Alt + 5` | `⌥ + 5` |
-| Switch to Illustrations |`Alt + 6` | `⌥ + 6` |
-| Switch to UI Kits |`Alt + 7` | `⌥ + 7` |
-| Switch to Plugins |`Alt + 8` | `⌥ + 8` |
-| Switch to Shortcuts |`Shift + F1` |`Shift + F1` / `⌥ + O` |
-| View code |`F4` | `F4` |
+| Switch to Variables | `Alt + 4` | `⌥ + 4` |
+| Switch to Icons | `Alt + 5` | `⌥ + 5` |
+| Switch to Photos | `Alt + 6` | `⌥ + 6` |
+| Switch to Illustrations | `Alt + 7` | `⌥ + 7` |
+| Switch to Templates | `Alt + 8` | `⌥ + 8` |
+| Switch to Shortcuts | `Shift + F1` | `Shift + F1` |
 
 ## Tools
 
 
-| Action        | Windows, Linux    | 
+| Action | Windows, Linux | Mac |
 | ------------- |-------------|---------|
 | Select |`V` | `V` |
 | Deselect | `Esc` | `Esc` |
@@ -7502,8 +7180,11 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Pencil |`P`, `P` | `P`, `P` |
 | Eyedropper |`I` |  `I` |
 | Image |`M` |`M` |
-| Avatar |`Q` |`Q` |
-| Icon | `X` | `X` |
+| Avatar | `U` | `U` |
+| Section | `Shift + S` | `Shift + S` |
+| Connector | `X` | `X` |
+| Measurement | `Shift + M` | `Shift + M` |
+| Icon | `N` | `N` |
 | Hotspot |`H` |`H` |
 | Slice |`E` | `E` |
 | Comment|`C` | `C` |
@@ -7513,11 +7194,9 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Question (sticker) | `C, C, C, C, C` | `C, C, C, C, C` |
 | Button |`B` | `B` |
 | Text Input |`D` | `D` |
-| Radio button |`Y` | `Y` |
 | Toggle |`J` | `J` |
 | Drop-down list |`W` | `W` |
-| Component|`S` | `S` |
-| Crop |`Shift + Enter` | `Shift + Enter` |
+| Component | `Y` | `Y` |
 
 
 
@@ -7527,6 +7206,8 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Action        | Windows, Linux     | Mac |
 | ------------- |-------------|--------------|
 | Select layer |`Click` | `Click` |
+| Select matching layers | `Ctrl + Alt + A` | `⌘ + ⌥ + A` |
+| Select parent layers | `Shift + Enter` | `Shift + Enter` |
 | Select All |`Ctrl + A` | `⌘ + A` |
 | Select All frames (layers beyond frames are ignored) |`Shift + Ctrl + A` |`⌘ + Shift + A`|
 | Select a layer within a group |`Ctrl + Click` | `⌘ + Click` |
@@ -7542,20 +7223,22 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Toggle Mask |`Ctrl + M` | `⌘ + M` |
 | Flip horizontally |`Shift + H` |`Shift + H` |
 | Flip vertically |`Shift + V` | `Shift + V` |
-| Union |`Ctrl + Shift + U` | `⌘ +  ⌥ +  U` |
-| Substract |`Ctrl + Shift + P` | `⌘ +  ⌥ + P` |
-| Intersect |`Ctrl + Shift + I` | `⌘ +  ⌥ + I` |
-| Difference |`Ctrl + Shift + X` | `⌘ +  ⌥ + X` |
+| Divide Selection | `Ctrl + Shift + D` | `⌘ + Shift + D` |
+| Flatten Selection | `Ctrl + Shift + F` | `⌘ + Shift + F` |
+| Union | `Ctrl + Shift + U` | `⌘ + Shift + U` |
+| Subtract | `Ctrl + Shift + P` | `⌘ + Shift + P` |
+| Intersect | `Ctrl + Shift + I` | `⌘ + Shift + I` |
+| Difference | `Ctrl + Shift + X` | `⌘ + Shift + X` |
 | Align Left |`Alt + A` | `⌥ + A` |
 | Align Right |`Alt + D` | `⌥ + D` |
-| Align Horizontally |`Alt + H` | `⌥ + A` |
+| Align Horizontally | `Alt + H` | `⌥ + H` |
 | Align Top |`Alt + W` | `⌥ + W` |
 | Align Bottom |`Alt + S`  | `⌥ + S` |
 | Align Vertically |`Alt + V`| `⌥ + V` |
-| Distribute Horizontally |`Ctrl + Shift + H` | `⌥ + Shift + H` |
-| Distribute Vertically |`Ctrl + Shift + V` | `⌥ + Shift + V` |
+| Distribute Horizontally | `Alt + Shift + H` | `⌃ + Shift + H` |
+| Distribute Vertically | `Alt + Shift + V` | `⌃ + Shift + V` |
 | Tidy up |`Ctrl + Alt + Shift + T` | `⌃ + ⌥ + Shift + T` |
-| Scale layers |`Ctrl + K` | `⌘ + K` |
+| Scale layers | `K` | `K` |
 | Refresh avatar |`Shift + R` | `Shift + R` |
 | Outline stroke |`Ctrl + Shift + O` | `⌘ + Shift + O` |
 
@@ -7572,74 +7255,35 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Increase Line Spacing |`Ctrl + Alt + >` | `⌥ + ⌘ + >` |
 | Decrease Line Height |`Ctrl + Alt + <` | `⌥ + ⌘ + <` |
 | Increase Character Spacing |`Ctrl + Shift + >` | `⌘ + Shift + >` |
-| Decrease Character Spacing |`Ctrl + Shift + <` | `⌘ + Shift <` |
+| Decrease Character Spacing |`Ctrl + Shift + <` | `⌘ + Shift + <` |
 | Horizontal Align Left |`Ctrl + Alt + {` | `⌥ + ⌘ + {` |
 | Horizontal Align Center |`Ctrl + Alt + T` | `⌥ + ⌘ + T`
 | Horizontal Align Right |`Ctrl + Alt + }` | `⌥ + ⌘ + }` |
 | Horizontal Align Justify |`Ctrl + Alt + J` | `⌥ + ⌘ + J` |
 | Refresh generated text |`Shift + R` | `Shift + R` |
 
-<!--
-
-## Text Generation Snippets
-
-
-| Text generation value | Snippet     |
-| ------------- |-------------|
-| Full Name |`;full` or `;fullname` |
-| First Name  |`;fir` or `;firstname` |
-| Last Name  |`;las` or `;lastname` |
-| Phone  |`;ph` or `;phone` |
-| Email  |`;em` or `;email` |
-| Full Address  |`;ad` or `;address` |
-| State  |`;st` or `state` |
-| City  |`;ci` or `;city` |
-| Zip Code  |`;zip` |
-| Company  |`;com` or `;company` |
-| Department  |`;dep` or `;department` |
-| Job Title  |`;job` or `;jobtitle` |
-| Credit Card  |`;cr` or `;credit` |
-| Amount  |`;am` or `;amount` |
-| Day  |`;day` |
-| Week  |`;we` or `;week` |
-| Month  |`;mo` or `;month` |
-| Year  |`;ye` or `;year` |
-| 12/31/1999  |`;ds` or `;dateslash` |
-| 31.12.1999  |`;dd` or `;datedot` |
-| December 31, 1999  |`;df` or `;datefull` |
-| 23:00  |`;t24` or `;time24` |
-| 11:00 PM  |`;t12` or `;time12` |
-| Theme  |`;th` or `;theme` |
-| Header  |`;he` or `;header` |
-| Paragraph  |`;pa` or `;paragraph` |
-| Url  |`;url` |
-| User Name  |`;us` or `;username` |
-| File Name  |`;fil` or `;filename` |
-| Country  |`;cou` or `;country` |
-| Language  |`;la` or `;language` |
-
--->
-
 ## Operations with Components
 
 
 | Action        | Windows, Linux   | Mac |
 | ------------- |-------------|-------------|
+| Deep Detach Instances | `Ctrl + Alt + Shift + B` | `⌘ + ⌥ + Shift + B` |
+| Edit multiple states | `Q` | `Q` |
 | Create Component | `Ctrl + Alt + K`  | `⌥ + ⌘ + K` |
 | Edit Component  |`Enter` | `Enter` |
 | Send to Components Page  |`Ctrl + Alt + M`| `⌥ + ⌘ + M` |
 | Go to Main Component  |`Ctrl + Alt + E`| `⌥ + ⌘ + E` |
 | Detach from Components  |`Ctrl + Alt + D` | `⌥ + ⌘ + B` |
 | Reset instance size  |`Ctrl + Alt + R` |  `⌥ + ⌘ + R` |
-| Create component state | `Ctrl + Alt + P` | `⌥ + ⌘ + S` |
+| Create component state | `Ctrl + Alt + P` | `⌥ + ⌘ + P` |
 
 
 ## Moving and Resizing layers
 
 
-| Action        | Windows, Linux |
+| Action | Windows, Linux | Mac |
 | ------------- |-------------|-----------|
-| Distance to layers | `Alt` | `⌥ + ` |
+| Distance to layers | `Alt` | `⌥` |
 | Duplicate | Hold down `Alt` and drag or `Ctrl + D` | Hold down `⌥` and drag or `⌘ + D` |
 | Move along X/Y axis | Hold down `Shift` and drag | Hold down `Shift` and drag |
 | Move by 1px |`Arrow keys` | `Arrow keys` |
@@ -7647,7 +7291,7 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Resize by 1px |`Ctrl + arrow keys` | `⌘ + arrow Keys` |
 | Resize by 10px |`Ctrl + Shift + arrow keys` | `⌘ + Shift + arrow Keys` |
 | Resize from center |`Alt + resize` | `⌥ +  resize` |
-| Preserve Ratio |`Shift + resize` | `Shift resize` |
+| Preserve Ratio |`Shift + resize` | `Shift + resize` |
 | Pan around canvas |Hold down `Space` and drag | Hold down `Space` and drag
 | Disable snapping while dragging layers | Hold down `Ctrl` and drag | Hold down `⌘` and drag|
 
@@ -7656,20 +7300,23 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 
 | Action        | Windows, Linux    | Mac |
 | ------------- |-------------|------------------|
+| Deep Unlock Selection | `Ctrl + Alt + Shift + L` | `⌘ + ⌥ + Shift + L` |
+| Bring to Front | `Ctrl + Shift + ]` | `⌘ + Shift + ]` |
 | Bring Forward |`Ctrl + ]` | `⌘ + ]` |
 | Send Backward |`Ctrl + [` | `⌘ + [` |
 | Send to Back |`Ctrl + Shift + [` | `⌘ + Shift + [` |
-| Show / Hide |`Ctrl + Shift + H` | - |
-| Lock / Unlock |`Ctrl + Shift + L` | - |
+| Show / Hide | `Ctrl + Shift + H` | `⌘ + Shift + H` |
+| Lock / Unlock | `Ctrl + Shift + L` | `⌘ + Shift + L` |
 
 ## Zoom and Focus
 
 
 | Action        | Windows, Linux   | Mac |
 | ------------- |-------------|--------------|
+| Zoom to Read | `Ctrl + 5` | `⌘ + 5` |
 | Zoom tool |`Z` | `Z` |
 | Zoom |`Ctrl + mouse wheel` | `⌘ + mouse wheel` |
-| Slower zoom |`Ctrl + Shift + mouse wheel` | `⌘ + Shift mouse wheel` |
+| Slower zoom |`Ctrl + Shift + mouse wheel` | `⌘ + Shift + mouse wheel` |
 | Zoom In |`Ctrl` + `+` / `+` | `⌘` + `+` or `+` |
 | Zoom Out |`Ctrl` `-` or `-`| `⌘` +  `-` or `-` |
 | Zoom to 100% |`Ctrl + 0` | `⌘ + 0` |
@@ -7683,17 +7330,6 @@ We keep these shortcuts consistent with both Sketch for Mac and Photoshop. If yo
 | Next frame |`End` | `End` |
 | Search |`Ctrl + /` or `/` | `⌘ + /` or `/` |
 
-
-<!--
-## Plugins
-
-
-| Action        | Windows, Linux   | Mac |
-| ------------- |-------------|-----------|
-| Run script |`Ctl+Shift + K` | `⌘ + Shift + K` |
-| Run script again |`Ctl+Shift + R` | `⌘ + Shift + R` |
-
--->
 
 # Fills, borders, effects
 Source: https://lunacy.docs.icons8.com/raw/styling.md
@@ -7711,7 +7347,7 @@ These options appear in the right panel whenever you select layer.
 
 <embed type="image/svg+xml" alt="styling_options" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/B5lyWRr6i0CpxecjtRet_w.svg" width="844" /> 
 
-You can apply them to all <a href="https://lunacy.docs.icons8.com/layers/#introduction" target="_blank">types of layers</a>, except for <a href="https://lunacy.docs.icons8.com/tools/#hotspot-tool" target="_blank">hotspots</a>, and <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">slices</a>, though not all layers have all of the styling options available. For example, groups have [tints](#tints) instead of [fills](#fills), and <a href="https://lunacy.docs.icons8.com/components/#managing-instances" target="_blank">component instances</a> have both these options.
+You can apply them to all <a href="https://lunacy.docs.icons8.com/layers/#adding-layers" target="_blank">types of layers</a>, except for <a href="https://lunacy.docs.icons8.com/tools/#hotspot-tool" target="_blank">hotspots</a>, and <a href="https://lunacy.docs.icons8.com/tools/#slice-tool" target="_blank">slices</a>, though not all layers have all of the styling options available. For example, groups have [tints](#tints) instead of [fills](#fills), and <a href="https://lunacy.docs.icons8.com/components/#managing-instances" target="_blank">component instances</a> have both these options.
 
 Save time by <a href="https://lunacy.docs.icons8.com/layerstyles/" target="_blank">creating layer styles</a> for individual or multiple styling options. You can easily reuse them across different layers, keeping your designs consistent.
 
@@ -7761,7 +7397,7 @@ There are several ways to change the fill color. You can:
 - Open the color picker/slider by clicking the color swatch in the **Fill** section. 
 - Use the **Eyedropper tool** (`I`) and click on a color you want to use for your layer.
 - Pick a color variable or a preset color.
-- Inside the color picker, type or paste the HEX, RGBA, HSB, or HLS value for a solid fill into the color code input field. 
+- Inside the color picker, type or paste the HEX, RGBA, HSB, or HSL value for a solid fill into the color code input field.
 - Enter the HEX value for solid fills manually into the color text box in the **Fill** section or the color picker.
 
 <div class="callout callout--info">
@@ -7791,13 +7427,9 @@ The color picker displays these settings:
 
 **Opacity slider.** Slide along the bar to adjust the opacity.
 
-**Color code.** Displays the code of the currently selected color:<br>
-- HEX
-- RGB
-- HSB
-- HSL
+**Color code.** Select the color space to view or enter values. The picker supports HEX, RGB, HSB, HSL, LCH, OKLCH, LAB, OKLAB, and HWB. You can paste a CSS color such as `rgb(30, 90, 180)` into the input field.
 
-**Color code input field.** Paste HEX, RGBA, HSB, or HLS values here for maximum accuracy.
+For an individual fill or border, open its color swatch to change the blend mode. For an image fill, the same picker contains the [image filters](https://lunacy.docs.icons8.com/images/#image-filters).
 
 **The opacity entry field.** Manually enter the opacity percentage.
 
@@ -7813,63 +7445,7 @@ The color picker displays these settings:
 
 **Add color preset.** Use this button to add the currently selected color to **Global** or **Document** presets.
 
-<!--
-
-#### Color variables
-
-With **color variables**, you can efficiently manage colors in your documents and instantly recolor all the layers using the same variable. You can use color variables for fills, borders, and shadows.
-
-In the right panel, color variables appear as round color swatches, while regular fills, border and shadow colors appear as square swatches.
-
-<embed type="image/svg+xml" alt="regular_colors_and_variables" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/xetAMkTRekO9pykOhzt32g.svg" width="844" /> 
-
-To **create a color variable**:
-
-1. Select a layer.
-2. Open up the color picker by clicking the color swatch in the right panel.
-3. Choose a color.
-4. Click **Create Color Variable**.
-
-<embed type="image/svg+xml" alt="create_color_variable" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Dd0LiF8lzkOIx0qX7qof6w.svg" width="844" /> 
-
-To **apply an existing color variable** to a layer:
-
-1. Select a layer.
-2. Open up the color dropdown menu.
-3. Select the required color variable.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_applying_color_variable.png" height="auto"><source src="/public/styling_applying_color_variable.mp4" type="video/mp4"></video>
-
-To **edit a color variable**, open up the color dropdown menu, and click <embed type="image/svg+xml" alt="Group 4" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/EzR_O8DAKkeQ_xZBwCq5rA.svg" width="20" /> to edit the color.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_edit_variable.png" height="auto"><source src="/public/styling_edit_variable.mp4" type="video/mp4"></video>
-
-With a layer selected, use one of these ways to **detach a layer from a color variable**:
-
-- [Change its color](#fills).
-- Click `+` in the right panel to add a new fill and delete the color variable fill.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_detach_variable.png" height="auto"><source src="/public/styling_detach_variable.mp4" type="video/mp4"></video>
-
-#### Color palettes and auto shape colors
-
-All newly created documents have a color palette which includes document color variables for main, accent, background, and text colors.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_color_palettes.png" height="auto"><source src="/public/styling_color_palettes.mp4" type="video/mp4"></video>
-
-To **see the entire palette**, deselect all layers. 
-
-To **generate a new one**, press <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/w29IHdVZY06gaocLrc13Dw.svg" width="20" />. 
-
-To **change palette colors manually**, click on the color swatches to open the color picker.
-
-Using the document color palette, Lunacy applies color to shapes automatically depending on their size and predicted purpose. Larger shapes have background colors while smaller elements are assigned primary or accent colors.
-
-<video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_auto_shape.png" height="auto"><source src="/public/styling_auto_shape.mp4" type="video/mp4"></video>
-
-If you want the default shape color to be the usual gray, **delete all palette colors** by pressing <embed type="image/svg+xml" alt="Delete_button" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/mzlutszh_UmV3L0QGqvUfg.svg" width="20" > next to each one.
-
--->
+See [Variables](https://lunacy.docs.icons8.com/variables/) to bind a color and switch it across themes.
 
 ### Fill types
 
@@ -7880,6 +7456,7 @@ There are three major types of fills:
     - Linear
     - Radial
     - Angular
+    - Diamond
 3. **Image fills**
 
 You can set these fills for a layer and adjust them in the **Fill** section of the right panel.
@@ -7920,10 +7497,7 @@ To **define a solid fill**, use [any of the ways described in the section above]
 To **add a gradient fill**:
 
 1. In the **Fills** section of the right panel, click the color swatch to open up the color picker.
-2. At the top of the color picker, click one of these buttons to select the gradient type: 
-    * linear (<embed type="image/svg+xml" alt="linear_gradient" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/ucBlC-G4FkGfihMcQeu-hg.svg" width="20"/>) 
-    * radial (<embed type="image/svg+xml" alt="radial_gradient" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/VI1Nwhu1AkyQwtPO8_4wfg.svg" width="20"/>) 
-    * angular (<embed type="image/svg+xml" alt="angular_gradient" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/pZ1KZ-MEKU6F_f96xtFiVw.svg" width="20"/>) 
+2. At the top of the color picker, select **Linear**, **Radial**, **Angular**, or **Diamond**.
 3. The gradient bar with two handles will show up in the color picker.
 4. Also, you will see a gradient control with two color points over the layer. The appearance of the gradient control depends on the selected gradient type.
 5. Use the gradient control and/or the gradient bar to get the desired effect. 
@@ -7959,6 +7533,10 @@ When you select the radial type, the gradient control is the radius of a circle.
 When you select an angular gradient, the gradient control takes the form of a circle with color points on its edges. Drag the points around the circle to get the desired gradient effect and add some extra color points if needed.
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_angular.png" height="auto"><source src="/public/styling_angular.mp4" type="video/mp4"></video>
+
+##### Diamond gradients
+
+Choose **Diamond** to spread colors from a center point along diamond-shaped contours. Drag the center to move the highlight and adjust the handles to change the spread. Edit the stops in the gradient bar.
 
 #### Image fills
 
@@ -8007,7 +7585,7 @@ Overrides to tints added to component instances are useful when you are designin
 
 When you override a tint, the <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/w29IHdVZY06gaocLrc13Dw.svg" width="20" /> button appears in the **Tint** section of the right panel. Clicking it removes only the tint override, while all other overrides stay unchanged.
 
-Read <a href="https://lunacy.docs.icons8.com/components/#tint-overrides" target="_blank">more about tint overrides</a> in the <a href="https://lunacy.docs.icons8.com/components/" target="_blank">Components</a> page.
+On a component instance, a tint is an [override](https://lunacy.docs.icons8.com/components/#overrides). Reset it to restore the original appearance.
 
 ## Borders
 
@@ -8070,7 +7648,7 @@ You can add drop shadows and inner shadows to your layers. Both types have the s
 
 ### Blurs
 
-There are two types of blur effects you can add to layers:
+Choose a blur based on which part of the design should look out of focus.
 
 **Gaussian** — blurs the selected layer.
 
@@ -8078,9 +7656,11 @@ There are two types of blur effects you can add to layers:
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/styling_blur.png" height="auto"><source src="/public/styling_blur.mp4" type="video/mp4"></video>
 
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Blur is quite a demanding effect in terms of computing resources. Avoid excessive usage of blurs within a document. For this reason, we limited the maximum blur value that you can set using the slider to 50. Manually, you can set values up to 10,000.</p>
-</div>
+**Motion Blur** — set the direction and distance of the blur to suggest movement along a line.
+
+**Zoom Blur** — position the center of the effect and adjust the strength to make the layer appear to move toward or away from that point.
+
+**Progressive Blur (Lunacy 16)** — move the control points on the canvas and set a radius for each point. To fade from sharp to blurred, set the first radius to zero and increase the second.
 
 
 # System requirements
@@ -8108,14 +7688,7 @@ Lunacy does not support x86 architectures, only x64 or ARM on all operating syst
 | Processor |2-core CPU | 4-core CPU |
 | Storage | 500 MB of available space, HDD | 1 GB of available space, SSD |
 
-Install <a href="https://icons8.com/lunacy" target="_blank">the latest version of Lunacy</a> from the official website. All versions and installers (including beta versions) are listed in the <a href="https://lunacy.docs.icons8.com/release-notes/" target="_blank">Release History</a>. 
-
-<div class="callout callout--info">
-    <p><strong>Note:</strong> Beta versions are only available through direct installations from the Release History page.</p>
-</div>
-
-
-
+[Download the stable desktop app](https://icons8.com/lunacy) or use [Lunacy in your browser](https://lunacyapp.com). See [Release history](https://lunacy.docs.icons8.com/release-notes/) for versioned installers and the [Flatpak instructions](https://lunacy.docs.icons8.com/faq/#how-can-i-install-lunacy-beta-on-flatpak) for the beta branch. In desktop builds with the built-in updater, open **Help → About** and select **Check for Beta Updates**.
 
 
 # Teams
@@ -8135,7 +7708,7 @@ This chapter covers the basics of working with teams, collaboration and project 
 
 Teams are available for all registered users. You can create one team on the trial plan and <a href="https://lunacy.docs.icons8.com/subscriptions/#team-plans" target="_blank">switch over to the paid team plan</a> whenever you’re ready.
 
-### [Trial team plan vs. paid team plan](#trial-vs-paid-teams)
+### [Trial team plan vs. paid team plan](#trial-team-plan-vs-paid-team-plan)
 
 | | Trial team plan         | Professional team plan            |
 | ---------------------------- | ----------------------- | -------------------------- |
@@ -8199,11 +7772,9 @@ To **create a project**:
 
 <embed type="image/svg+xml" alt="creating-project" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/txs4F1_xYEKOBjSbCfVczA.svg" width="844" /> 
 
-You can now add documents to the project. Using the three prompts at the top of the project page, you can:
+Create a cloud document in the project or import a local design (`.free`, `.sketch`, or `.fig`).
 
-- Create new cloud documents.
-- Import existing `.sketch` files.
-- Import Figma files.
+To move a cloud document, right-click its tile and choose **Cut**. Open the target project, team, or personal space and choose **Paste**. Check who has access to the destination before moving a shared document.
 
 To **show/hide a project name** in the left panel, use the **Pin** (<embed type="image/svg+xml" alt="pin_button" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/KxHRtwNdm0i00mSBZ7PF9g.svg" width="20" />) button at the top right corner.
 
@@ -8324,7 +7895,7 @@ Lunacy has a wide range of text editing options, all located in their respective
 
 - **Text layer properties in the right panel.** The **Text** section appears in the right panel whenever you select a text layer. It’s a more convenient way to access all the text options available on the menu bar, including fonts, their weight and size, line and paragraph spacing, advanced text options such as text case, list styling, and others.
 - **Text style menu.** Also located in the right panel. It contains the list of all applicable text styles in the document.
-- **Text options** **on the menu bar.** Open the **Text** tab on the menu bar to access all the text options available in the right panel, as well as the **Fonts embedding** and **Emoji style** options. Read more about [embedding fonts](#fonts-embedding) and [working with emojis](#working-with-emojis) below.
+- **Text options** **on the menu bar.** Open the **Text** tab on the menu bar to access all the text options available in the right panel, as well as the **Fonts embedding** and **Emoji style** options. Read more about [embedding fonts](#fonts-embedding) and [working with emojis](#using-emojis) below.
 
 ## Editing text
 
@@ -8350,6 +7921,8 @@ Once you add and select a text layer, the **Text** section appears in the right 
 </div>
 
 #### Font list
+
+Mark frequently used fonts as favorites. Filter the list by favorites, document fonts, Google Fonts, or monospaced fonts. Select multiple languages to narrow the list to fonts for multilingual text.
 
 To change fonts, click on the font list menu in the **right panel**, then:
 
@@ -8385,7 +7958,24 @@ To change the properties of an individual word, you don’t necessarily have to 
 
 <video autoplay="" muted="" loop="" playsinline="" width="auto" poster="/public/text_individual_word_formatting.png" height="auto"><source src="/public/text_individual_word_formatting.mp4" type="video/mp4"></video>
     
+#### Variable fonts
+
+Select a text layer and choose a variable font. Open **Variable axes** to choose a preset or adjust individual axes. For example, increase weight to emphasize a heading and reduce width to fit it on one line. The font determines which axes and ranges are available.
+
+If the font supports **Optical sizing**, choose **Auto** to adapt letterforms to the font size or **Manual** to set the optical size yourself.
+
+#### Vertical trim
+
+Use **Vertical Trim** in the right panel to remove extra space above and below the letters. This helps center a label in a button without changing the font size. Check accented letters and descenders when choosing the trim.
+
+#### Bind text to variables
+
+Select the text layer and use **Bind Variable** for its content. Choose a text variable for a label or a number variable for a value such as a cart count. Changing the variable updates the displayed text.
+
+To vary the formatting of only part of a line, enter text editing mode, select the range, and bind a supported formatting property such as its color. The rest of the line keeps its formatting. See [Variables](https://lunacy.docs.icons8.com/variables/) for an example with themes.
+
 #### Font size
+
 
 Use this field to **set the font size** or press `Ctrl + Alt + "+"` / `⌥ + ⌘ + "+"` and `Ctrl + Alt + "-"`/`⌥ + ⌘ + "-"` to increase and decrease the font size respectively.
 
@@ -8397,7 +7987,7 @@ You can also change the font size directly on the canvas by dragging the circula
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/basics/#right-panel-properties" target="_blank">Right panel properties</a>
+<a href="https://lunacy.docs.icons8.com/basics/#right-panel" target="_blank">Right panel properties</a>
     
 #### Line, letter, and paragraph spacing
 
@@ -8633,7 +8223,7 @@ To **embed fonts**:
      <p><strong>Note:</strong> By embedding a font, you confirm that you have a license allowing you to distribute the font.</p>
 </div>
 
-## [Using emojis](#working-with-emojis)
+## [Using emojis](#using-emojis)
 
 You can add emojis to text layers in any convenient way by using the emoji keyboard on your OS or pasting them into the text box. The emoji styles in Lunacy include Apple, Microsoft, and Noto style emojis. 
 
@@ -8660,7 +8250,7 @@ These features are aimed to optimize the design process and automate routine tas
 
 #### [Text generation](#text-generation)
 
-When you need placeholder texts, there’s no need to leave the app and google them. Press `T`, click on the canvas to add a text layer, and various <a href="https://lunacy.docs.icons8.com/text/#text-generation-and-text-snippets" target="_blank">text generation</a> options will appear below.
+When you need placeholder texts, there’s no need to leave the app and google them. Press `T`, click on the canvas to add a text layer, and various <a href="https://lunacy.docs.icons8.com/text/#text-generation" target="_blank">text generation</a> options will appear below.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_text_type_and_generate.png" height="auto"><source src="/public/tips_tricks_text_type_and_generate.mp4" type="video/mp4"></video>
 
@@ -8676,7 +8266,7 @@ What's more, Lunacy automatically adjusts the font size depending on the width a
 
 Create <a href="https://lunacy.docs.icons8.com/tools/#avatar-tool" target="_blank">avatars</a> with pictures of **real-life models** or **generate photos** using AI. 
 
-Press `Q` to add an avatar, and press <embed type="image/svg+xml" alt="Refresh/Normal" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Wrpud5KNLUe9hzSDiwGnew.svg" width="24" /> or **Generate avatar** to refresh it. 
+Press `U` to add an avatar, and press <embed type="image/svg+xml" alt="Refresh/Normal" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Wrpud5KNLUe9hzSDiwGnew.svg" width="24" /> or **Generate avatar** to refresh it.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_add_avatars.png" height="auto"><source src="/public/tips_tricks_add_avatars.mp4" type="video/mp4"></video>
 
@@ -8739,7 +8329,7 @@ If you're working with pictures that happen to be of low quality, use the smart 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_image_upscaler.png" height="auto"><source src="/public/tips_tricks_image_upscaler.mp4" type="video/mp4"></video>
 
 <div class="callout callout--info">
-    <p><strong>Note:</strong> This feature is only available with a <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions/" target="_blank">paid subscription</a> to our graphics.</p>
+    <p><strong>Note:</strong> This feature is only available with a <a href="https://lunacy.docs.icons8.com/subscriptions/#graphics-subscriptions" target="_blank">paid subscription</a> to our graphics.</p>
 </div>
 
 #### Smart Layer list
@@ -8749,21 +8339,6 @@ Toggle the **Smart Layer list** to only display the layers that you currently se
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_smart_layers.png" height="auto"><source src="/public/tips_tricks_smart_layers.mp4" type="video/mp4"></video>
 
 This is useful for really large documents with hundreds or even thousands of layers, when you need to focus on just one area of the canvas. 
-
-<!--
-#### Color palettes and auto shape colors
-
-Every time you create a new document, Lunacy generates a palette with document color variables including main, accent, background, and text colors. Deselect all layers to see it in the right panel and press <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg" width="16" > to generate a new palette. 
-
-To change palette colors manually, click on the color circles to open the color picker. If you want the default shape color to be the usual gray, delete color variables by pressing <embed type="image/svg+xml" alt="delete_button" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kZ6IazBibE-dMPVUiDhphA.svg" width="12" />.
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_color_palettes.png" height="auto"><source src="/public/tips_tricks_color_palettes.mp4" type="video/mp4"></video>
-
-Using the document color palette, Lunacy colors [shapes](#shape-shortcuts) automatically depending on their size and predicted purpose (larger shapes have background colors while smaller elements are assigned primary or accent colors).
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_auto_shape_colors.png" height="auto"><source src="/public/tips_tricks_auto_shape_colors.mp4" type="video/mp4"></video>
-
--->
 
 #### Auto Z-index
 
@@ -8777,8 +8352,6 @@ The <a href="https://lunacy.docs.icons8.com/tools/#gui-tool" target="_blank">GUI
 
 `B` — button<br>
 `D` — text input field<br>
-`F` — checkbox<br>
-`Y` — radio button<br>
 `J` — toggle<br>
 `W` — dropdown
 
@@ -8837,7 +8410,7 @@ You can adjust the spacing and padding in an auto layout right on the canvas by 
 
 #### Snapping frames to presets
 
-A <a href="https://lunacy.docs.icons8.com/basics/#frames">frames</a> is a type of layer that works like a container for your designs, useful for when you're designing for a specific screen size or device. 
+A <a href="https://lunacy.docs.icons8.com/layers/#frames">frame</a> is a type of layer that works like a container for your designs, useful for when you're designing for a specific screen size or device.
 
 When adding a frame (press `A` to activate the **Frame tool**), you can choose presets from the right panel. To speed things along, drag the corner of the frame you're creating to one of the blue `+` signs that appear on the canvas to instantly snap a frame to a preset. 
 
@@ -8925,7 +8498,7 @@ To quickly resize a text box so that it fits right around the text, double-click
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_text_box_resize.png" height="auto"><source src="/public/tips_tricks_text_box_resize.mp4" type="video/mp4"></video>
 
 <div class="callout callout--info">
-    <p><strong>Note:</strong> A double-click over the right or left border enables <a href="https://lunacy.docs.icons8.com/text/#text-block-resize-options" target="_blank">horizontal resize mode</a> and transforms multiline texts into a single line.</p>
+    <p><strong>Note:</strong> A double-click over the right or left border enables <a href="https://lunacy.docs.icons8.com/text/#resizing-options" target="_blank">horizontal resize mode</a> and transforms multiline texts into a single line.</p>
 </div>
 
 
@@ -8988,15 +8561,9 @@ When importing an image into Lunacy using the **Image tool** click and drag to a
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_image_size_adjust_during_import.png" height="auto"><source src="/public/tips_tricks_image_size_adjust_during_import.mp4" type="video/mp4"></video>
 
-#### Image adjust
+#### Image filters
 
-Change the hue, saturation, contrast, and other properties of your images. 
-
-To do this:
-1. Select an image layer. 
-2. Click `+` next to **Image adjust** in the **right panel**.
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_image_adjust.png" height="auto"><source src="/public/tips_tricks_image_adjust.mp4" type="video/mp4"></video>
+Click the image swatch in **Fill** to open the color picker. Adjust hue, saturation, or contrast in [Image filters](https://lunacy.docs.icons8.com/images/#image-filters).
 
 ## Efficient shape editing
 
@@ -9029,7 +8596,7 @@ To **change the ratio** of a star (the distance from its intersection points to 
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/editing/">Editing shapes</a>
+<a href="https://lunacy.docs.icons8.com/editing_shapes/">Editing shapes</a>
 
 #### Image fills
 
@@ -9117,7 +8684,7 @@ To **change values in the right panel** input fields:
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/basics/#right-panel-properties">Right panel properties</a>
+<a href="https://lunacy.docs.icons8.com/basics/#right-panel">Right panel properties</a>
 
 #### Disabling snapping
 
@@ -9167,22 +8734,24 @@ Below is a brief description of all available tools, which we will then go over 
 | Tool | Description  | Keyboard shortcut  |
 | -------------------------------------------- | ------------------------- | -------------------------- |
 |  <embed type="image/svg+xml" alt="select_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/XJmTZpQ6GUKjSTnqKK67BA.svg" width="28" />     | **Select tool.** Use it to select, move, and resize <a href="https://lunacy.docs.icons8.com/layers/" target="_blank">layers</a> on the canvas. | `V` or press `Esc` when an element or another tool is selected.  |
-|    <embed type="image/svg+xml" alt="frame_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/L-UJeydBOkSl1XtJ_06Mfw.svg" width="28" />  | **Frame tool.** Used for creating <a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">frames</a>. 
+|    <embed type="image/svg+xml" alt="frame_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/L-UJeydBOkSl1XtJ_06Mfw.svg" width="28" />  | **Frame tool.** Used for creating <a href="https://lunacy.docs.icons8.com/layers/#frames" target="_blank">frames</a>. | `F` or `A` |
 |   <embed type="image/svg+xml" alt="shape_tools" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/mZX7QztLGUC-R8_CAht2cQ.svg" width="240" />     | **Shape tools.** A set of common shapes you can add to the canvas. Each tool has a shortcut, either a single, double, or repeated press of a button.   | `R` — rectangle<br>`R`, `R` — rounded rectangle<br>`L` — line<br>`L`, `L` — arrow<br>`O` — oval<br>`O`, `O` — triangle <br>`O`, `O`, `O` — polygon<br>`O`, `O`, `O`, `O` — star |
-|   <embed type="image/svg+xml" alt="text_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/P69ZzGxWo0upt-S25nVP5g.svg" width="28" />     | **Text tool.** Add text layers to the document. Comes with an on-canvas <a href="https://lunacy.docs.icons8.com/text/#text-generation-and-text-snippets" target="_blank">text generation</a> option.| `T`    |
+|   <embed type="image/svg+xml" alt="text_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/P69ZzGxWo0upt-S25nVP5g.svg" width="28" />     | **Text tool.** Add text layers to the document. Comes with an on-canvas <a href="https://lunacy.docs.icons8.com/text/#text-generation" target="_blank">text generation</a> option.| `T`    |
 |     <embed type="image/svg+xml" alt="pen_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/ox33KNr9I0Sby8cSNl1BIg.svg" width="28" />    | **Pen tool.** Used for creating custom vectors or shapes.| `P`    |
 |   <embed type="image/svg+xml" alt="img_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Ow3QgJBiy0KHVu-4_JiYXQ.svg" width="28" />   | **Image tool.** Use it for importing images.      | `M`    |
-|   <embed type="image/svg+xml" alt="gui_tools" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/jVG8u-6oukqQkwog6PvoVg.svg" width="240" />      | **GUI tool.** A set of basic interface element components from <a href="https://lunacy.docs.icons8.com/libraries/#ui-kits" target="_blank">UI kits</a> (buttons, checkboxes, radio buttons, and so on) that you can quickly add to your designs.      | `B` — button<br>`D` — text input field<br>`F` — checkbox<br>`Y` — radio button<br>`J` — toggle<br>`W` — dropdown  |
-| <embed type="image/svg+xml" alt="icon_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/B0LK2cd1-USlSrOotEB22Q.svg" width="28" />     |  **Icon tool.** Keeps recently used icons at hand.  | `X`    |
+|   <embed type="image/svg+xml" alt="gui_tools" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/jVG8u-6oukqQkwog6PvoVg.svg" width="240" />      | **GUI tool.** A set of basic interface element components from the selected platform (buttons, checkboxes, radio buttons, and so on) that you can quickly add to your designs.      | `B` — button<br>`D` — text input field<br>`J` — toggle<br>`W` — dropdown  |
+| | **Connector tool.** Link layers with a line that follows them. | `X` |
+| | **Section tool.** Organize related layers on the canvas. | `Shift + S` |
+| <embed type="image/svg+xml" alt="icon_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/B0LK2cd1-USlSrOotEB22Q.svg" width="28" />     |  **Icon tool.** Keeps recently used icons at hand.  | `N`    |
 |  <embed type="image/svg+xml" alt="comment_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/P4EDGuPTdkSRCxwgY5ydxw.svg" width="28" />   | **Comment tool.** Activate it to leave <a href="https://lunacy.docs.icons8.com/comments/" target="_blank">comments</a> anywhere on the canvas (only available in <a href="https://lunacy.docs.icons8.com/clouddocs/" target="_blank">cloud documents</a>).| `C`    |
 |   <embed type="image/svg+xml" alt="scale_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/scm-lgqtykigv546NkSUrQ.svg" width="28" /> | **Scale tool.** Proportionally change the size of the elements on the canvas. | `K`    |
 | <embed type="image/svg+xml" alt="eyedropper_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/j1f4Pah3E0-4RKYAG490bw.svg" width="28" /> | **Eyedropper tool.** Use it to sample colors.| `I`    |
 |   <embed type="image/svg+xml" alt="hand_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/aeKlQKB3oUKrkJnxg0MmSg.svg" width="28" />     | **Hand tool.** Used for easily navigating the canvas.   | Hold down `Space` or the **middle mouse button**    |
-| <embed type="image/svg+xml" alt="hotspot_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/lW_uQvz74UigFsTCevtrUw.svg" width="28" />    | **Hotspot tool.** Add <a href="https://lunacy.docs.icons8.com/prototyping/#hotspots" target="_blank">hotspots</a> (interactive zones) to your designs when working with prototypes.    | `H`    |
+| <embed type="image/svg+xml" alt="hotspot_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/lW_uQvz74UigFsTCevtrUw.svg" width="28" />    | **Hotspot tool.** Add <a href="https://lunacy.docs.icons8.com/tools/#hotspot-tool" target="_blank">hotspots</a> (interactive zones) to your designs when working with prototypes.    | `H`    |
 |   <embed type="image/svg+xml" alt="slice_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/V28c8SJgbUCAuVoMTZDcPA.svg" width="28" />    | **Slice tool.** Specify a region, or <a href="https://lunacy.docs.icons8.com/export/#using-slices-for-export" target="_blank">slice</a>, of the canvas and <a href="https://lunacy.docs.icons8.com/export/" target="_blank">export</a> it. The slice can include parts of frames, several parts of different frames, and so on.  | `E`    |
 |  <embed type="image/svg+xml" alt="pencil_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/FahQcMve1EOAIZSZ_ayN_w.svg" width="28" />    | **Pencil tool.** Used for drawing freehand shapes.      | `P`, `P`       |
-|  <embed type="image/svg+xml" alt="avatar_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/rUxSy1TC9EWHGcnfCjjHdQ.svg" width="28" />    | **Avatar tool.** Add randomly generated avatars to your designs.     | `Q`    |
-| <embed type="image/svg+xml" alt="component_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/02TX6jrbmUemFRYnGU5Ubg.svg" width="28" />   | **Component tool.** Useful when you’re creating interface mockups: add placeholder components and then replace them with UI elements later.  | `S`    |
+|  <embed type="image/svg+xml" alt="avatar_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/rUxSy1TC9EWHGcnfCjjHdQ.svg" width="28" />    | **Avatar tool.** Add randomly generated avatars to your designs.     | `U`    |
+| <embed type="image/svg+xml" alt="component_tool" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/02TX6jrbmUemFRYnGU5Ubg.svg" width="28" />   | **Component tool.** Useful when you’re creating interface mockups: add placeholder components and then replace them with UI elements later.  | `Y`    |
 | <embed type="image/svg+xml" alt="Copy Rotation" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/vYhxX1OdAUq6KS_Qf0etlQ.svg" width="28" />  | **Rotate copies tool.** Creates multiple rotated copies of any shape around a central point. Perfect for designing patterns, circular layouts, and symmetrical artwork.  | `Ctrl/⌘ + Shift + B`    |
 
 
@@ -9202,7 +8771,7 @@ The **Select tool** is active by default when no other tool is in use.
 
 With it, you can select any layer on the canvas (provided it’s not locked), then move and modify the element as you wish:
 
-- **Select** a layer by clicking it. A selection frame with handles will enclose the element and its name will be highlighted in the <a href="https://lunacy.docs.icons8.com/interface/#layer-list" target="_blank">Layer list</a>. Hold down `Shift` and click multiple elements to select all of them. If you need to select every element on the page, press `Shift + A`.
+- **Select** a layer by clicking it. A selection frame with handles will enclose the element and its name will be highlighted in the <a href="https://lunacy.docs.icons8.com/basics/#layer-list" target="_blank">Layer list</a>. Hold down `Shift` and click multiple elements to select all of them. If you need to select every element on the page, press `Shift + A`.
 - **Move** layers by dragging them on the canvas.
 - **Resize** and **rotate** layers using the handles at the coners of the selection frame. 
 
@@ -9244,7 +8813,7 @@ Instead of dragging, you can set the frame size using the **preset list** that a
 
 **See also:**
 <br> 
-<a href="https://lunacy.docs.icons8.com/basics/#frames" target="_blank">Frames</a>
+<a href="https://lunacy.docs.icons8.com/layers/#frames" target="_blank">Frames</a>
 
 ## Shape tools
 
@@ -9276,7 +8845,7 @@ Some more shape tips:
 
 **See also:**
 <br> 
-<a href="https://lunacy.docs.icons8.com/editing/" target="_blank">Editing shapes</a>
+<a href="https://lunacy.docs.icons8.com/editing_shapes/" target="_blank">Editing shapes</a>
 
 ## Text tool
 
@@ -9285,7 +8854,7 @@ To **add a text layer**, press `T` and click over the area of the canvas where y
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_text_type_and_generate.png" height="auto"><source src="/public/tools_text_type_and_generate.mp4" type="video/mp4"></video>
 
 **See also:**
-<br><a href="https://lunacy.docs.icons8.com/text/" target="_blank">Text</a><br><a href="https://lunacy.docs.icons8.com/text/#text-generation-and-text-snippets" target="_blank">Text generation</a>
+<br><a href="https://lunacy.docs.icons8.com/text/" target="_blank">Text</a><br><a href="https://lunacy.docs.icons8.com/text/#text-generation" target="_blank">Text generation</a>
 
 ## Pen tool
 
@@ -9379,7 +8948,7 @@ You can also **hide one of the handles of a disconnected point** by dragging the
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/editing/#vector-editing" target="_blank">Vector editing</a>
+<a href="https://lunacy.docs.icons8.com/editing_shapes/#vector-editing" target="_blank">Vector editing</a>
 
 ## Pencil tool
 
@@ -9435,14 +9004,24 @@ Of course, you can always **drag and drop images** from your files into Lunacy a
 <br>
 <a href="https://lunacy.docs.icons8.com/images/" target="_blank">Images</a>
 
+## Connector tool
+
+Press `X` and drag from one layer to another. Move either layer to check that the connector follows it. Select the connector to adjust the line and arrowheads. To make a clickable link in a prototype, use the [Hotspot tool](#hotspot-tool).
+
+<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/connectors_ph.png"><source src="/public/connectors.mp4" type="video/mp4"></video>
+
+## Section tool
+
+Press `Shift + S` and drag around related layers. Click the section label to select it, then rename it, change its fill, or move the [section](https://lunacy.docs.icons8.com/layers/#sections) and its contents together.
+
 ## GUI tool
+
+Choose the target platform in the platform selector before placing a control. The GUI tool uses components for that platform.
 
 The **GUI tool** features a set of basic UI elements that you can add to your designs as components:
 
 - Button (`B`)
 - Text input field (`D`)
-- Checkbox (`F`)
-- Radio button (`Y`)
 - Toggle (`J`)
 - Dropdown menu (`W`)
 
@@ -9458,14 +9037,14 @@ Use the **Component tool** to quickly create draft interface mockups. With it, y
 
 To **draw a placeholder component**:
 
-1. Press `S` or select the **Component tool** on the toolbar.
+1. Press `Y` or select the **Component tool** on the toolbar.
 2. Drag over the area where you want the placeholder component to be.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_component_placeholders.png" height="auto"><source src="/public/tools_component_placeholders.mp4" type="video/mp4"></video>
 
 Placeholder components appear as pink rectangles with a question mark. To place components into these placeholders, select them and <a href="https://lunacy.docs.icons8.com/components/" target="_blank">swap them</a> with components from the **Components tab** in the left panel or the **Component section** in the right panel.
 
-With the **Component tool** enabled, press `S` and `Shift + S` to switch back-and-forth between recently used components and quickly add them to the canvas.
+With the **Component tool** active, press `Shift + Y` to cycle through recently used components.
 
 **See also:**
 <br>
@@ -9474,7 +9053,7 @@ With the **Component tool** enabled, press `S` and `Shift + S` to switch back-an
 
 ## Icon tool
 
-The **Icon tool** simplifies your workflow by keeping recently used icons at hand. To activate it, press `X` or select it on the toolbar. The **Icons** content tab will open up on the left, displaying a variety of icons of different themes and styles:
+The **Icon tool** simplifies your workflow by keeping recently used icons at hand. To activate it, press `N` or select it on the toolbar. The **Icons** content tab will open up on the left, displaying a variety of icons of different themes and styles:
 
 <embed type="image/svg+xml" alt="icons_library" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/m6GPDhlcsEabGp_o39HUNQ.svg" width="844" /> 
 
@@ -9482,7 +9061,7 @@ Also, if you’ve already added icons to the document, the latest used one will 
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_icon_tool.png" height="auto"><source src="/public/tools_icon_tool.mp4" type="video/mp4"></video>
 
-Like with the **Component tool**, when the **Icon tool** is active, use `X` and `Shift + X` to switch through recently used icons.
+With the **Icon tool** active, press `Shift + X` to cycle through recently used icons.
 
 ## Comment tool
 
@@ -9507,11 +9086,11 @@ To **add a comment** to a document:
 
 ## Avatar tool
 
-Use the **Avatar tool** to generate user avatars, so you don’t have to look for stock photos online. Choose from **real-life models** or **AI-generated people**. Combine it with Lunacy’s <a href="https://lunacy.docs.icons8.com/text/#text-generation-and-text-snippets" target="_blank">text generation</a> feature, and you’ll save a massive amount of time.
+Use the **Avatar tool** to generate user avatars, so you don’t have to look for stock photos online. Choose from **real-life models** or **AI-generated people**. Combine it with Lunacy’s <a href="https://lunacy.docs.icons8.com/text/#text-generation" target="_blank">text generation</a> feature, and you’ll save a massive amount of time.
 
 To **add an avatar** to the canvas:
 
-1. Activate the **Avatar tool** by pressing `Q` or selecting it on the toolbar.
+1. Activate the **Avatar tool** by pressing `U` or selecting it on the toolbar.
 2. **Click** or **click and drag** on the canvas to place the avatar.
 3. Copy the avatars as many times as you need to get new photos. To change existing avatars:
     - With a single avatar selected, click the refresh button (<embed type="image/svg+xml" alt="Refresh/Normal" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Wrpud5KNLUe9hzSDiwGnew.svg" width="24" />) at the top-left corner of a selected avatar.
@@ -9542,7 +9121,7 @@ You can also **change the background in AI-generated avatars**:
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tools_generated_avatar_background.png" height="auto"><source src="/public/tools_generated_avatar_background.mp4" type="video/mp4"></video>
 
-Although avatars appear as circles when you add them to the canvas, they’re actually rounded rectangles, so you can <a href="https://lunacy.docs.icons8.com/tips/#adjusting-the-corner-radius-setting-for-rectangles" target="_blank">modify their corner radius</a> if you need.
+Although avatars appear as circles when you add them to the canvas, they’re actually rounded rectangles, so you can <a href="https://lunacy.docs.icons8.com/editing_shapes/#corner-radius" target="_blank">modify their corner radius</a> if you need.
 
 Moreover, you can **create avatars from any shape**. To do this, select a shape, then enable the **Avatar tool** and click **Generate avatar** in the **right panel**. This also works with generated photos.
 
@@ -9673,18 +9252,37 @@ When done, click **Apply editing** in the right panel or click anywhere beyond t
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/rotatecopy.png" height="auto"><source src="/public/rotatecopy.mp4" type="video/mp4"></video>
 
-# Color variables
+# Variables
 Source: https://lunacy.docs.icons8.com/raw/variables.md
 
-How to create and manage color variables
+Bind colors, numbers, text, and booleans and switch themes by collection
 
 
-Color variables are reusable **solid** color presets that help you maintain color consistency across your designs. Once you create a color variable, you can apply it to multiple layers. If you update the variable, all layers using that color will update automatically, making it easier to manage themes and ensure uniformity.
+A variable gives a value a name you can reuse. For example, bind the background of every card to `Surface`. Change the value once to update all the cards, or switch themes to preview a different value without editing the cards.
 
-Color variables can also be organized into groups, similar to <a href="https://lunacy.docs.icons8.com/components/" target="_blank">components</a> and <a href="https://lunacy.docs.icons8.com/layerstyles/" target="_blank">styles</a>, making it simple to switch or edit colors across your design project.
+## Create and bind a variable
 
-By default, the **Variables** tab is populated with the variables from the document [palette](#color-palettes-and-auto-shape-colors). However, you're free to delete them, and create your own color variables.
+Open **Variables** in the left panel (`Alt + 4` on Windows and Linux, `⌥ + 4` on macOS). Choose a collection or click **+** at the top of the panel to create one. Click **+** beside the collection, choose a type that matches the property, and enter a name and value.
 
+| Type | Example | Where to use it |
+| --- | --- | --- |
+| Color | `Surface` = `#FFFFFF` | A solid fill, border, or shadow color |
+| Number | `Gap` = `16` | Spacing, padding, or a numeric value displayed in a text layer |
+| String (text) | `Action label` = `Continue` | The content of a text layer |
+| Boolean | `Show badge` = `true` | Layer visibility |
+
+Select a layer and use **Bind Variable** beside a supported property in the right panel. Choose a compatible variable. For colors, you can also use the [color picker](#creating-a-color-variable). To change just one layer independently, remove its binding before editing the value.
+
+## Collections and themes
+
+A **collection** holds variables that switch themes together. A **theme** supplies a set of values for those variables. A group is just a way to organize names within a collection.
+
+1. Create a collection called `Colors` and add a color variable called `Surface`.
+2. Name the initial theme `Light`. Open the collection’s **+** menu and choose **Create theme** to add `Dark`. Give `Surface` a light value in one theme and a dark value in the other.
+3. Bind a card’s fill to `Surface`. Select its parent frame and choose `Dark` for `Colors` in the right panel. The card inherits the frame’s choice unless it has its own theme selection.
+4. To compare both versions side by side, duplicate the frame and choose `Light` on the copy.
+
+You can select a different theme for each collection on the same layer. For example, switch a `Spacing` collection between `Compact` and `Comfortable` while keeping `Colors` set to `Dark`. To reuse variables in another file, connect a [shared library](https://lunacy.docs.icons8.com/sharedlibraries/).
 
 ## Creating a color variable
 
@@ -9694,7 +9292,7 @@ By default, the **Variables** tab is populated with the variables from the docum
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/colorvariables_ph.png" height="auto"><source src="/public/colorvariables.mp4" type="video/mp4"></video>
 
-## Applying a color variable to a Layer
+## Applying a color variable to a layer
 
 1. Select the layer you want to style.
 2. Choose the color variable from the color dropdown in the right panel (see the polygon in the video above).
@@ -9728,7 +9326,7 @@ To create groups:
 
 ## Color palettes and auto shape colors
 
-All newly created documents come with default color variables for main, accent, background, and text colors. They appear on the **Variables** tab in a group named `Palette`. You can click <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg" width="16" > to generate a new palette. 
+Look for **Palette** in **Variables**. If it’s missing, click **Add Palette**. Use **Generate new colors** to replace the palette colors together.
 
 
 Using the document color palette, Lunacy applies color to shapes automatically depending on their size and predicted purpose. Larger shapes have background colors while smaller elements are assigned primary or accent colors.
@@ -9737,5 +9335,5 @@ Using the document color palette, Lunacy applies color to shapes automatically d
 
 To change palette colors manually, click on the color circles to open the color picker. 
 
-If you want the default shape color to be the usual gray, delete the **Palette** group from the **Variables** tab (watch the video above).
+To draw shapes without automatic palette colors, turn off **AI → Auto Shape Colors**. You can keep the palette for manual use.
 

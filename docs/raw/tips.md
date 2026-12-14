@@ -13,7 +13,7 @@ These features are aimed to optimize the design process and automate routine tas
 
 #### [Text generation](#text-generation)
 
-When you need placeholder texts, there’s no need to leave the app and google them. Press `T`, click on the canvas to add a text layer, and various <a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation-and-text-snippets" target="_blank">text generation</a> options will appear below.
+When you need placeholder texts, there’s no need to leave the app and google them. Press `T`, click on the canvas to add a text layer, and various <a href="https://lunacy.docs.icons8.com/raw/text.md#text-generation" target="_blank">text generation</a> options will appear below.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_text_type_and_generate.png" height="auto"><source src="/public/tips_tricks_text_type_and_generate.mp4" type="video/mp4"></video>
 
@@ -29,7 +29,7 @@ What's more, Lunacy automatically adjusts the font size depending on the width a
 
 Create <a href="https://lunacy.docs.icons8.com/raw/tools.md#avatar-tool" target="_blank">avatars</a> with pictures of **real-life models** or **generate photos** using AI. 
 
-Press `Q` to add an avatar, and press <embed type="image/svg+xml" alt="Refresh/Normal" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Wrpud5KNLUe9hzSDiwGnew.svg" width="24" /> or **Generate avatar** to refresh it. 
+Press `U` to add an avatar, and press <embed type="image/svg+xml" alt="Refresh/Normal" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Wrpud5KNLUe9hzSDiwGnew.svg" width="24" /> or **Generate avatar** to refresh it.
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_add_avatars.png" height="auto"><source src="/public/tips_tricks_add_avatars.mp4" type="video/mp4"></video>
 
@@ -92,7 +92,7 @@ If you're working with pictures that happen to be of low quality, use the smart 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_image_upscaler.png" height="auto"><source src="/public/tips_tricks_image_upscaler.mp4" type="video/mp4"></video>
 
 <div class="callout callout--info">
-    <p><strong>Note:</strong> This feature is only available with a <a href="https://lunacy.docs.icons8.com/raw/subscriptions.md#graphics-subscriptions/" target="_blank">paid subscription</a> to our graphics.</p>
+    <p><strong>Note:</strong> This feature is only available with a <a href="https://lunacy.docs.icons8.com/raw/subscriptions.md#graphics-subscriptions" target="_blank">paid subscription</a> to our graphics.</p>
 </div>
 
 #### Smart Layer list
@@ -102,21 +102,6 @@ Toggle the **Smart Layer list** to only display the layers that you currently se
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_smart_layers.png" height="auto"><source src="/public/tips_tricks_smart_layers.mp4" type="video/mp4"></video>
 
 This is useful for really large documents with hundreds or even thousands of layers, when you need to focus on just one area of the canvas. 
-
-<!--
-#### Color palettes and auto shape colors
-
-Every time you create a new document, Lunacy generates a palette with document color variables including main, accent, background, and text colors. Deselect all layers to see it in the right panel and press <embed type="image/svg+xml" alt="reset_overrides" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/PmMyhR72A0GyShZvh91lgA.svg" width="16" > to generate a new palette. 
-
-To change palette colors manually, click on the color circles to open the color picker. If you want the default shape color to be the usual gray, delete color variables by pressing <embed type="image/svg+xml" alt="delete_button" src="https://cdn-eu.icons8.com/docs/M9n6bSgrBEaWHOHZwLkY3A/kZ6IazBibE-dMPVUiDhphA.svg" width="12" />.
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_color_palettes.png" height="auto"><source src="/public/tips_tricks_color_palettes.mp4" type="video/mp4"></video>
-
-Using the document color palette, Lunacy colors [shapes](#shape-shortcuts) automatically depending on their size and predicted purpose (larger shapes have background colors while smaller elements are assigned primary or accent colors).
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_auto_shape_colors.png" height="auto"><source src="/public/tips_tricks_auto_shape_colors.mp4" type="video/mp4"></video>
-
--->
 
 #### Auto Z-index
 
@@ -130,8 +115,6 @@ The <a href="https://lunacy.docs.icons8.com/raw/tools.md#gui-tool" target="_blan
 
 `B` — button<br>
 `D` — text input field<br>
-`F` — checkbox<br>
-`Y` — radio button<br>
 `J` — toggle<br>
 `W` — dropdown
 
@@ -190,7 +173,7 @@ You can adjust the spacing and padding in an auto layout right on the canvas by 
 
 #### Snapping frames to presets
 
-A <a href="https://lunacy.docs.icons8.com/raw/basics.md#frames">frames</a> is a type of layer that works like a container for your designs, useful for when you're designing for a specific screen size or device. 
+A <a href="https://lunacy.docs.icons8.com/raw/layers.md#frames">frame</a> is a type of layer that works like a container for your designs, useful for when you're designing for a specific screen size or device.
 
 When adding a frame (press `A` to activate the **Frame tool**), you can choose presets from the right panel. To speed things along, drag the corner of the frame you're creating to one of the blue `+` signs that appear on the canvas to instantly snap a frame to a preset. 
 
@@ -278,7 +261,7 @@ To quickly resize a text box so that it fits right around the text, double-click
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_text_box_resize.png" height="auto"><source src="/public/tips_tricks_text_box_resize.mp4" type="video/mp4"></video>
 
 <div class="callout callout--info">
-    <p><strong>Note:</strong> A double-click over the right or left border enables <a href="https://lunacy.docs.icons8.com/raw/text.md#text-block-resize-options" target="_blank">horizontal resize mode</a> and transforms multiline texts into a single line.</p>
+    <p><strong>Note:</strong> A double-click over the right or left border enables <a href="https://lunacy.docs.icons8.com/raw/text.md#resizing-options" target="_blank">horizontal resize mode</a> and transforms multiline texts into a single line.</p>
 </div>
 
 
@@ -341,15 +324,9 @@ When importing an image into Lunacy using the **Image tool** click and drag to a
 
 <video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_image_size_adjust_during_import.png" height="auto"><source src="/public/tips_tricks_image_size_adjust_during_import.mp4" type="video/mp4"></video>
 
-#### Image adjust
+#### Image filters
 
-Change the hue, saturation, contrast, and other properties of your images. 
-
-To do this:
-1. Select an image layer. 
-2. Click `+` next to **Image adjust** in the **right panel**.
-
-<video autoplay="" muted="" loop="" playsinline="" width="100%" poster="/public/tips_tricks_image_adjust.png" height="auto"><source src="/public/tips_tricks_image_adjust.mp4" type="video/mp4"></video>
+Click the image swatch in **Fill** to open the color picker. Adjust hue, saturation, or contrast in [Image filters](https://lunacy.docs.icons8.com/raw/images.md#image-filters).
 
 ## Efficient shape editing
 
@@ -382,7 +359,7 @@ To **change the ratio** of a star (the distance from its intersection points to 
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/editing/">Editing shapes</a>
+<a href="https://lunacy.docs.icons8.com/raw/editing_shapes.md">Editing shapes</a>
 
 #### Image fills
 
@@ -470,7 +447,7 @@ To **change values in the right panel** input fields:
 
 **See also:**
 <br>
-<a href="https://lunacy.docs.icons8.com/raw/basics.md#right-panel-properties">Right panel properties</a>
+<a href="https://lunacy.docs.icons8.com/raw/basics.md#right-panel">Right panel properties</a>
 
 #### Disabling snapping
 

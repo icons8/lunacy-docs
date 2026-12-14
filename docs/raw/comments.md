@@ -55,7 +55,7 @@ To **comment with a sticker**:
     <p><strong>Note:</strong> Stickers that you use in replies to comments will only show up inside the chat.</p>
 </div>
 
-## [Viewing and managing comments](#viewing-and-resolving-comments)
+## [Viewing and managing comments](#viewing-and-managing-comments)
 
 By default, comments are always visible on the canvas.
 

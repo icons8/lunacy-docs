@@ -10,19 +10,19 @@ In Lunacy, you can work with **local** and **cloud** documents. You can tell the
 
 **Local documents** live on your computer. You can access and edit them even when offline.
 
-**Cloud documents** are stored on Icons8 servers. They’re accessible and editable from any computer that has Lunacy installed and is connected to the internet.
+**Cloud documents** are stored on Icons8 servers. Sign in to the desktop app or [Lunacy on the web](https://lunacyapp.com) to work on them online.
 
 Other advantages of cloud documents include:
 
-- **Collaboration and file sharing.** [Collaborate](#sharing-cloud-documents) with other designers over the same project in real time or demonstrate your work to clients. Also, in [observer mode](#observer-mode), you can watch what other users are doing in real time.
+- **Collaboration and file sharing.** [Collaborate](#sharing-a-cloud-document) with other designers over the same project in real time or demonstrate your work to clients. Also, in [observer mode](#observer-mode), you can watch what other users are doing in real time.
 - **Version history.** Track the [different versions](#version-history) of your document. You can save versions manually or use the ones Lunacy saves automatically after every 100 actions. This isn’t available for local documents.
-- You can always [save them as local documents](#saving-cloud-as-local) if you need to.
+- You can always [save them as local documents](#saving-a-local-copy) if you need to.
 
 
 <div class="callout callout--info">
 <p><strong>Note:</strong> If your team is concerned about the security of their design assets, consider the <a href="https://lunacy.docs.icons8.com/raw/private_cloud.md" target="_blank">Private Cloud</a> option.</p></div>
 
-## [Creating a cloud document](#creating-cloud-documents)
+## [Creating a cloud document](#creating-a-cloud-document)
 
 To **create a new cloud document**:
 
@@ -32,14 +32,14 @@ To **create a new cloud document**:
 
 <embed type="image/svg+xml" alt="create-new-cloud-doc" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/VFrq8Z9GGUakaUWIP7vu-g.svg" width="844" /> 
 
-## [Opening a cloud document](#opening-cloud-documents)
+## [Opening a cloud document](#opening-a-cloud-document)
 
 To **open a cloud document**:
 
 1. Go to the **Home tab**.
 2. Find your document in the **Recent** or **My Cloud** sections and click it.
 
-## [Sharing a cloud document](#sharing-cloud-documents)
+## [Sharing a cloud document](#sharing-a-cloud-document)
 
 You can share cloud documents using both public and private links:
 
@@ -62,7 +62,7 @@ When invited users access your document, their avatars show up next to the **Sha
 
 Personal settings override the **Anyone with the link** setting.
 
-## [Joining a document shared with you](#joining-shared-documents)
+## [Joining a document shared with you](#joining-a-document-shared-with-you)
 
 Once you’re invited to the document, open it by copying its link and pressing `Ctrl + V` / `⌘ + V` anywhere in Lunacy. 
 
@@ -76,16 +76,16 @@ If you don't need it anymore, you can remove it from the **Recent** section or l
 
 You can also remove yourself from the document in the **Share** panel.
 
-## [Saving cloud documents as local .sketch files](#saving-cloud-as-local)
+## [Saving a local copy](#saving-a-local-copy)
 
 To **save a local version** of a cloud document:
 
 1. In the menu bar, select **File → Save as**.
-2. Choose the destination folder and click **Save**.
+2. Select `.free` for a Lunacy document or `.sketch` for Sketch. Choose the destination folder and click **Save**.
 
 <embed type="image/svg+xml" alt="save-cloud-docs-as-local" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/ifotwEoBBkG8xdA5RB9fsQ.svg" width="844" /> 
 
-## [Deleting a cloud document](#deleting-cloud-document)
+## [Deleting a cloud document](#deleting-a-cloud-document)
 
 To **delete a cloud document**:
 
@@ -102,7 +102,7 @@ Deleted documents migrate over to the **Deleted** section of the **Home tab**, w
 <embed type="image/svg+xml" alt="clouddoc_delete_permanently" src="https://cdn-eu.icons8.com/docs/Dko8QE6mZ06fz2gAGGUBbA/Ajz4y9jAhE-J8vLncNDzPg.svg" width="844" >
 
 <div class="callout callout--warning">
-    <p><strong>Note:</strong> On the free plan, deleted documents are stored for <b>30 days</b>. Older documents get archived and cannot be restored. If you need a longer storage period, consider our paid plan options.</p>
+    <p><strong>Note:</strong> On the free plan, deleted documents are stored for <b>30 days</b>. After 30 days, you can no longer restore them. If you need a longer storage period, consider our paid plan options.</p>
 </div>
 
 ## [Observer mode](#observer-mode)
@@ -128,7 +128,7 @@ You can also **save versions manually**:
 - In the menu bar, select **File → Save to version history**. 
 - Press `Ctrl + Alt + S` / `⌘ + ⌥ + S`.
 
-There several ways to **view a document’s version history**:
+There are several ways to **view a document’s version history**:
 
 - With the document open, select **File → Show version history** in the menu bar.
 - With the document open, right-click the **document tab** in the top bar, then select **Show version history** on the context menu.

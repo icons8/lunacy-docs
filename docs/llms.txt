@@ -19,7 +19,7 @@
 - [Interface](https://lunacy.docs.icons8.com/raw/interface.md): Explore the Lunacy interface.
 - [Layers](https://lunacy.docs.icons8.com/raw/layers.md): Learn how to work with different types of layers in Lunacy.
 - [Styles](https://lunacy.docs.icons8.com/raw/layerstyles.md): Learn how to speed up your work with styles.
-- [Built-in graphics](https://lunacy.docs.icons8.com/raw/libraries.md): How to make use of our built-in icons, photos, images and UI kits.
+- [Built-in graphics](https://lunacy.docs.icons8.com/raw/libraries.md): Find offline icons, photos, illustrations, and templates.
 - [Linked design](https://lunacy.docs.icons8.com/raw/linked_design.md): How to update live webpages directly from Lunacy.
 - [MCP](https://lunacy.docs.icons8.com/raw/mcp.md): Connect a local AI client to Lunacy over Streamable HTTP or stdio.
 - [Plugin API v2 reference](https://lunacy.docs.icons8.com/raw/plugin-api-v2.md): All typed document, component, style, variable and library methods and schemas.
@@ -29,7 +29,7 @@
 - [Plugins](https://lunacy.docs.icons8.com/raw/plugins.md): Install plugins and build integrations with the Lunacy Automation API.
 - [Private Cloud](https://lunacy.docs.icons8.com/raw/private_cloud.md): How to collaborate in total privacy.
 - [Prototyping](https://lunacy.docs.icons8.com/raw/prototyping.md): Learn how to create interactive prototypes in Lunacy.
-- [Shared libraries](https://lunacy.docs.icons8.com/raw/sharedlibraries.md): How to reuse components and styles from other files.
+- [Shared libraries](https://lunacy.docs.icons8.com/raw/sharedlibraries.md): Reuse components, styles, and variables from cloud or local documents.
 - [Shortcuts](https://lunacy.docs.icons8.com/raw/shortcuts.md): Speed up your workflow with Lunacy's shortcuts.
 - [Fills, borders, effects](https://lunacy.docs.icons8.com/raw/styling.md): Learn how to work with styling options in Lunacy.
 - [System requirements](https://lunacy.docs.icons8.com/raw/sysreq.md): Hardware and software requirements.
@@ -37,7 +37,7 @@
 - [Text](https://lunacy.docs.icons8.com/raw/text.md): Learn how to work with text in Lunacy.
 - [Tips and tricks](https://lunacy.docs.icons8.com/raw/tips.md): Tips and tricks to help you work in Lunacy faster and more effectively.
 - [Tools](https://lunacy.docs.icons8.com/raw/tools.md): Learn about Lunacy’s design tools.
-- [Color variables](https://lunacy.docs.icons8.com/raw/variables.md): How to create and manage color variables.
+- [Variables](https://lunacy.docs.icons8.com/raw/variables.md): Bind colors, numbers, text, and booleans and switch themes by collection.
 
 ## Optional
 
